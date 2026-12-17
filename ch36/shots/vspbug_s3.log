@@ -1,0 +1,141 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Main CPU: VSP Bug: safe channels are: 0123. Emulation of memory corruption is enabled.
+Opening monitor command playback file: /tmp/tmptebglhkf/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x3
+Main: command line was: /usr/local/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 7862400 -exitscreenshot /home/user/vic2/repo/ch36/shots/vspbug_s3.png -seed 3 -raminitrandomchance 0 -VICIIvspbug -moncommands /tmp/tmptebglhkf/mon.txt -autostart /home/user/vic2/repo/ch36/vspbug.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-k8g8qdvt/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-k8g8qdvt/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 023456. Emulation of memory corruption is enabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch36/vspbug.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch36/vspbug.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch36/vspbug.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch36/vspbug.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch36/vspbug.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 0356. Emulation of memory corruption is enabled.
+AUTOSTART: `/home/user/vic2/repo/ch36/vspbug.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 4800 if RL == $36
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$4800
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 1 condition to: 
+Monitor: RL
+Monitor:  == 
+Monitor: $36
+Monitor: 
+
+Monitor playback command: break exec 4817 if @ram:$02 >= $c8
+Monitor: BREAK: 
+Monitor: 2  C:$4817
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 2 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $c8
+Monitor: 
+
+Monitor playback command: command 2 "bank ram"
+Monitor: Setting checkpoint 2 command to: bank ram
+
+Monitor playback command: break exec 4818 if @ram:$02 >= $c8
+Monitor: BREAK: 
+Monitor: 3  C:$4818
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 3 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $c8
+Monitor: 
+
+Monitor playback command: command 3 "save \"/home/user/vic2/repo/ch36/shots/vspbug_s3_ram.bin\" 0 0000 ffff"
+Monitor: Setting checkpoint 3 command to: save "/home/user/vic2/repo/ch36/shots/vspbug_s3_ram.bin" 0 0000 ffff
+
+Monitor playback command: x
+Main CPU: RESET.
+VSync: Sync reset
+Unit 8: RESET.
+AUTOSTART: Injecting program data at $0801 (size $481a)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Closed monitor command playback file: /tmp/tmptebglhkf/mon.txt
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 29  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:00 Y:00 SP:f3 ..-..I.C    3050092
+#1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:00 Y:00 SP:f3 ..-..I.C    3069749
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 30  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:00 Y:00 SP:f3 ..-..I.C    3089405
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 30  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:00 Y:00 SP:f3 ..-..I.C    3109061
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 30  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:00 Y:00 SP:f3 ..-..I.C    3128717
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 30  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:00 Y:00 SP:f3 ..-..I.C    3148373
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 30  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:00 Y:00 SP:f3 ..-..I.C    3168029
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 30  Channel: 7 *
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 0134. Emulation of memory corruption is enabled.

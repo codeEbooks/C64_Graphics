@@ -1,0 +1,1646 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmp_uct407x/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x6
+Main: command line was: /usr/local/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 7862400 -exitscreenshot /home/user/vic2/repo/ch36/shots/vspsafe_s6_off.png -seed 6 -raminitrandomchance 0 -moncommands /tmp/tmp_uct407x/mon.txt -autostart /home/user/vic2/repo/ch36/vspsafe.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-i2l_70i9/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-i2l_70i9/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 0123. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch36/vspsafe.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch36/vspsafe.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch36/vspsafe.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch36/vspsafe.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch36/vspsafe.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 0346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch36/vspsafe.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 4800 if RL == $36
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$4800
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 1 condition to: 
+Monitor: RL
+Monitor:  == 
+Monitor: $36
+Monitor: 
+
+Monitor playback command: break exec 481d if @ram:$02 >= $c8
+Monitor: BREAK: 
+Monitor: 2  C:$481d
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 2 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $c8
+Monitor: 
+
+Monitor playback command: command 2 "bank ram"
+Monitor: Setting checkpoint 2 command to: bank ram
+
+Monitor playback command: break exec 481e if @ram:$02 >= $c8
+Monitor: BREAK: 
+Monitor: 3  C:$481e
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 3 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $c8
+Monitor: 
+
+Monitor playback command: command 3 "save \"/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin\" 0 0000 ffff"
+Monitor: Setting checkpoint 3 command to: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+
+Monitor playback command: x
+Main CPU: RESET.
+VSync: Sync reset
+Unit 8: RESET.
+AUTOSTART: Injecting program data at $0801 (size $48d0)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Closed monitor command playback file: /tmp/tmp_uct407x/mon.txt
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 42  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3050093
+#1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3069747
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3089403
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3109059
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3128715
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3148371
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3168027
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3187683
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3207339
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3226995
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3246651
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3266307
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3285963
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3305619
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3325275
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3344931
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3364587
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3384243
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3403899
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3423555
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3443211
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3462867
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3482523
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3502179
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3521835
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3541491
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3561147
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3580803
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3600459
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3620115
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3639771
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3659427
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3679083
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3698739
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3718395
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3738051
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3757707
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3777363
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3797019
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3816675
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3836331
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3855987
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3875643
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3895299
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3914955
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3934611
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3954267
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3973923
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    3993579
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4013235
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4032891
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4052547
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4072203
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4091859
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4111515
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4131171
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4150827
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4170483
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4190139
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4209795
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4229451
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4249107
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4268763
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4288419
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4308075
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4327731
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4347387
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4367043
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4386699
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4406355
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4426011
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4445667
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4465323
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4484979
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4504635
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4524291
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4543947
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4563603
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4583259
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4602915
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4622571
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4642227
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4661883
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4681539
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4701195
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4720851
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4740507
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4760163
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4779819
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4799475
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4819131
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4838787
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4858443
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4878099
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4897755
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4917411
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4937067
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4956723
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4976379
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+Monitor: #1 (Stop on  exec 4800)   54/$036,   9/$09
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    4996035
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 40  Channel: 7 *
+VIC-II: VSP Bug: further warnings supressed
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5015693
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5035349
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5055005
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5074661
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5094317
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5113973
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5133629
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5153285
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5172941
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5192597
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5212253
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5231909
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5251565
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5271221
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5290877
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5310533
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5330189
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5349845
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5369501
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5389157
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5408813
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5428469
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5448125
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5467781
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5487437
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5507093
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5526749
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5546405
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5566061
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5585717
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5605373
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5625029
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5644685
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5664341
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5683997
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5703653
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5723309
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5742965
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5762621
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5782277
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5801933
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5821589
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5841245
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5860901
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5880557
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5900213
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5919869
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5939525
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5959181
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5978837
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    5998493
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6018149
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6037805
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6057461
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6077117
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6096773
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6116429
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6136085
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6155741
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6175397
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6195053
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6214709
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6234365
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6254021
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6273677
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6293333
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6312989
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6332645
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6352301
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6371957
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6391613
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6411269
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6430925
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6450581
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6470237
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6489893
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6509549
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6529205
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6548861
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6568517
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6588173
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6607829
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6627485
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6647141
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6666797
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6686453
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6706109
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6725765
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6745421
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6765077
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6784733
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6804389
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6824045
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6843701
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6863357
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6883013
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6902669
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6922325
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6941981
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  11/$0b
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6961637
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    6961748
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    6961750
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    6981292
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    6981404
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    6981406
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7000948
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7001060
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7001062
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7020604
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7020716
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7020718
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7040260
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7040372
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7040374
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7059916
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7060028
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7060030
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7079572
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7079684
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7079686
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7099228
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7099340
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7099342
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7118884
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7118996
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7118998
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7138540
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7138652
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7138654
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7158196
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7158308
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7158310
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7177852
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7177964
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7177966
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7197508
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7197620
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7197622
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7217164
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7217276
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7217278
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7236820
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7236932
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7236934
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7256476
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7256588
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7256590
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7276132
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7276244
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7276246
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7295788
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7295900
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7295902
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7315444
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7315556
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7315558
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7335100
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7335212
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7335214
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7354756
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7354868
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7354870
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7374412
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7374524
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7374526
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7394068
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7394180
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7394182
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7413724
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7413836
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7413838
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7433380
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7433492
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7433494
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7453036
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7453148
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7453150
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7472692
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7472804
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7472806
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7492348
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7492460
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7492462
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7512004
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7512116
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7512118
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7531660
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7531772
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7531774
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7551316
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7551428
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7551430
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7570972
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7571084
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7571086
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7590628
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7590740
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7590742
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7610284
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7610396
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7610398
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7629940
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7630052
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7630054
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7649596
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7649708
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7649710
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7669252
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7669364
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7669366
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7688908
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7689020
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7689022
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7708564
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7708676
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7708678
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7728220
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7728332
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7728334
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7747876
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7747988
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7747990
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7767532
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7767644
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7767646
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7787188
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7787300
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7787302
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7806844
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7806956
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7806958
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7826500
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7826612
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7826614
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 4800)   54/$036,  10/$0a
+.C:4800  85 04       STA $04        - A:01 X:FE Y:00 SP:fb ..-..I.C    7846156
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 481d)   55/$037,  59/$3b
+.C:481d  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7846268
+Executing: bank ram
+
+Monitor: #3 (Stop on  exec 481e)   55/$037,  61/$3d
+.C:481e  EA          NOP            - A:18 X:00 Y:1F SP:fb N.-..I.C    7846270
+Executing: save "/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch36/shots/vspsafe_s6_off_ram.bin' from $0000 to $ffff
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 13. Emulation of memory corruption is disabled.

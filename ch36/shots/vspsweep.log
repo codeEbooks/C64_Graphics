@@ -1,0 +1,2812 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmpj2k6zx4k/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /usr/local/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 9474192 -exitscreenshot /home/user/vic2/repo/ch36/shots/vspsweep.png -moncommands /tmp/tmpj2k6zx4k/mon.txt -autostart /home/user/vic2/repo/ch36/vsp.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-waxs1s33/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-waxs1s33/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch36/vsp.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch36/vsp.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch36/vsp.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch36/vsp.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch36/vsp.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch36/vsp.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: watch store d011 d011 if RL == $37
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: WATCH: 
+Monitor: 1  C:$d011
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 1 condition to: 
+Monitor: RL
+Monitor:  == 
+Monitor: $37
+Monitor: 
+
+Monitor playback command: break exec 40e3
+Monitor: BREAK: 
+Monitor: 2  C:$40e3
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+VSync: Sync reset
+Unit 8: RESET.
+AUTOSTART: Injecting program data at $0801 (size $442f)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Closed monitor command playback file: /tmp/tmpj2k6zx4k/mon.txt
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  14/$0e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3010847
+#2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:27 X:00 Y:00 SP:f4 ..-....C    3023323
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  14/$0e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3030503
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:27 X:00 Y:00 SP:f4 ..-....C    3042982
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  14/$0e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3050159
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:27 X:00 Y:00 SP:f4 ..-....C    3062635
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  14/$0e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3069815
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:27 X:00 Y:00 SP:f4 ..-....C    3082294
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  14/$0e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3089471
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:27 X:00 Y:00 SP:f4 ..-....C    3101947
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  14/$0e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3109127
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:27 X:00 Y:00 SP:f4 ..-....C    3121606
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  14/$0e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3128783
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:27 X:00 Y:00 SP:f4 ..-....C    3141259
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  14/$0e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3148439
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:26 X:00 Y:00 SP:f4 ..-....C    3160918
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 15  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  15/$0f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3168096
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:26 X:00 Y:00 SP:f4 ..-....C    3180571
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 15  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  15/$0f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3187752
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:26 X:00 Y:00 SP:f4 ..-....C    3200230
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 15  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  15/$0f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3207408
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:26 X:00 Y:00 SP:f4 ..-....C    3219883
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 15  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  15/$0f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3227064
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:26 X:00 Y:00 SP:f4 ..-....C    3239542
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 15  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  15/$0f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3246720
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:26 X:00 Y:00 SP:f4 ..-....C    3259195
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 15  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  15/$0f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3266376
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:26 X:00 Y:00 SP:f4 ..-....C    3278854
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 15  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  15/$0f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3286032
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:26 X:00 Y:00 SP:f4 ..-....C    3298507
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 15  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  15/$0f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3305688
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:25 X:00 Y:00 SP:f4 ..-....C    3318166
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 16  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  16/$10
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3325345
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:25 X:00 Y:00 SP:f4 ..-....C    3337819
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 16  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  16/$10
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3345001
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:25 X:00 Y:00 SP:f4 ..-....C    3357478
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 16  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  16/$10
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3364657
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:25 X:00 Y:00 SP:f4 ..-....C    3377131
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 16  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  16/$10
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3384313
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:25 X:00 Y:00 SP:f4 ..-....C    3396790
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 16  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  16/$10
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3403969
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:25 X:00 Y:00 SP:f4 ..-....C    3416443
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 16  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  16/$10
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3423625
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:25 X:00 Y:00 SP:f4 ..-....C    3436102
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 16  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  16/$10
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3443281
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:25 X:00 Y:00 SP:f4 ..-....C    3455755
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 16  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  16/$10
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3462937
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:24 X:00 Y:00 SP:f4 ..-....C    3475414
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 17  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  17/$11
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3482594
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:24 X:00 Y:00 SP:f4 ..-....C    3495067
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 17  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  17/$11
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3502250
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:24 X:00 Y:00 SP:f4 ..-....C    3514726
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 17  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  17/$11
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3521906
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:24 X:00 Y:00 SP:f4 ..-....C    3534379
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 17  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  17/$11
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3541562
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:24 X:00 Y:00 SP:f4 ..-....C    3554038
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 17  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  17/$11
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3561218
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:24 X:00 Y:00 SP:f4 ..-....C    3573691
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 17  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  17/$11
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3580874
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:24 X:00 Y:00 SP:f4 ..-....C    3593350
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 17  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  17/$11
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3600530
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:24 X:00 Y:00 SP:f4 ..-....C    3613003
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 17  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  17/$11
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3620186
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:23 X:00 Y:00 SP:f4 ..-....C    3632662
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 18  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  18/$12
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3639843
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:23 X:00 Y:00 SP:f4 ..-....C    3652315
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 18  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  18/$12
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3659499
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:23 X:00 Y:00 SP:f4 ..-....C    3671974
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 18  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  18/$12
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3679155
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:23 X:00 Y:00 SP:f4 ..-....C    3691627
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 18  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  18/$12
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3698811
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:23 X:00 Y:00 SP:f4 ..-....C    3711286
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 18  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  18/$12
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3718467
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:23 X:00 Y:00 SP:f4 ..-....C    3730939
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 18  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  18/$12
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3738123
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:23 X:00 Y:00 SP:f4 ..-....C    3750598
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 18  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  18/$12
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3757779
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:23 X:00 Y:00 SP:f4 ..-....C    3770251
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 18  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  18/$12
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3777435
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:22 X:00 Y:00 SP:f4 ..-....C    3789910
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 19  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  19/$13
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3797092
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:22 X:00 Y:00 SP:f4 ..-....C    3809563
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 19  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  19/$13
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3816748
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:22 X:00 Y:00 SP:f4 ..-....C    3829222
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 19  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  19/$13
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3836404
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:22 X:00 Y:00 SP:f4 ..-....C    3848875
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 19  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  19/$13
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3856060
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:22 X:00 Y:00 SP:f4 ..-....C    3868534
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 19  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  19/$13
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3875716
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:22 X:00 Y:00 SP:f4 ..-....C    3888187
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 19  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  19/$13
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3895372
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:22 X:00 Y:00 SP:f4 ..-....C    3907846
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 19  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  19/$13
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3915028
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:22 X:00 Y:00 SP:f4 ..-....C    3927499
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 19  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  19/$13
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    3934684
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:21 X:00 Y:00 SP:f4 ..-....C    3947158
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 20  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  20/$14
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3954341
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:21 X:00 Y:00 SP:f4 ..-....C    3966811
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 20  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  20/$14
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3973997
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:21 X:00 Y:00 SP:f4 ..-....C    3986470
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 20  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  20/$14
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    3993653
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:21 X:00 Y:00 SP:f4 ..-....C    4006123
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 20  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  20/$14
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4013309
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:21 X:00 Y:00 SP:f4 ..-....C    4025782
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 20  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  20/$14
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4032965
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:21 X:00 Y:00 SP:f4 ..-....C    4045435
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 20  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  20/$14
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4052621
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:21 X:00 Y:00 SP:f4 ..-....C    4065094
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 20  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  20/$14
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4072277
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:21 X:00 Y:00 SP:f4 ..-....C    4084747
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 20  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  20/$14
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4091933
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:20 X:00 Y:00 SP:f4 ..-....C    4104406
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 21  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  21/$15
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4111590
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:20 X:00 Y:00 SP:f4 ..-....C    4124059
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 21  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  21/$15
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4131246
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:20 X:00 Y:00 SP:f4 ..-....C    4143718
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 21  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  21/$15
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4150902
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:20 X:00 Y:00 SP:f4 ..-....C    4163371
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 21  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  21/$15
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4170558
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:20 X:00 Y:00 SP:f4 ..-....C    4183030
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 21  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  21/$15
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4190214
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:20 X:00 Y:00 SP:f4 ..-....C    4202683
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 21  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  21/$15
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4209870
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:20 X:00 Y:00 SP:f4 ..-....C    4222342
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 21  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  21/$15
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4229526
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:20 X:00 Y:00 SP:f4 ..-....C    4241995
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 21  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  21/$15
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4249182
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1F X:00 Y:00 SP:f4 ..-....C    4261654
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 22  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  22/$16
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4268839
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1F X:00 Y:00 SP:f4 ..-....C    4281307
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 22  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  22/$16
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4288495
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1F X:00 Y:00 SP:f4 ..-....C    4300966
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 22  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  22/$16
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4308151
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1F X:00 Y:00 SP:f4 ..-....C    4320619
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 22  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  22/$16
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4327807
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1F X:00 Y:00 SP:f4 ..-....C    4340278
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 22  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  22/$16
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4347463
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1F X:00 Y:00 SP:f4 ..-....C    4359931
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 22  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  22/$16
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4367119
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1F X:00 Y:00 SP:f4 ..-....C    4379590
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 22  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  22/$16
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4386775
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1F X:00 Y:00 SP:f4 ..-....C    4399243
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 22  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  22/$16
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4406431
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1E X:00 Y:00 SP:f4 ..-....C    4418902
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 23  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  23/$17
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4426088
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1E X:00 Y:00 SP:f4 ..-....C    4438555
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 23  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  23/$17
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4445744
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1E X:00 Y:00 SP:f4 ..-....C    4458214
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 23  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  23/$17
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4465400
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1E X:00 Y:00 SP:f4 ..-....C    4477867
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 23  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  23/$17
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4485056
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1E X:00 Y:00 SP:f4 ..-....C    4497526
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 23  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  23/$17
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4504712
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1E X:00 Y:00 SP:f4 ..-....C    4517179
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 23  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  23/$17
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4524368
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1E X:00 Y:00 SP:f4 ..-....C    4536838
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 23  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  23/$17
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4544024
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1E X:00 Y:00 SP:f4 ..-....C    4556491
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 23  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  23/$17
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4563680
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1D X:00 Y:00 SP:f4 ..-....C    4576150
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 24  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  24/$18
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4583337
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1D X:00 Y:00 SP:f4 ..-....C    4595803
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 24  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  24/$18
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4602993
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1D X:00 Y:00 SP:f4 ..-....C    4615462
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 24  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  24/$18
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4622649
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1D X:00 Y:00 SP:f4 ..-....C    4635115
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 24  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  24/$18
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4642305
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1D X:00 Y:00 SP:f4 ..-....C    4654774
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 24  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  24/$18
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4661961
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1D X:00 Y:00 SP:f4 ..-....C    4674427
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 24  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  24/$18
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4681617
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1D X:00 Y:00 SP:f4 ..-....C    4694086
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 24  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  24/$18
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4701273
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1D X:00 Y:00 SP:f4 ..-....C    4713739
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 24  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  24/$18
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4720929
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1C X:00 Y:00 SP:f4 ..-....C    4733398
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 25  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  25/$19
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4740586
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1C X:00 Y:00 SP:f4 ..-....C    4753051
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 25  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  25/$19
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4760242
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1C X:00 Y:00 SP:f4 ..-....C    4772710
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 25  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  25/$19
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4779898
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1C X:00 Y:00 SP:f4 ..-....C    4792363
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 25  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  25/$19
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4799554
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1C X:00 Y:00 SP:f4 ..-....C    4812022
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 25  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  25/$19
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4819210
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1C X:00 Y:00 SP:f4 ..-....C    4831675
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 25  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  25/$19
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4838866
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1C X:00 Y:00 SP:f4 ..-....C    4851334
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 25  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  25/$19
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4858522
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1C X:00 Y:00 SP:f4 ..-....C    4870987
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 25  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  25/$19
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    4878178
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1B X:00 Y:00 SP:f4 ..-....C    4890646
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 26  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  26/$1a
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4897835
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1B X:00 Y:00 SP:f4 ..-....C    4910299
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 26  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  26/$1a
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4917491
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1B X:00 Y:00 SP:f4 ..-....C    4929958
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 26  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  26/$1a
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4937147
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1B X:00 Y:00 SP:f4 ..-....C    4949611
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 26  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  26/$1a
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4956803
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1B X:00 Y:00 SP:f4 ..-....C    4969270
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 26  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  26/$1a
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4976459
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1B X:00 Y:00 SP:f4 ..-....C    4988923
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 26  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  26/$1a
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    4996115
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1B X:00 Y:00 SP:f4 ..-....C    5008582
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 26  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  26/$1a
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5015771
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1B X:00 Y:00 SP:f4 ..-....C    5028235
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 26  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  26/$1a
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5035427
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1A X:00 Y:00 SP:f4 ..-....C    5047894
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 27  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  27/$1b
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5055084
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1A X:00 Y:00 SP:f4 ..-....C    5067547
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 27  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  27/$1b
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5074740
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1A X:00 Y:00 SP:f4 ..-....C    5087206
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 27  Channel: 7 *
+Monitor: #1 (Stop on store d011)   55/$037,  27/$1b
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5094396
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1A X:00 Y:00 SP:f4 ..-....C    5106859
+
+VSync: Sync reset
+VIC-II: VSP Bug: Line: 7/55  Cycle: 27  Channel: 7 *
+VIC-II: VSP Bug: further warnings supressed
+Monitor: #1 (Stop on store d011)   55/$037,  27/$1b
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5114052
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1A X:00 Y:00 SP:f4 ..-....C    5126518
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  27/$1b
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5133708
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1A X:00 Y:00 SP:f4 ..-....C    5146171
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  27/$1b
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5153364
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:1A X:00 Y:00 SP:f4 ..-....C    5165830
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  27/$1b
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5173020
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:1A X:00 Y:00 SP:f4 ..-....C    5185483
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  27/$1b
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5192676
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:19 X:00 Y:00 SP:f4 ..-....C    5205142
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  28/$1c
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5212333
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:19 X:00 Y:00 SP:f4 ..-....C    5224795
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  28/$1c
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5231989
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:19 X:00 Y:00 SP:f4 ..-....C    5244454
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  28/$1c
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5251645
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:19 X:00 Y:00 SP:f4 ..-....C    5264107
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  28/$1c
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5271301
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:19 X:00 Y:00 SP:f4 ..-....C    5283766
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  28/$1c
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5290957
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:19 X:00 Y:00 SP:f4 ..-....C    5303419
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  28/$1c
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5310613
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:19 X:00 Y:00 SP:f4 ..-....C    5323078
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  28/$1c
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5330269
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:19 X:00 Y:00 SP:f4 ..-....C    5342731
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  28/$1c
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5349925
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:18 X:00 Y:00 SP:f4 ..-....C    5362390
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  29/$1d
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5369582
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:18 X:00 Y:00 SP:f4 ..-....C    5382043
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  29/$1d
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5389238
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:18 X:00 Y:00 SP:f4 ..-....C    5401702
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  29/$1d
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5408894
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:18 X:00 Y:00 SP:f4 ..-....C    5421355
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  29/$1d
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5428550
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:18 X:00 Y:00 SP:f4 ..-....C    5441014
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  29/$1d
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5448206
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:18 X:00 Y:00 SP:f4 ..-....C    5460667
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  29/$1d
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5467862
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:18 X:00 Y:00 SP:f4 ..-....C    5480326
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  29/$1d
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5487518
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:18 X:00 Y:00 SP:f4 ..-....C    5499979
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  29/$1d
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5507174
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:17 X:00 Y:00 SP:f4 ..-....C    5519638
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  30/$1e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5526831
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:17 X:00 Y:00 SP:f4 ..-....C    5539291
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  30/$1e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5546487
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:17 X:00 Y:00 SP:f4 ..-....C    5558950
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  30/$1e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5566143
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:17 X:00 Y:00 SP:f4 ..-....C    5578603
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  30/$1e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5585799
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:17 X:00 Y:00 SP:f4 ..-....C    5598262
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  30/$1e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5605455
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:17 X:00 Y:00 SP:f4 ..-....C    5617915
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  30/$1e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5625111
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:17 X:00 Y:00 SP:f4 ..-....C    5637574
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  30/$1e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5644767
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:17 X:00 Y:00 SP:f4 ..-....C    5657227
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  30/$1e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5664423
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:16 X:00 Y:00 SP:f4 ..-....C    5676886
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  31/$1f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5684080
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:16 X:00 Y:00 SP:f4 ..-....C    5696539
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  31/$1f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5703736
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:16 X:00 Y:00 SP:f4 ..-....C    5716198
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  31/$1f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5723392
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:16 X:00 Y:00 SP:f4 ..-....C    5735851
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  31/$1f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5743048
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:16 X:00 Y:00 SP:f4 ..-....C    5755510
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  31/$1f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5762704
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:16 X:00 Y:00 SP:f4 ..-....C    5775163
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  31/$1f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5782360
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:16 X:00 Y:00 SP:f4 ..-....C    5794822
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  31/$1f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5802016
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:16 X:00 Y:00 SP:f4 ..-....C    5814475
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  31/$1f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5821672
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:15 X:00 Y:00 SP:f4 ..-....C    5834134
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  32/$20
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5841329
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:15 X:00 Y:00 SP:f4 ..-....C    5853787
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  32/$20
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5860985
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:15 X:00 Y:00 SP:f4 ..-....C    5873446
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  32/$20
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5880641
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:15 X:00 Y:00 SP:f4 ..-....C    5893099
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  32/$20
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5900297
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:15 X:00 Y:00 SP:f4 ..-....C    5912758
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  32/$20
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5919953
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:15 X:00 Y:00 SP:f4 ..-....C    5932411
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  32/$20
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5939609
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:15 X:00 Y:00 SP:f4 ..-....C    5952070
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  32/$20
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5959265
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:15 X:00 Y:00 SP:f4 ..-....C    5971723
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  32/$20
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    5978921
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:14 X:00 Y:00 SP:f4 ..-....C    5991382
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  33/$21
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    5998578
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:14 X:00 Y:00 SP:f4 ..-....C    6011035
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  33/$21
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6018234
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:14 X:00 Y:00 SP:f4 ..-....C    6030694
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  33/$21
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6037890
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:14 X:00 Y:00 SP:f4 ..-....C    6050347
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  33/$21
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6057546
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:14 X:00 Y:00 SP:f4 ..-....C    6070006
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  33/$21
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6077202
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:14 X:00 Y:00 SP:f4 ..-....C    6089659
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  33/$21
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6096858
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:14 X:00 Y:00 SP:f4 ..-....C    6109318
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  33/$21
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6116514
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:14 X:00 Y:00 SP:f4 ..-....C    6128971
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  33/$21
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6136170
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:13 X:00 Y:00 SP:f4 ..-....C    6148630
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  34/$22
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6155827
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:13 X:00 Y:00 SP:f4 ..-....C    6168283
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  34/$22
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6175483
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:13 X:00 Y:00 SP:f4 ..-....C    6187942
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  34/$22
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6195139
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:13 X:00 Y:00 SP:f4 ..-....C    6207595
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  34/$22
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6214795
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:13 X:00 Y:00 SP:f4 ..-....C    6227254
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  34/$22
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6234451
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:13 X:00 Y:00 SP:f4 ..-....C    6246907
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  34/$22
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6254107
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:13 X:00 Y:00 SP:f4 ..-....C    6266566
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  34/$22
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6273763
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:13 X:00 Y:00 SP:f4 ..-....C    6286219
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  34/$22
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6293419
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:12 X:00 Y:00 SP:f4 ..-....C    6305878
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  35/$23
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6313076
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:12 X:00 Y:00 SP:f4 ..-....C    6325531
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  35/$23
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6332732
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:12 X:00 Y:00 SP:f4 ..-....C    6345190
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  35/$23
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6352388
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:12 X:00 Y:00 SP:f4 ..-....C    6364843
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  35/$23
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6372044
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:12 X:00 Y:00 SP:f4 ..-....C    6384502
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  35/$23
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6391700
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:12 X:00 Y:00 SP:f4 ..-....C    6404155
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  35/$23
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6411356
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:12 X:00 Y:00 SP:f4 ..-....C    6423814
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  35/$23
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6431012
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:12 X:00 Y:00 SP:f4 ..-....C    6443467
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  35/$23
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6450668
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:11 X:00 Y:00 SP:f4 ..-....C    6463126
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  36/$24
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6470325
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:11 X:00 Y:00 SP:f4 ..-....C    6482779
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  36/$24
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6489981
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:11 X:00 Y:00 SP:f4 ..-....C    6502438
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  36/$24
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6509637
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:11 X:00 Y:00 SP:f4 ..-....C    6522091
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  36/$24
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6529293
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:11 X:00 Y:00 SP:f4 ..-....C    6541750
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  36/$24
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6548949
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:11 X:00 Y:00 SP:f4 ..-....C    6561403
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  36/$24
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6568605
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:11 X:00 Y:00 SP:f4 ..-....C    6581062
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  36/$24
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6588261
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:11 X:00 Y:00 SP:f4 ..-....C    6600715
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  36/$24
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6607917
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:10 X:00 Y:00 SP:f4 ..-....C    6620374
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  37/$25
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6627574
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:10 X:00 Y:00 SP:f4 ..-....C    6640027
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  37/$25
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6647230
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:10 X:00 Y:00 SP:f4 ..-....C    6659686
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  37/$25
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6666886
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:10 X:00 Y:00 SP:f4 ..-....C    6679339
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  37/$25
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6686542
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:10 X:00 Y:00 SP:f4 ..-....C    6698998
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  37/$25
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6706198
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:10 X:00 Y:00 SP:f4 ..-....C    6718651
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  37/$25
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6725854
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:10 X:00 Y:00 SP:f4 ..-....C    6738310
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  37/$25
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6745510
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:10 X:00 Y:00 SP:f4 ..-....C    6757963
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  37/$25
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6765166
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0F X:00 Y:00 SP:f4 ..-....C    6777622
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  38/$26
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6784823
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0F X:00 Y:00 SP:f4 ..-....C    6797275
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  38/$26
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6804479
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0F X:00 Y:00 SP:f4 ..-....C    6816934
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  38/$26
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6824135
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0F X:00 Y:00 SP:f4 ..-....C    6836587
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  38/$26
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6843791
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0F X:00 Y:00 SP:f4 ..-....C    6856246
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  38/$26
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6863447
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0F X:00 Y:00 SP:f4 ..-....C    6875899
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  38/$26
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6883103
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0F X:00 Y:00 SP:f4 ..-....C    6895558
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  38/$26
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6902759
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0F X:00 Y:00 SP:f4 ..-....C    6915211
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  38/$26
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    6922415
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0E X:00 Y:00 SP:f4 ..-....C    6934870
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  39/$27
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6942072
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0E X:00 Y:00 SP:f4 ..-....C    6954523
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  39/$27
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6961728
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0E X:00 Y:00 SP:f4 ..-....C    6974182
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  39/$27
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    6981384
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0E X:00 Y:00 SP:f4 ..-....C    6993835
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  39/$27
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7001040
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0E X:00 Y:00 SP:f4 ..-....C    7013494
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  39/$27
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7020696
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0E X:00 Y:00 SP:f4 ..-....C    7033147
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  39/$27
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7040352
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0E X:00 Y:00 SP:f4 ..-....C    7052806
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  39/$27
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7060008
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0E X:00 Y:00 SP:f4 ..-....C    7072459
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  39/$27
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7079664
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0D X:00 Y:00 SP:f4 ..-....C    7092118
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  40/$28
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7099321
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0D X:00 Y:00 SP:f4 ..-....C    7111771
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  40/$28
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7118977
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0D X:00 Y:00 SP:f4 ..-....C    7131430
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  40/$28
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7138633
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0D X:00 Y:00 SP:f4 ..-....C    7151083
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  40/$28
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7158289
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0D X:00 Y:00 SP:f4 ..-....C    7170742
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  40/$28
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7177945
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0D X:00 Y:00 SP:f4 ..-....C    7190395
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  40/$28
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7197601
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0D X:00 Y:00 SP:f4 ..-....C    7210054
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  40/$28
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7217257
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0D X:00 Y:00 SP:f4 ..-....C    7229707
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  40/$28
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7236913
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0C X:00 Y:00 SP:f4 ..-....C    7249366
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  41/$29
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7256570
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0C X:00 Y:00 SP:f4 ..-....C    7269019
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  41/$29
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7276226
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0C X:00 Y:00 SP:f4 ..-....C    7288678
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  41/$29
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7295882
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0C X:00 Y:00 SP:f4 ..-....C    7308331
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  41/$29
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7315538
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0C X:00 Y:00 SP:f4 ..-....C    7327990
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  41/$29
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7335194
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0C X:00 Y:00 SP:f4 ..-....C    7347643
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  41/$29
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7354850
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0C X:00 Y:00 SP:f4 ..-....C    7367302
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  41/$29
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7374506
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0C X:00 Y:00 SP:f4 ..-....C    7386955
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  41/$29
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7394162
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0B X:00 Y:00 SP:f4 ..-....C    7406614
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  42/$2a
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7413819
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0B X:00 Y:00 SP:f4 ..-....C    7426267
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  42/$2a
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7433475
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0B X:00 Y:00 SP:f4 ..-....C    7445926
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  42/$2a
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7453131
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0B X:00 Y:00 SP:f4 ..-....C    7465579
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  42/$2a
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7472787
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0B X:00 Y:00 SP:f4 ..-....C    7485238
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  42/$2a
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7492443
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0B X:00 Y:00 SP:f4 ..-....C    7504891
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  42/$2a
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7512099
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0B X:00 Y:00 SP:f4 ..-....C    7524550
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  42/$2a
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7531755
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0B X:00 Y:00 SP:f4 ..-....C    7544203
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  42/$2a
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7551411
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0A X:00 Y:00 SP:f4 ..-....C    7563862
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  43/$2b
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7571068
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0A X:00 Y:00 SP:f4 ..-....C    7583515
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  43/$2b
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7590724
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0A X:00 Y:00 SP:f4 ..-....C    7603174
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  43/$2b
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7610380
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0A X:00 Y:00 SP:f4 ..-....C    7622827
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  43/$2b
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7630036
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0A X:00 Y:00 SP:f4 ..-....C    7642486
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  43/$2b
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7649692
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0A X:00 Y:00 SP:f4 ..-....C    7662139
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  43/$2b
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7669348
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:0A X:00 Y:00 SP:f4 ..-....C    7681798
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  43/$2b
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7689004
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:0A X:00 Y:00 SP:f4 ..-....C    7701451
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  43/$2b
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7708660
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:09 X:00 Y:00 SP:f4 ..-....C    7721110
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  44/$2c
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7728317
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:09 X:00 Y:00 SP:f4 ..-....C    7740763
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  44/$2c
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7747973
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:09 X:00 Y:00 SP:f4 ..-....C    7760422
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  44/$2c
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7767629
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:09 X:00 Y:00 SP:f4 ..-....C    7780075
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  44/$2c
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7787285
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:09 X:00 Y:00 SP:f4 ..-....C    7799734
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  44/$2c
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7806941
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:09 X:00 Y:00 SP:f4 ..-....C    7819387
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  44/$2c
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7826597
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:09 X:00 Y:00 SP:f4 ..-....C    7839046
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  44/$2c
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7846253
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:09 X:00 Y:00 SP:f4 ..-....C    7858699
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  44/$2c
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    7865909
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:08 X:00 Y:00 SP:f4 ..-....C    7878358
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  45/$2d
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7885566
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:08 X:00 Y:00 SP:f4 ..-....C    7898011
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  45/$2d
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7905222
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:08 X:00 Y:00 SP:f4 ..-....C    7917670
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  45/$2d
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7924878
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:08 X:00 Y:00 SP:f4 ..-....C    7937323
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  45/$2d
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7944534
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:08 X:00 Y:00 SP:f4 ..-....C    7956982
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  45/$2d
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7964190
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:08 X:00 Y:00 SP:f4 ..-....C    7976635
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  45/$2d
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    7983846
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:08 X:00 Y:00 SP:f4 ..-....C    7996294
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  45/$2d
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8003502
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:08 X:00 Y:00 SP:f4 ..-....C    8015947
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  45/$2d
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8023158
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  30/$1e
+.C:40e3  60          RTS            - A:07 X:00 Y:00 SP:f4 ..-....C    8035617
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  46/$2e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8042815
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:07 X:00 Y:00 SP:f4 ..-....C    8055266
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  46/$2e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8062471
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:07 X:00 Y:00 SP:f4 ..-....C    8074922
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  46/$2e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8082127
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:07 X:00 Y:00 SP:f4 ..-....C    8094578
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  46/$2e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8101783
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:07 X:00 Y:00 SP:f4 ..-....C    8114234
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  46/$2e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8121439
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:07 X:00 Y:00 SP:f4 ..-....C    8133890
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  46/$2e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8141095
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:07 X:00 Y:00 SP:f4 ..-....C    8153546
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  46/$2e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8160751
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:07 X:00 Y:00 SP:f4 ..-....C    8173202
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  46/$2e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8180407
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:06 X:00 Y:00 SP:f4 ..-....C    8192858
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  47/$2f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8200064
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:06 X:00 Y:00 SP:f4 ..-....C    8212514
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  47/$2f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8219720
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:06 X:00 Y:00 SP:f4 ..-....C    8232170
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  47/$2f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8239376
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:06 X:00 Y:00 SP:f4 ..-....C    8251826
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  47/$2f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8259032
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:06 X:00 Y:00 SP:f4 ..-....C    8271482
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  47/$2f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8278688
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:06 X:00 Y:00 SP:f4 ..-....C    8291138
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  47/$2f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8298344
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:06 X:00 Y:00 SP:f4 ..-....C    8310794
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  47/$2f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8318000
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:06 X:00 Y:00 SP:f4 ..-....C    8330450
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  47/$2f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8337656
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:05 X:00 Y:00 SP:f4 ..-....C    8350106
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  48/$30
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8357313
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:05 X:00 Y:00 SP:f4 ..-....C    8369762
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  48/$30
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8376969
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:05 X:00 Y:00 SP:f4 ..-....C    8389418
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  48/$30
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8396625
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:05 X:00 Y:00 SP:f4 ..-....C    8409074
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  48/$30
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8416281
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:05 X:00 Y:00 SP:f4 ..-....C    8428730
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  48/$30
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8435937
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:05 X:00 Y:00 SP:f4 ..-....C    8448386
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  48/$30
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8455593
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:05 X:00 Y:00 SP:f4 ..-....C    8468042
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  48/$30
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8475249
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:05 X:00 Y:00 SP:f4 ..-....C    8487698
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  48/$30
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8494905
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:04 X:00 Y:00 SP:f4 ..-....C    8507354
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  49/$31
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8514562
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:04 X:00 Y:00 SP:f4 ..-....C    8527010
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  49/$31
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8534218
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:04 X:00 Y:00 SP:f4 ..-....C    8546666
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  49/$31
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8553874
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:04 X:00 Y:00 SP:f4 ..-....C    8566322
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  49/$31
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8573530
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:04 X:00 Y:00 SP:f4 ..-....C    8585978
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  49/$31
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8593186
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:04 X:00 Y:00 SP:f4 ..-....C    8605634
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  49/$31
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8612842
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:04 X:00 Y:00 SP:f4 ..-....C    8625290
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  49/$31
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8632498
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:04 X:00 Y:00 SP:f4 ..-....C    8644946
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  49/$31
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8652154
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:03 X:00 Y:00 SP:f4 ..-....C    8664602
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  50/$32
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8671811
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:03 X:00 Y:00 SP:f4 ..-....C    8684258
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  50/$32
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8691467
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:03 X:00 Y:00 SP:f4 ..-....C    8703914
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  50/$32
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8711123
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:03 X:00 Y:00 SP:f4 ..-....C    8723570
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  50/$32
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8730779
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:03 X:00 Y:00 SP:f4 ..-....C    8743226
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  50/$32
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8750435
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:03 X:00 Y:00 SP:f4 ..-....C    8762882
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  50/$32
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8770091
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:03 X:00 Y:00 SP:f4 ..-....C    8782538
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  50/$32
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8789747
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:03 X:00 Y:00 SP:f4 ..-....C    8802194
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  50/$32
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8809403
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:02 X:00 Y:00 SP:f4 ..-....C    8821850
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  51/$33
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8829060
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:02 X:00 Y:00 SP:f4 ..-....C    8841506
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  51/$33
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8848716
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:02 X:00 Y:00 SP:f4 ..-....C    8861162
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  51/$33
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8868372
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:02 X:00 Y:00 SP:f4 ..-....C    8880818
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  51/$33
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8888028
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:02 X:00 Y:00 SP:f4 ..-....C    8900474
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  51/$33
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8907684
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:02 X:00 Y:00 SP:f4 ..-....C    8920130
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  51/$33
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8927340
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:02 X:00 Y:00 SP:f4 ..-....C    8939786
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  51/$33
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8946996
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:02 X:00 Y:00 SP:f4 ..-....C    8959442
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  51/$33
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    8966652
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:01 X:00 Y:00 SP:f4 ..-....C    8979098
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  52/$34
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    8986309
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:01 X:00 Y:00 SP:f4 ..-....C    8998754
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  52/$34
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    9005965
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:01 X:00 Y:00 SP:f4 ..-....C    9018410
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  52/$34
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    9025621
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:01 X:00 Y:00 SP:f4 ..-....C    9038066
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  52/$34
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    9045277
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:01 X:00 Y:00 SP:f4 ..-....C    9057722
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  52/$34
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    9064933
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:01 X:00 Y:00 SP:f4 ..-....C    9077378
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  52/$34
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    9084589
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:01 X:00 Y:00 SP:f4 ..-....C    9097034
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  52/$34
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    9104245
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:01 X:00 Y:00 SP:f4 ..-....C    9116690
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  52/$34
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    9123901
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:00 X:00 Y:00 SP:f4 ..-...ZC    9136346
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  53/$35
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    9143558
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:00 X:00 Y:00 SP:f4 ..-...ZC    9156002
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  53/$35
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    9163214
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:00 X:00 Y:00 SP:f4 ..-...ZC    9175658
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  53/$35
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    9182870
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:00 X:00 Y:00 SP:f4 ..-...ZC    9195314
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  53/$35
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    9202526
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:00 X:00 Y:00 SP:f4 ..-...ZC    9214970
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  53/$35
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    9222182
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:00 X:00 Y:00 SP:f4 ..-...ZC    9234626
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  53/$35
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    9241838
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:00 X:00 Y:00 SP:f4 ..-...ZC    9254282
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  53/$35
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    9261494
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  23/$17
+.C:40e3  60          RTS            - A:00 X:00 Y:00 SP:f4 ..-...ZC    9273938
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  53/$35
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    9281150
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  30/$1e
+.C:40e3  60          RTS            - A:27 X:00 Y:00 SP:f4 ..-....C    9293601
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  14/$0e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    9300767
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:27 X:00 Y:00 SP:f4 ..-....C    9313243
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  14/$0e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    9320423
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:27 X:00 Y:00 SP:f4 ..-....C    9332902
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  14/$0e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    9340079
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:27 X:00 Y:00 SP:f4 ..-....C    9352555
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  14/$0e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    9359735
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:27 X:00 Y:00 SP:f4 ..-....C    9372214
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  14/$0e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    9379391
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:27 X:00 Y:00 SP:f4 ..-....C    9391867
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  14/$0e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    9399047
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:27 X:00 Y:00 SP:f4 ..-....C    9411526
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  14/$0e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    9418703
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:27 X:00 Y:00 SP:f4 ..-....C    9431179
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  14/$0e
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 N.-..I..    9438359
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  19/$13
+.C:40e3  60          RTS            - A:26 X:00 Y:00 SP:f4 ..-....C    9450838
+
+VSync: Sync reset
+Monitor: #1 (Stop on store d011)   55/$037,  15/$0f
+.C:4329  8E 11 D0    STX $D011      - A:18 X:1F Y:00 SP:f3 ..-..I..    9458016
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 40e3)  253/$0fd,  16/$10
+.C:40e3  60          RTS            - A:26 X:00 Y:00 SP:f4 ..-....C    9470491
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 5. Emulation of memory corruption is disabled.

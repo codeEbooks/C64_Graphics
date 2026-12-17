@@ -91,6 +91,7 @@ What is not here: the ROMs of the C64, which come with VICE and belong to their 
 | `ch33` | 33. FLD, tech-tech, and DYCP: moving what should not move |
 | `ch34` | 34. FLI: new colours on every line |
 | `ch35` | 35. More colours: sprite overlays, interlace, and mixed modes |
+| `ch36` | 36. Dangerous tricks: VSP, line crunch, and sprite stretching |
 | `ch37` | 37. Inside the VIC-II: one raster line, rebuilt |
 
-There is no chapter 36 in this edition: the book goes from chapter 35 to chapter 37.
+**Before you run `ch36` on a real C64.** VSP, the first of chapter 36's tricks, can change bytes of memory on some real machines, and `ch36/vspbug.prg` is written to show that damage. The book runs these programs in VICE; read the chapter, and its rule for keeping a program safe (`ch36/vspsafe.asm`), before you try them on hardware.

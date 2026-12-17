@@ -9,10 +9,10 @@ that VICE is 3.10; that every photograph of day 0 comes out the same twice
 and the same as the one kept in day0/shots; that a joystick held from
 power-on reaches the program; and that the geometry measured on day 0 is
 what meas_day0.py measures today. Then the cycle instrument, every chapter
-and appendices A to H, each in the order it was written:
-sources, programs,
-photographs, measurements; and
-verify.py, which reassembles every program and tokenizes every BASIC one.
+in the order it was written, and appendices A to H (chapter 36, written
+last, comes before them, because appendices A, C, D and E count its
+programs): sources, programs, photographs, measurements; and verify.py,
+which reassembles every program and tokenizes every BASIC one.
 """
 import glob, json, os, shutil, subprocess, sys, tempfile, filecmp
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -1792,6 +1792,75 @@ check(r.returncode == 0 and now32 == kept32
       f"and frames, and paints every photograph again without a pixel wrong; the files on "
       f"the disks are the model's, and the source that W wrote assembles to the poses it "
       f"was written from; meas32.json unchanged")
+# chapter 36, Dangerous tricks: VSP, line crunch, and sprite stretching
+CH36 = os.path.join(ROOT, "ch36")
+os.chdir(CH36)
+sys.path.insert(0, CH36)
+import gen36, cap36, meas36
+g36 = os.path.join(tmp, "g36")
+os.makedirs(os.path.join(g36, "ch36"))
+for d in ("tools", "ch22", "ch23", "ch24", "ch30", "ch33"):
+    os.symlink(os.path.join(ROOT, d), os.path.join(g36, d))
+shutil.copy("gen36.py", os.path.join(g36, "ch36"))
+for inc in ("vic.inc", "stub.inc"):
+    shutil.copy(os.path.join(ROOT, inc), g36)
+subprocess.run([sys.executable, os.path.join(g36, "ch36", "gen36.py")], check=True,
+               capture_output=True)
+BIN36 = sorted(gen36.binaries())
+names = list(gen36.sources()) + ["vic.inc", "stub.inc", "stable.inc"] + BIN36
+check(all(filecmp.cmp(os.path.join(g36, "ch36", n), n, shallow=False) for n in names),
+      f"gen36.py writes the {len(gen36.PROGRAMS)} sources of chapter 36 as they are, and "
+      f"the {len(BIN36)} files of letters and shapes")
+for prog in gen36.PROGRAMS:
+    out = os.path.join(tmp, "c36_" + prog + ".prg")
+    subprocess.run(["acme", "-f", "cbm", "-o", out, prog + ".asm"], check=True)
+    check(filecmp.cmp(out, prog + ".prg", shallow=False), f"ch36/{prog}.asm assembles to {prog}.prg")
+s36 = os.path.join(tmp, "s36")
+os.makedirs(s36)
+def same36(name, files):
+    ok = all(filecmp.cmp(os.path.join(s36, f), os.path.join("shots", f), shallow=False)
+             for f in files)
+    logs = [open(os.path.join(d, name + ".log"), encoding="latin-1").read() for d in (s36, "shots")]
+    stops = [meas36.STOP.findall(t) for t in logs]
+    return ok and stops[0] == stops[1] and len(stops[0]) > 0
+same = []
+for name in cap36.JOBS:
+    cap36.take(name, s36)
+    same.append(same36(name, [name + ".png", name + "_ram.bin", name + "_io.bin",
+                              name + ".frame"]))
+cap36.sweep(s36)
+same.append(same36("vspsweep", ["vspsweep.png"]))
+check(all(same), f"ch36: all {len(cap36.JOBS)} photographs and the sweep of vsp.prg taken "
+                 "again, identical to shots/, with the same memory saved and every stop of "
+                 "the monitor at the same clock: each store to the VIC-II, the screen and "
+                 "the Color RAM, and each step of the programs")
+same = []
+for name in cap36.BUGJOBS:
+    cap36.take_bug(name, s36)
+    files = [f for f in (name + ".png", name + "_ram.bin")
+             if os.path.exists(os.path.join("shots", f))]
+    same.append(same36(name, files)
+                and os.path.exists(os.path.join(s36, name + "_ram.bin"))
+                == os.path.exists(os.path.join("shots", name + "_ram.bin")))
+check(all(same), f"ch36: all {len(cap36.BUGJOBS)} runs of vspsafe.prg and vspbug.prg with "
+                 f"{len(cap36.SEEDS)} seeds, VICE's VSP damage on and off, run again: the "
+                 "same photographs, the same RAM at the end, the handler's starts at the "
+                 "same clock")
+kept36 = {k: v for k, v in json.load(open("meas36.json")).items() if k != "versions"}
+r = subprocess.run([sys.executable, "meas36.py"], capture_output=True, text=True)
+now36 = {k: v for k, v in json.load(open("meas36.json")).items() if k != "versions"}
+bug36 = now36["bug"].values()
+check(r.returncode == 0 and now36 == kept36 and not any(now36["wrong"].values())
+      and all(any(v.values()) for v in now36["moved"].values()) and now36["sweep"]["rule"]
+      and all(b["vspsafe"]["survived"] and b["vspsafe"]["all_fragile"]
+              and b["vspsafe"]["safe"] == 0 for b in bug36)
+      and all(b["vspbug"]["survived"] == b["channel7_safe"] for b in bug36),
+      "ch36: every photograph painted again, Bauer's counters cycle by cycle over two "
+      "frames, without a pixel wrong, and with pixels wrong as soon as any of the four "
+      "rules moves; the late store in cycle 14 + d for all 40 d; the rows crunched and the "
+      "sprites' rows as planned; vspsafe.prg alive with every seed and only fragile bytes "
+      "changed, vspbug.prg dead with every seed whose channel 7 is unsafe; meas36.json "
+      "unchanged but for the tools' versions")
 # appendix A, The VIC-II registers, bit by bit
 APPA = os.path.join(ROOT, "appA")
 os.chdir(APPA)
