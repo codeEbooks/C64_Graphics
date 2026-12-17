@@ -1,0 +1,494 @@
+Chapter 1
+
+1. 72: 9 cycles of 8 pixels each.
+2. 6 + 2 + 2 + 3 = 13 cycles; stripes of 104 pixels.
+3. On PAL yes: 19,656 = 13 × 1,512. On a 6567R8 yes as well: 17,095 = 13 × 1,315. Each frame starts at the same point of the loop. The colours still change.
+4. 6569: 19,656 cycles, 50.12 frames a second; 6567R8: 17,095 cycles, 59.83 frames a second; 6567R56A: 16,768 cycles, 60.99 frames a second.
+5. A PAL line is 63 cycles, 7 turns of the loop exactly, so each line starts at the same point of it. An NTSC line is 65: 2 cycles over, so each line starts 16 pixels further into the loop.
+6. On the 6567R8 they move 32 pixels back along the beam's path (4 cycles: 17,095 = 9 × 1,899 + 4). beam_slow.prg's move 8 pixels on, one cycle (19,656 = 11 × 1,787 − 1).
+7. ORA #%00000011.
+8. AND #%01111111.
+9. The byte itself: each EOR turns every bit over, and the second turns it back.
+10. 11 dark grey: the low four bits of the cell's byte in screen memory.
+11. 8,000 + 1,000 = 9,000 bytes, 13.7% of 65,536.
+12. 512, every pixel of the eight bytes the bar crossed: ORA with the mask meant for AND turns on the seven other bits, and the bar's own bit was on already.
+
+Chapter 2
+
+1. A line is 63 cycles, 3 turns of 21 exactly: every line starts at the same point of the loop.
+2. 20 or 21 of 63.
+3. 19 cycles of 8 pixels: 152 pixels, the move meas02.py finds.
+4. 1,449 of 19,656 cycles, 7.4%.
+5. LDA $D016, ORA #%00010000, STA $D016.
+6. Bits 7 and 6: they are not there, and read as 1.
+7. They change by themselves between two reads: the line in $D012 and in bit 7 of $D011, the interrupt latch in $D019, and the collision registers, which a read clears.
+8. Top 4, bottom 4, left 7, right 9: a window of 304 × 192. Of the frame's edge cells, 4 lines of the top row show, 4 of the bottom, 1 column of the left and 0 of the right.
+9. The most: hires bitmap, 98.5% of the pixels. The least: standard characters, 94.6%.
+10. Standard characters: 3,048; multicolour characters: 3,048; extended background: 1,512; hires bitmap: 9,000; multicolour bitmap: 9,000.
+11. INC writes twice: first the value it read, unchanged, then the new one. Each write to a colour register leaves a dot on the 8565; STA writes once, and dots_sta.prg leaves 2 dots for its two STAs.
+12. %01. Yes: bank2.prg shows text, not the checkerboard; the VIC-II finds the character ROM at $9000.
+
+Chapter 3
+
+1. After the load address, 0B 08 is the link to the next line, EA 07 the number 2026, 9E the token of SYS, 32 30 36 34 the characters 2064 and 00 the end of the line; 00 00 end the program. The first instruction is 78, SEI, at $0810, the 18th byte of the file.
+2. The photograph is taken when the emulated C64 has run a number of cycles, -limitcycles, and the C64's cycles are the same whether the computer runs them fast or slowly. With no sound emulated, nothing in the lab depends on the computer's own time.
+3. 8 frames: 157,248 cycles, 0.16 s, to within a frame either way.
+4. PAL: 153 frames of 19,656 cycles at 985,248 a second, 3.05 s. NTSC: 182 frames of 17,095 cycles at 1,022,727, 3.04 s. BASIC takes the same time to start on both; the NTSC frame is shorter.
+5. Column 100 + 8 = 108, row 80 + 1 − 16 = 65: line 81, the line after Y.
+6. Autostart switches warp on while it loads a program, so the three seconds of start-up take a fraction of a second of the computer's time, and the rest of the four seconds is spent at the C64's own speed: 186-188 frames, 3.73 s of the C64's time.
+7. The loop that waits, CMP RASTER and BNE, takes 4 + 3 = 7 cycles: the line changes somewhere inside one turn, and the program leaves the loop at one of seven cycles, 3 to 9.
+8. INC 6, BNE taken 3; then twice LDA 4, four LSR 8, TAX 2, LDA abs,X 4, STA 4, LDA 4, AND 2, TAX 2, LDA abs,X 4, STA 4, which is 38: 9 + 2 × 38 = 85.
+9. 72 75 6E 3A: ASCII. As screen codes $72, $75 and $6E are graphics characters; $3A is the colon in ASCII and in screen codes alike, like the digits $30-$39 and the space $20.
+10. Black and white. Every grey went up by a quarter: 44 to 55, 6C to 87, 95 to BA; black, 0, stays 0, and white cannot go above FF.
+11. cover.asm is not a program to load: it is the ten bytes printed on the front cover, assembled with -f plain, which writes no load address.
+12. 9, brown: both print as grey $3D. Brown, the higher number of the pair, carries the diagonal hatch, and the legend under an index photograph shows it.
+
+Chapter 4
+
+1. POKE 2023,2 and POKE 56295,2: the cell is the 1,000th, number 999, in the screen at 1024 and in Color RAM at 55296; red is 2 as well.
+2. Nothing: the second KERNAL fills Color RAM with the background's colour when it clears the screen, 6 after power-on, and the letter is blue on a blue background.
+3. 2 bytes of load address, 12 of the line 2026 SYS2064 (link, line number, token, four digits, the zero that ends it, and the two zeros that end the program), 3 of padding to $0810, and 21 of program: four LDA and STA pairs of 5 bytes, and RTS.
+4. 2026 = 7 × 256 + 234: $07EA. The 6510 keeps the low byte first: $EA, then $07.
+5. 7,114 / 63 = 112.9 lines; 19,656 / 7,114 = 2.76, so two in a frame, and part of a third. pokes.bas made 2.55 a frame with its GOTO and the interrupts.
+6. Column 8 × 12 + 1 = 97, row 150: in a photograph with debug borders, row r is line r.
+7. X = 24, Y = 50: the window begins at sprite X 24 and on line 51, and a sprite's top row is on line Y + 1.
+8. Byte 62, the last of the bottom row, 0, to $037E, 894.
+9. The loop reads $D012 once every 9 cycles, in the fourth cycle of LDA, so the first read that sees line 150 falls in one of its cycles 1 to 9. CMP, BNE not taken, LDA # and the STA's own four cycles put the write 10 cycles after the read.
+10. The KERNAL's interrupt came every 16,376 to 16,469 cycles, and a frame is 19,656: there is never a whole frame between two of them. The monitor counted 1,315 between the first and the last of 1,072 bars.
+11. Lines 256 to 311 read as 0 to 55 in $D012. Lines 56 to 255 come once a frame: a bar at 60 to 70 has no twin.
+12. Only the twin: it would wait for line 18 + 256 = 274 and draw the bar from there to line 286.
+
+Chapter 5
+
+1. Line 256 + $2A = 256 + 42 = 298. No: the 6567R8's last line is 262.
+2. 0 at the change to 256 (the ninth bit still 0, RASTER already 0) and 256 at the end of the frame (the ninth bit still 1, RASTER already 0). Both are lines that exist, so the map marks them as seen; only the counters of raster.prg tell the cases apart (126 and 106 on the 6569).
+3. Each read would fall a cycle earlier in its line than the one before, so once every 63 blocks the same line is read twice: a difference of 00 every 63 blocks.
+4. Its line is 64 cycles, as long as the block: every read falls at the same place in its line and the line goes up by one each time. Blocks of 63 or 65 cycles show a skip or a repeat every 64 blocks.
+5. The timer gains two cycles a frame on the beam, so a line every 63 / 2 = 31.5 frames: 31 and 32 in turn.
+6. 312 × 65 = 20,280 cycles.
+7. 30,074.7 frames begin in ten minutes: 30,074 or 30,075, depending on where the first tick falls. In one minute it counted 3,008.
+8. Four, lines 51 to 54, with YSCROLL 3 (the row is lines 51-58 and the window opens at 55). With YSCROLL 0 the row is lines 48-55: seven hidden, only line 55 shows.
+9. Five: the window ends at X 334, so X 330 to 334.
+10. 1: lines 243 to 246 of row 24 are inside the window, and the sprite would touch the reverse spaces there.
+11. Only the border: DEN is 0 in line $30 (48), so there are no bad lines, and 0 again in line 51, where the window would open, so it stays shut until the next frame.
+12. XSCROLL 4 to 7 and YSCROLL 4 to 7: the line characters use only rows and columns 3 and 4 of their cells, and those must fall inside X 31-334 and lines 55-246.
+
+Chapter 6
+
+1. $3C: 3 in bits 4-7 (3 KB) and 6 in bits 1-3 (6 × 2 KB). Bit 0 does not matter.
+2. The screen at $8000 + 2 × $400 = $8800, the characters at $8000 + 2 × $800 = $9000, where the VIC-II of bank 2 sees the character ROM: the upper-case set, whatever the RAM there holds.
+3. $94: AND #%11111100 clears bits 0-1, and bank 3 is %00, so ORA adds nothing.
+4. $DD02 is $3F: bits 6 and 7 are inputs, the serial bus's clock and data lines. A store does not reach them; a read gives the lines. Both were high after the store, and the clock line only because the store released it: before, bit 4 was 1 and the line was held low, and bit 6 read 0.
+5. Six: $8000, $8800, $A000, $A800, $B000 and $B800. At $9000 and $9800 the VIC-II sees the ROM. Under the BASIC ROM, $A000-$BFFF, it sees the RAM.
+6. From cell 512, row 12, column 32: cell n is bytes 8n to 8n + 7 of the bitmap, so cell 512 starts at $1000, where the ROM is.
+7. 13 × 64 = 832 = $0340 in bank 0, and $C340 in bank 3.
+8. The last eight bytes of the screen's kilobyte, $CFF8-$CFFF. Block 64 is $C000 + 64 × 64 = $D000: the RAM under the I/O, which the VIC-II sees.
+9. $32: bits 0-2 = %010, as measured in port.prg.
+10. Color RAM has four bits; the other four, on a read, are whatever was on the bus. The test needs AND #$0F between the two.
+11. 112 sprites: the 16 KB less the screen's kilobyte ($5C00) and the bitmap's 8 KB ($6000) leave $4000-$5BFF, 7,168 bytes, blocks 0 to 111.
+12. 64 to 127, in banks 0 and 2: blocks 64-127 are $1000-$1FFF of the bank.
+
+Chapter 7
+
+1. 30 is $1E; only the low four bits count, $E: 14 light blue.
+2. 14 light blue: both are 118 on the 6569.
+3. 5; 2 red, 6 blue, 9 brown, 11 dark grey.
+4. 2 red (78), 14 light blue (118), 5 green (128), 7 yellow (195).
+5. 61, 118, 164, 255: it never steps back.
+6. 7 times; the largest is from 1 white to 2 red, 177 steps.
+7. They have the same luminance, 93 on the 6569, and grey is luminance alone.
+8. 6 blue and 9 brown: their hues are 156 degrees apart, and 22% of the colour is left.
+9. 2 / 7,881,984 s = 253.7 ns.
+10. 3.941 MHz: under the luminance's 5.0 MHz, far above the colour's 1.3 MHz.
+11. 60 steps, against 57: a little more.
+12. 7 yellow against 13 light green (975) and 6 blue against 9 brown (78): 1,053 of 7,182, 14.7%.
+
+Chapter 8
+
+1. Screen code 13 ($0D); PETSCII $4D, 77. scr subtracts $40 from codes $40-$5F.
+2. Code 65 is $41: in set 1 the spade of the graphics half, in set 2 the capital A. The byte is the same; the set decides.
+3. Cell 703 of 1,000: the screen at $0400 + 703 = $06BF, its colour at $DABF.
+4. Yes. A screen starts on a kilobyte, so its low byte is $00, like Color RAM's: row r's low byte is 40 × r mod 256 for every screen. Only rowhi changes.
+5. In the loop that subtracts a power of ten: 65535 has 19 subtractions in its first four digits (6 + 5 + 5 + 3), 0 none: about 37 cycles each.
+6. 19.4 times: 14,343 cycles against 738. STROUT sends each character to CHROUT, which converts it, finds the cell, sets the colour and moves the cursor.
+7. Offsets $2E8-$2FF, cells 744-767: the third store reaches $2FF, the fourth starts at $2E8. Twenty-four cells, in each memory.
+8. 5,971 bytes longer, for 4,968 cycles: 0.83 of a cycle a byte.
+9. 39,684-39,691 cycles: 630 raster lines, 2.02 frames.
+10. $0D and $8D, the two RETURNs, and $14, DEL: the cell stays blank. scr gives $8D, $CD and $94: the reversed shapes the other control codes get.
+11. With AND #$3F: hello, all small letters. Without it: [H]ELLO, the H reversed and the rest capitals.
+12. 21 of the 32: the twelve letters turn small, and the corners, the ball and the four triangles take other shapes. The mountains lose their slopes.
+
+Chapter 9
+
+1. Code × 8 from the start of the set: $D008-$D00F in the ROM, $3008-$300F in the copy.
+2. $1A: the screen's kilobyte, 1, in bits 4-7, and $2800 / $800 = 5 in bits 1-3.
+3. copyrom 17.0 cycles a byte, copyfast 10.4. copyrom's loop is LDA (zp),Y 5, STA (zp),Y 6, INY 2, BNE 3: 16 cycles; copyfast's is LDA abs,X 4 and STA abs,X 5, with INX and BNE shared by eight bytes. The rest is the bad lines: 1,804 and 1,201 cycles.
+4. For example `....#...` / `....##..` / `#######.` / `########` / `#######.` / `....##..` / `....#...` / `........`, under a line `glyph $5C arrow`: the bytes $08, $0C, $FE, $FF, $FE, $0C, $08, $00.
+5. $40-$57, 24 codes; 192 bytes; $3200-$32BF.
+6. As cells 1,920 bytes (960 codes and 960 colours); as tiles 344; as blocks of tiles 208.
+7. 20 × 12 = 240 tiles; 10 × 6 = 60 blocks.
+8. 64 cells change; it writes no byte of the screen, only the eight of the glyph.
+9. 452 cycles: 7.2 lines, 2.3% of the frame.
+10. Shift 7: 1,306 cycles, against at most 376 for b, 930 saved, for 128 bytes of table.
+11. 8 × 128 = 1,024 bytes. A ball 16 pixels wide spans three cells: 8 shifts × 3 glyphs × 8 bytes = 192 bytes.
+12. 259 bytes, 32 whole glyphs. The KERNAL's handler reads $DC0D to tell the CIA the interrupt was seen, but with the I/O out it reads the character ROM: the CIA keeps asking, and after RTI the next interrupt starts at once. The handler runs every 2,232-2,461 cycles, and the copy never gets another instruction.
+
+Chapter 10
+
+1. A multicolour cell, since 13 has bit 3 set: 00 shows 0 ($D021), 01 9 ($D022), 10 12 ($D023), and 11 shows 5, green: 13 − 8.
+2. No. 14 has bit 3 set, so the cells turn multicolour; a hires cell has only colours 0-7. The nearest is 6, blue, or a shared colour in a multicolour glyph drawn for it.
+3. For example `.##.` / `#..#` / `#..#` / `.##.` / `.#..` / `.##.` / `.#..` / `.##.`, under the lines `shared 0 9 12` and `glyph $53 key colour 7`: the bytes $3C, $C3, $C3, $3C, $30, $3C, $30, $3C.
+4. 19 glyphs, 152 bytes, codes $40-$52: $3200-$3297.
+5. The glyphs keep chapter 9's codes, so its tiles, map and routine serve as they are; only the glyphs and the colour tables changed. 50,706 cycles, against 50,882: the same code, with the bad lines falling elsewhere.
+6. 42: 8 pixels of pair 00 and 34 of pair 01, the brown. The 22 pixels in its own colour, 5, green, pair 11, hide it and set its bit; the grass has no pair 10.
+7. C is code 3; background 2 is bits 7-6 = 10: $80 + 3 = $83.
+8. 64: the code's low six bits. Set 2's first 64 are @, the lower-case letters, signs and digits, so capitals are out of reach.
+9. 1,049 cycles, for 48 codes; no byte of Color RAM.
+10. inv_den.prg, 31,222 cycles against 32,956: with DEN at 0 there are no bad lines. The three invalid modes cost what the text mode costs; the 420 cycles left are the sprites' DMA.
+11. Sprites 0 and 1: $D01F = %00000011. The third lies on reversed spaces, $A0, and with ECM the VIC-II fetches the glyph of $A0 AND $3F = $20, a space: nothing to touch.
+12. Line 130, cycle 12, and line 170, cycle 9: in the left border, before the window starts, on the empty last line of rows 9 and 14, so no pixel of text is cut in two.
+
+Chapter 11
+
+1. Row of cells 6, column 12, line 2 of the cell: $2000 + 320 × 6 + 8 × 12 + 2 = $27E2. The bit is 4 from the left, bit 3: $08.
+2. Bank 2 is $8000-$BFFF, $DD00's bits 1-0 at %01: the screen at $8000 + $0400 = $8400, the bitmap at $8000 + $2000 = $A000. The ROM's image lies at $9000-$9FFF, under neither of them.
+3. Ink 14, light blue, where the cell's bits are 1, and paper 6, blue, where they are 0.
+4. 77 of 304: 212 turned cyan and 15 red, in 38 of its 55 cells. The red line was drawn last, so every cell it touched took its ink, and nothing came after it.
+5. 63-64 cycles of its own, with the JSR and the RTS; 63-107 on the screen, 67.2 on average, with the bad lines. With the loop around it the curve took 83.9 cycles a pixel: about 234 pixels a frame.
+6. It is a vertical line: Y is the longer axis and dx is 0, so the error never goes below 0 and X never moves. Each pixel is one step of Y and one subtraction: 100.7 cycles against 133.8 for the line to (0, 0), where X steps every pixel with a 16-bit count and Y every 1.6 pixels.
+7. 248 pixels: some are drawn twice. At v = 0 the eight points are four pixels, (cx ± u, cy) and (cx, cy ± u), each drawn twice; at the last step u = v, and the swapped points are the first four again. 256 − 248 = 8.
+8. Pixels 16-140 cross 16 cells: 16 bytes, the two ends with their masks and 14 whole ones. 740-744 cycles a span, against 125 plots at 63 or more: 7,875 cycles.
+9. 95,729 cycles against 44,862: 2.13 times. It pays in memory: 104 bytes of code against 24, 32 stores where clear1 has one.
+10. Line 251 is in the lower border, after the window's last line: the whole picture has been shown, and the next one starts whole. A switch in mid-window would show the top of one picture and the bottom of the other. All 12 swaps landed on line 251, cycles 17-25; a picture took 164,604-166,927 cycles to draw, so each was shown for 9 frames.
+11. About 219 cycles of its own: eight bytes copied, the ROM in and out, and the next cell. 1,000 characters: 218,515 cycles, 11 frames.
+12. At (96, 52). broken's plot takes byte $2000 + 40 × 50 + 20 = $27E4: byte 2020 of the bitmap, which is in cell 252, row 6 and column 12, line 4.
+
+Chapter 12
+
+1. From the left the pairs are 10, 11, 01, 00: 3 cyan, 9 brown, 14 light blue, 6 blue. 00 is $D021, 01 the screen's high nybble, 10 its low one, 11 Color RAM.
+2. Row of cells 6, column 25, line 2: $2000 + 320 × 6 + 8 × 25 + 2 = $284A. The pair is 100 AND 3 = 0 from the left, bits 7-6: mask $C0.
+3. In multicolour text bit 3 of Color RAM says whether the cell is multicolour, and only bits 2-0 are left for the colour. In the bitmap every cell is multicolour, and all four bits are the colour: pairs.prg shows 16 different ones in its upper blocks.
+4. Because 8 × (X / 4) needs nine bits: from X = 128, 8 × 32 = 256, up to 8 × 39 = 312 for X = 159. xhi is 0 for X 0-127 and 1 for X 128-159.
+5. An ORA can only set bits. A pair that holds 01 and must become 10 needs a bit cleared as well: byte EOR pen gives the bits that differ, AND the mask keeps those of this pair, and the second EOR flips them, so the pair becomes the pen's and the other six bits stay.
+6. 67-71 cycles of its own, with the JSR and the RTS; 67-114 on the screen, 73.2 on average. With the loop around it the curve took 94.1 cycles a wide pixel: about 208 a frame.
+7. Yellow is in none of the four places, and neither nybble is free, so mcpen writes 7 into Color RAM and plots pair 11. Every cyan pixel of the cell is pair 11 too, and turns yellow: the cell shows red, green, yellow and the background.
+8. 25 times, in 16 cells. Only 7 of them still show it, 114 wide pixels: 26 cyan turned white, 66 yellow turned white, 22 cyan turned yellow. In the others a later disc painted over every pixel that had changed.
+9. Black and cyan: with either, no cell needs a fourth colour of its own. With any other one, from 6 to 36 cells would. Black leaves 36 cells at three colours against cyan's 89, and every outline and every dither with black costs the cells nothing.
+10. Two, blue and cyan; one, blue, since black is the background and costs nothing.
+11. The wait loop, CMP $D012 and BNE, takes seven cycles a turn, and line 205 can begin anywhere in it: the last store landed at cycles 20-26, the first at 8-14, over 248 frames. Row 19 is empty in all four states: zero bits in the bitmap, and, in the text modes, screen code 32, whose glyph is cell 32 of the bitmap while $D018 still says $2000, black sky, and the ROM's space after.
+12. Every pixel of pair 11: 25,163 of 32,000, in 960 cells, all those with a colour of their own. Color RAM held 14, light blue, in every cell: the cursor's colour, which VICE's KERNAL, the third, writes when it clears the screen (chapter 4).
+
+Chapter 13
+
+1. At $7F40, $8328 and $8710: the file is 8,000 bytes of bitmap, then 1,000 screen bytes, 1,000 of Color RAM and one byte of background. Color RAM is not memory the file can load into: it is at $D800 and nowhere else, so its 1,000 bytes must be copied there. The screen bytes must start on a multiple of 1,024 for $D018 to point at them; $7F40 is not one, so they go to $4400. The background goes to $D021.
+2. 4,257 pairs of 32,000. An edge that falls between the two pixels of a pair becomes a wide pixel of the average of both colours, which is often neither: a bird's wing against the sky came out dark grey.
+3. Only the crowded cells count, those with four colours or more: 76 of them, and red is in 70, black in 42. They are the cells of the horizon's glow and of the sand's dither. With red, 19 cells are over the limit, with black 47. The background is the colour the crowded cells share, not the commonest colour of the picture.
+4. Mean distance to the input, pixel by pixel: flat 28.0, dithered 32.38. Averaged over blocks of 4 × 4 wide pixels, as the eye sees them from a little way off: flat 26.7, dithered 19.34. The dither is wrong pixel by pixel and right on average; the flat picture is right pixel by pixel and wrong in bands.
+5. The cell had four colours of its own and kept blue, purple and black. Dark grey is nearer to red (45.7) than to black (117.8) in RGB, and red was the background, always free. The fix turned the dark grey pixels black first: the bird keeps its wing and the cell has three colours of its own.
+6. Hold each colour back until its ramp has as many steps left as the fade: at level k a colour that needs n steps is moved max(0, k − (5 − n)) steps. Each level is then a table of its own, sixteen entries for Color RAM and the background and 256 for the screen bytes, 5 of each, applied to the picture's own colours, which the Koala file still holds at $7F40 and $8328, not to the screen's, which have already moved.
+7. The VIC-II reads DEN once a frame, in line $30. The store came in line 45 of frame 152, before line $30: that frame was the picture from top to bottom, as its photograph shows; after line $30 the whole frame would have been border, and the picture would have waited one more.
+8. From the listing: a byte of a run is sta (dst),y 6, inc dst 5, bne 3, dex 2, bne 3: 19. A byte copied adds lda (src),y 5, inc src 5 and bne 3: 32. Every block also reads its control byte. The fixed sunset has 4,587 bytes in runs and 5,414 copied: 29.49 cycles a byte.
+9. A run needs three equal bytes in a row. The flat picture has bands of one colour, rows of equal bytes in the bitmap: 9,510 of its 10,001 bytes are in runs. The dither changes the byte every line of a cell: 4,587.
+10. 26.33 seconds for 40 blocks, 380 bytes a second. The landscape packed is 17 blocks: 11.08 seconds and 0.261 to unpack; as a Koala file it would be 40 blocks, about 26.33 seconds.
+11. Yellow: 5 steps, down the warm ramp. After one step blue, brown and dark grey are black: the sky's blue is gone at once.
+12. 5,262 bytes: 16 rows of cells and 142 bytes of the next. The bitmap is right; the screen bytes are still those at $4400 from before, and Color RAM is 14, light blue, as BASIC left it: the colours are copied only after the load.
+
+Chapter 14
+
+1. Byte 25: a row is three bytes, so row 8 starts at byte 24, and column 13 is in the row's byte 1, bit 2: the leftmost pixel of a byte is bit 7.
+2. At 192 × 64 = 12288, $3000. $3200 is 12800 = 200 × 64: the pointer holds 200.
+3. Four times 256 stores reach $07FF: the last 24 write spaces into $07E8-$07FF, and $07F8-$07FF are the pointers. Every pointer becomes 32, a space's code, and every sprite takes its shape from block 32, $0800-$083F: the start of the BASIC program, the stub that runs the machine code. Clear 1,000 cells, not 1,024, as cls does.
+4. A frame drawn while the pointers changed would show some wheels in the old frame and some in the new, and a wheel whose pointer changed while the chip was drawing it would be cut in two: its rows read from two blocks. In the lower border, from line 252 to line 275, no wheel is being drawn.
+5. Its colour, 9 brown, is 1 level from black on the 6569 (chapter 7); 2 red, the one before it, is 2. Blue is level 1: for three levels or more pick white, cyan, green, yellow, light red, grey, light green, light blue and light grey.
+6. A colour register keeps four bits, the colour's number. The other four are not there, and read as 1: $F0 + 7.
+7. 140: columns 330-343, 14 of them, on lines 241-250, 10 of them.
+8. Whole for X 24-320 and Y 50-229; at all for X 1-343 and Y 30-249. A sprite's columns are X to X + 23 and its lines Y + 1 to Y + 21; the window is X 24-343 and lines 51-250.
+9. The chip still fetches them, and at Y 0 twice a frame: the eight took 791 cycles a frame, against 393 at Y 100 and none when off. Raster lines 256-311 have the low eight bits 0-55, so a Y from 0 to 55 matches twice. Turn unused sprites off; parking costs.
+10. Lines 256-262 match Y 0-6 again, and the chip starts a pass in line 256. The pass lasts 21 lines, into line 13 of the next frame, so when line 0 matches, the sprites' DMA is still on and no second pass starts.
+11. The top row's last line is 91: before line 92 the chip is still drawing it, and a new pointer or colour would show in it. Line 80 has gone by when the program writes the Y, in lines 92-96, and in the lower border the top row's Y comes back: a bottom row at Y 80 would never be drawn.
+12. To the left edge: from 256 on the chip has X − 256, so at the program's 300 the balloon is at 44. It is wholly hidden only at 256, chip X 0, where its 24 columns are all left of the window.
+
+Chapter 15
+
+1. $65 $AA $DE: four pairs a byte, the leftmost in bits 7-6, and `.`, `a`, `#` and `b` are 00, 01, 10, 11.
+2. In pairs 200: 100 pairs of the 252 are not 00, and each is two pixels wide. In bits 117, one a bit at 1. A pair 01 or 10 has one bit at 1 and draws two pixels; 11 has two and draws two; 00 draws none.
+3. Its belly is the pair 11, $D026, white (1); its body is 10, its own colour, white too. The two are one colour, 122 pixels against 88 for the body alone of any other fish, and the line between them is gone. The other seven keep it.
+4. One: 2 into $D025. The outline is the pair 01 in every fish, and $D025 is the same register for all eight.
+5. At X 264, the sprite's own X, and on line 99: the sprite starts on line Y + 1 = 91 as before, and its four empty rows take eight lines, not four (95 for the fish as drawn). It covers 800 pixels, four times 200, in a box 48 × 24.
+6. X expansion only makes the chip shift the sprite's bits out at half the rate: the bytes read are the same 63, three a line for 21 lines. Y expansion makes it read each row on two lines in turn, so its DMA lasts 42 lines: 791 cycles a frame for the eight, against 393.
+7. You cannot: the order is fixed, the lower number in front. Swap the sprites instead: give sprite 0 disc 7's place and colour, and sprite 7 disc 0's.
+8. The four sprites, about twice: four of 21 lines, about 196 cycles a frame by cost.prg's numbers (49 a sprite), against one of 42 lines, about 99. The expanded planet is cheaper and coarser: the two differ in 72 pixels.
+9. In four of the five. Multicolour text and multicolour bitmap: the pair 01, in $D022 or in the screen's high nibble. Hires bitmap: every 0 bit, in the screen's low nibble. ECM: every 0 bit on $D022, $D023 or $D024. Only standard text has one background colour. The chip goes by the bits, never by the colour.
+10. The chip first picks the front sprite at a pixel, the disc, sprite 0, then asks whether that sprite is behind the picture. It is, so where the disc lies on foreground, 161 pixels, the stripes show, though sprite 1 is in front. With the disc as sprite 2 the block would win every pixel they share: no hole, and no disc either.
+11. The eyes and the mouth: 24 pixels of the outline lie on the body, and with the body in front they would be hidden. The outline's edge, outside the body, would stay.
+12. Only 10 and 11 hide a sprite: the bricks in 11, the cell's own colour, red being 2 and so allowed in Color RAM (0-7), or in 10 with red in $D023. pillar.prg does the first, and hides all 632 of the figure's pixels that lie on the pillar.
+
+Chapter 16
+
+1. At X 84: 24 + 60. INC counts in eight bits: after 255 comes 0, and $D010 is never touched, so the ball jumps back to X 0, under the left border, and comes in again from there (chapter 14).
+2. In line 251 at cycles 10 and 39, and in line 252 at cycle 5: a pass of the loop, the step and the wait that finds line 251, takes 29 cycles. The third wait still reads 251 in the line's last cycles; the fourth reads 252, and waits for the next frame.
+3. On frames 3, 6 and 8: the fraction gains $60 a frame, and the ball moves whenever the total passes another $100: $120 after three frames, $240 after six, $300 after eight. Three pixels in eight frames.
+4. $00FF on PAL and $00D6 on NTSC: 256 × 50 divided by 50.125 and by 59.826 frames a second.
+5. The program adds gravity before it moves, so the first step is already 4 − 1/16 pixels up, and the 64 steps up add to 4 × 64 − (1 + 2 + ... + 64)/16 = 126 pixels. Falling back the same way, Y is under the floor first after step 127.
+6. The height goes with the square of the speed: (7/8)² = 49/64, a little more than three quarters. 94/126 and 71/94 are both about 0.75; the fractions the program drops make them a little less than 0.77.
+7. Half as fast: add 2 to the phase each frame instead of 4. Twice as long: 16 places between the balls instead of 32, so that the eight cover half a wave instead of a whole one. Only two numbers change, not the table.
+8. To X: wave.prg sets only Y; orbit.prg takes X's low eight bits and its ninth from two more tables, builds $D010 a bit at a time and stores it: about 21 cycles more a ball, 171 for the eight.
+9. Every 4th frame, when all eight timers run out together, because all eight started at 4. Starting walker n with a timer of n mod 4 + 1 spreads the changes over the 4 frames, two walkers a frame.
+10. The foot on the ground moves back 8.26 pixels while four shapes of 4 frames go by: 8.26/16 of a pixel a frame, × 256 = 132, $0084. At one pixel a frame the walker would move almost twice as fast as its feet, and slide.
+11. $D000 holds 16 ($10) and bit 0 of $D010 is 1: 272 = 256 + 16.
+12. Any line up to 99, or from 141 on. The block is drawn on lines 101-142. The store to $D000 comes in the line after the one the program waits for, at cycle 44, when the beam has passed the block on that line, and the new X is drawn from the line after that. Waiting for line 251, in the lower border, leaves the most time before the beam is back.
+
+Chapter 17
+
+1. One pixel right, or one down, the balls share no pixel: both rows all 0. One pixel up they share 8 pixels on lines 142-146: the first row shows the bits from line 143, a line earlier, and the second row shows 0 from line 147, as before.
+2. The first row from line 143: a read at cycle 60 comes after the shared pixel of its own line. The second row would show 0 from line 146, the last line the balls share, for the same reason.
+3. Any four in which every ball touches at least one other: a chain 0-1-2-3, or a ring. %00000111: three that touch, 0-1 and 1-2 for instance, and ball 3 alone.
+4. A collision between sprites always has two sprites in it, and the chip sets the bit of each: the bits come at least two at a time.
+5. It fell from Y 110, 4 lines a frame. At Y 174 its lowest row was on line 193, above the rock's first line, 195; one step later, at Y 178, it was on line 197, 3 lines in. How deep a ball goes depends on where its steps fall: from 1 to 4 lines.
+6. Where ball 0 stopped: at Y 178, 3 lines into the ground. The pair 11 is foreground, and the first frame that put the ball over it would have set its bit.
+7. No. The step that put it at Y 178 was made in the border, before the chip drew the ball there; the interrupt would come in the frame that draws it, soon after line 195, the rock's first, with the ball already drawn 3 lines deep. The interrupt tells the program earlier in the frame, not higher on the screen.
+8. On lines 150, 152, 154 and 157. A handler starts on the line after its pixel, or two lines after when the line between is a bad line, as 155 is. Each handler empties $D01E after the shared pixel of the line it starts on has been drawn too, so the next interrupt comes from the line after that.
+9. The balls stop touching at 12 pixels across and 12 down; the boxes stop meeting only at 21 and 21, when the difference in Y reaches 21. From 12 to 20 the boxes say yes and the pixels no.
+10. About 71 cycles a pair, so about 1,140 for 16: about a sixth of the 6,993 cycles from line 252 to line 50.
+11. The ball could end a line inside the platform, and the program would have to push it back out: the same trouble as $D01F, a frame late and too deep. Looking first, it stops on the top line every time.
+12. Only if the beam drew a pixel the balls share between the two reads. The reads are a few cycles apart in line 252, in the border, and the balls are in the window: nothing is drawn between them. Read on a line the balls share, the second could find a bit.
+
+Chapter 18
+
+1. 16,421.9 cycles on average, from one KERNAL interrupt to the next: 985,248 cycles a second make 60 jiffies. The 100 NEXTs took 109,120 cycles, 1,091 each, and TI counted the 7 interrupts that came in between.
+2. Into the numbers. The interpreter reads 53280 and 1 as text, a digit at a time, and turns them into floating point, a multiplication by ten and an addition for each digit: 4,710 cycles more than finding B and C in the table of variables.
+3. BASIC looks for a variable from the start of its table, one at a time. Z1 and Z2 come after the 25 variables forms.bas made first, B and C after 2 and 3. Make the variables a loop uses first, and they cost what B and C cost.
+4. An integer variable holds −32768 to 32767, and 53280 is more: ?ILLEGAL QUANTITY ERROR. And every value goes through floating point: C% is turned into a floating-point number before POKE turns it back into a byte, 338 cycles more than reading C.
+5. 7 at 2,644 cycles, the most one took; in the border's 6,993 cycles, 2. In machine code an LDA # and an STA take six cycles, and 1,165 of them fit in the same border.
+6. 777,237 cycles, 39.5 frames, 0.79 seconds: about 294 pixels a second, in steps of 5 to 6 pixels a frame, and sometimes fewer.
+7. 232 frames, one pixel each, 4.63 seconds: 50 pixels a second. With STEP 6 every frame moves 6 pixels, as fast as glide.bas and steady, if a step still fits in a frame: here it does.
+8. No ball at all in about as many frames: the beam would read the row between the erase and the new ball, 3,394-4,201 cycles apart either way. Two balls or none: a step of two POKEs is seen half done whenever the beam passes between them.
+9. 24,614 cycles a pixel, from 78,911 to 54,297. The rest is the arithmetic, all of it in floating point: INT(X*199/319), the address with its three ANDs and its multiplication, PEEK and OR, and a NEXT.
+10. The first. The BASIC clear took 1,750 jiffies; loading and clearing took 84, 5% of it.
+11. Put a pause between the second WAIT and the POKE, a FOR loop: each turn of an empty loop costs 790-1,078 cycles, about 12-17 lines, so the bar moves down in steps of that size, never a line at a time.
+12. A read falls on line 100 with a chance of 63 in 19,656, and there are 4.64 reads a frame, one every 4,236 cycles: a frame finds it with a chance of 63 in 4,236, 1.5%, about 16 of 1,045. It found 7, 121 or more frames apart: the loop keeps nearly in step with the frame, its reads fall on nearly the same lines frame after frame, and they pass over line 100 only now and then.
+
+Chapter 19
+
+1. wait.prg reads $D012 in a loop of CMP and BNE, seven cycles a turn: the line can begin at any of the seven, and the store follows the turn that sees it. called.prg's interrupt waits for the work's instruction to end, up to four cycles of an INC; then come the processor's seven, the KERNAL's 29, and the handler's own instructions up to the store: the same number every time, so the bar starts later but on fewer places.
+2. The first line's handler ends at BNE OUT, three cycles taken. The second does not take it (two), then LDA LEFT (three), BEQ (two) and DEC LEFT (five): 9 cycles more. When LEFT is already 0, BEQ is taken and DEC is not: 101.
+3. TYA and PHA, PLA and TAY: 11 cycles, 74 in all against the KERNAL's 93, still 19 less, and the handler starts 29 cycles sooner, because the 29 of the KERNAL's door come before it.
+4. The handler starts on cycles 9-11; PHA, TXA, PHA take eight, LDA # two and STA four: the store on cycles 23-25, columns 81-97. The acknowledgement can come anywhere before RTI.
+5. Not on time. One costs 66-67 cycles, more than the 63 of a line: the next line's interrupt would wait for the RTI, each handler would start a few cycles later than the one before, and the colours would slide to the right, line after line, and further on every bad line. Every second line fits, with 59 cycles to spare each time.
+6. $D011 holds the rest of the screen's control: YSCROLL in bits 0-2, 25 rows in bit 3, the screen on in bit 4, bitmap and extended colour in bits 5 and 6. $80 clears them all: the screen off, the whole frame in the border colour, with the compare line on 256 + $D012.
+7. An NTSC frame has 263 lines, 0 to 262: no line 280, so the comparison never matches, no more interrupts come, and the handler that would turn the border white never runs. Any line from 251, the first of the lower border, to 262 draws the band there, with bit 7 of $D011 at 0.
+8. On every other line the comparison can match in cycle 0; the counter goes back to 0 one cycle into line 0, and the interrupt with it: the same places, one cycle later. A handler that counts cycles from the line's start, as chapter 22's will, has to allow for it on line 0.
+9. 133 cycles are 0.68% of 19,656, 2.1 lines; 176 are 0.90%, 2.8 lines: the two thin bands under the window in the figure.
+10. A note lasts 8 frames on both, and an NTSC frame comes 59.83 times a second, not 50.12: 19 per cent faster. The SID counts the machine's clock, 1,022,727 cycles a second against 985,248: the same register value, 3.8 per cent higher. A player keeps a table of frequencies for each machine, and on NTSC skips its step in one frame of six.
+11. Seven for the processor's way in, six for INC $D020 and six for RTI: 19, with not one instruction of the main program in between. On a bad line the VIC-II takes 40 to 43 more: 60-62.
+12. Acknowledge in the handler, before RTI: PHA, LDA #1, STA $D019, PLA. Many programs write INC $D019 instead, which changes no register: it writes back the bit it read. Tried in VICE, both give one interrupt a frame on line 100, and the count goes on.
+
+Chapter 20
+
+1. A hires bitmap takes both its colours from the screen and never reads $D021 or Color RAM. split.prg sets $D021 once, to the text's background, and Color RAM's rows 18-24 to the letters' colour: the picture above ignores both, the text below uses both, and only the mode and the set have to change.
+2. Line 195 is row 18's bad line: from about cycle 12 the chip stops the processor and reads the row's codes, and a store after that waits for the end of the reading and lands in the middle of the line. Before cycle 57 of line 194 the beam is still in the window: the window's last pixel is 455 of the line, and a store to $D011 changes the mode six pixels after its cycle's first.
+3. The store to $D011 on cycle 44 turns the mode to text from pixel 8 × 44 + 6 of the line, 222 of the window: from there the bits already read for the bitmap are drawn as text, and a 1 in text takes the colour of Color RAM, 15, not the screen's ink. From cell 30, pixel 240, the bits are read at the text address, row 7 of character $10 in the set $D018 still names, $2000: line 7 of the picture, empty there. Every bit is 0, and 0 is $D021. The store to $D018 reaches cell 33 on, where row 7 of the ROM's character is empty too: it changes nothing that shows.
+4. The paper of row 17's cells (a 0 of the bitmap), the ink (a 1: there is none on the line), Color RAM's row 17 (a 1 drawn as text) and $D021 (a 0 drawn as text): all 11. The picture gave up its last row of cells, eight lines; a picture whose last line is empty and whose last row's paper is the text's background would give up one line.
+5. Lines 147-150 show screen 1's row 12 in the bold set, lines 151-154 screen 1's row 12 in the ROM's set, and from line 155, row 13's bad line, screen 2. The set is read on every line, as each cell's eight bits are fetched; the screen's codes only on the row's bad line, and kept for its eight lines.
+6. In banks 0 and 2 the VIC-II sees the character ROM at $1000-$1FFF of the bank, not the RAM there (chapter 6): a set written to $1000 would never be seen. $3000-$37FF and $2C00-$2FFF are RAM the chip sees, above the program.
+7. The handler starts on cycles 9-11, wherever the interrupt finds the main program's JMP, three cycles long: three places, a cycle apart, the same 34 cycles of handler after each. A cycle is eight pixels: the dirty line's step moves over 16.
+8. 16 pixels with JMP, 40 with the longer instructions: the interrupt waits for the instruction in progress. In the border just as far, and none of it shows: the border has 18 cycles before the bad line, from cycle 57 to the next line's 12, and long.prg's spread is 6.
+9. It would need cycles 16-18 of line 211, after the bad line has stopped the processor (cycle 12): it would wait for the end of the chip's reading, as badcut.prg's store waits 43 cycles, and change its register in the middle of the panel's first line.
+10. In multicolour text a cell whose Color RAM is 8-15 is drawn in pairs, and a hires cell has only colours 0-7 (chapter 10's Where it breaks). Light grey is 15. The panel needs MCM off.
+11. Four sprites on the cut line: the chip reads their data at the end of each line, in the right border, and stops the processor for it; those are the 10-12 cycles. The stores land on cycles 8-10 and 12 of line 147; $D026's would come 8 cycles after $D025's, after the bad line has stopped the processor: it waits, and lands on cycles 10-13 of line 148. In the one frame whose handler started on cycle 12, $D025's store met the bad line too, and landed on cycle 5 of line 148.
+12. Line 147 is row 12's bad line: the chip stopped the processor for 43 cycles while it read the row's codes, from screen 1, before the store. Put the interrupt on the line before and wait for the border, as sets.prg does: its store lands on cycle 60 of line 146.
+
+Chapter 21
+
+1. The reading is taken on LDA's fourth cycle, its last. From one reading to the next come the STA that keeps the first, 4 cycles, and the second LDA's 4 cycles up to its read: 8. The test with nothing between the readings measured 0.
+2. The 6510 adds X to the low byte of the address and reads at once, before it knows whether the high byte must change. For a load that read is right when no page is crossed, and it is done; when one is, it reads again, a cycle later (5 cycles for LDA $C0FF,X). A store cannot write to an address that may be wrong, so it always spends the cycle that fixes the high byte, and writes after it.
+3. `!align $ff, $f6, $ea` fills with NOPs up to the next address whose low byte is $F6: LDA and STA take six bytes, so BCS sits at $xxFC and the instruction after it at $xxFE; the target `far` is four bytes on, in the next page. The `!if` stops the assembly if the two high bytes are the same. Without the crossing the photograph would show 3, the taken branch's cost, not 4.
+4. Where the first reading falls depends on how the wait for line 0 ended, which the model cannot know, so it tries every place. With a start for each program a wrong model could hide an error by moving the start; thirteen programs that must share one start leave it nothing to move. Alone, six of them fit two starts; together, only cycle 14 of line 0.
+5. BA goes low 3 cycles before the chip needs the bus, on cycle 12, because a write the processor has begun must be allowed to finish. The 6510 stops on its first read while BA is low; the meter's blocks read in almost every cycle, so they stop at once and lose all 43.
+6. How many of the 3 warning cycles the processor spends writing: BRK pushes three bytes in a row, INC writes twice, and a write goes on while BA is low. Three writes in a row is the most any 6510 instruction makes, so 40 is the least a bad line takes.
+7. Sprite 0 needs cycles 58-59 and sprite 2 cycles 62-63; sprite 2's warning starts on cycle 59, while BA is still low for sprite 0, so the stop runs on: cycles 55-63, 9 cycles. Sprite 5 needs cycles 5-6 of the next line, and BA is high between: two stops of 5 cycles, 10 in all.
+8. Nothing more: ysc7.prg and meter.prg both lost 1,075 cycles, 25 bad lines of 43. They are lines 55, 63 ... 247 instead of 51, 59 ... 243: four lines lower.
+9. 12 cycles fewer: on the bad lines where BA's warning fell on BRK's three writes, or on an INC's two, the processor went on through them, and stopped only at the next read. At most 3 on one bad line: a stop never saves more than the warning.
+10. Bands 0-6 are lines 0-55. The first bad line, 51, is in band 6: the delay lost 43 cycles there, and band 7 starts on line 57, cycle 1, instead of line 56, cycle 21. Every bad line after it adds as many, 1,075 cycles by the last band.
+11. Band 10 starts on line 83, cycle 4: a bad line, before its warning. That bad line stops its delay, and the 43 cycles stretch the band so far that the next bad line, 91, falls in it too.
+12. An NTSC frame has 263 lines of 65 cycles, 17,095 in all, against PAL's 19,656; the chip takes the same 1,474 from both, the same 25 bad lines and the same 21 lines of eight sprites. The two extra cycles of a line do not make up for 49 fewer lines.
+
+Chapter 22
+
+1. The interrupt comes in cycle 1 of the line. At the earliest, the instruction in progress makes its look for it in that very cycle, the one before its last: it ends in cycle 2. The processor's own sequence takes cycles 3-9, two reads, three bytes pushed and the vector read, and the handler's first instruction starts in cycle 10.
+2. INC $C000,X, after LDX count: if the interrupt comes just after LDX count has looked, the processor runs the whole of the next instruction before it looks again, and INC $C000,X is the longest of the loop, 7 cycles. It looks in its last cycle but one, 6 cycles later than the earliest look: cycle 16.
+3. Three: JMP takes three cycles, so the interrupt finds the handler 0, 1 or 2 cycles late (chapter 19 printed 9-11, the monitor's count; counted from 1, 10-12). But 19,656 is a multiple of 3: a `jmp *` loop is in the same place every time the same line comes round, and the dash of each line can stay in one place for good. It looks stable and is not.
+4. A NOP takes two cycles, so the second interrupt can only be 0 or 1 cycle late: irq2 starts in cycle 10 or 11. A `jmp *` would leave three places, and a single comparison of $D012 can only take one cycle away.
+5. TXS puts the stack pointer back where TSX found it, just below the first interrupt's three bytes: the second interrupt's three, an address in the NOPs and the flags, are forgotten, and the handler's one RTI goes back to the main program. Without it, RTI would pull the second three and return into the first handler's NOPs, with I clear, since those flags were pushed after CLI: irq2's code would run a second time, started by no interrupt and so in no fixed cycle, moving the next event on again, before a second RTI pulled the first three.
+6. TXS takes cycles 10-11, the wait 44 cycles to 55; LDA reads in cycle 59 and CMP in cycle 63, the line's last: both see the same line, BEQ is taken and spends the extra cycle. In the late case CMP reads in cycle 1 of the next line, when $D012 has already changed.
+7. Timer A counts from its latch down to 0 and loads the latch again: 62 ... 0 is 63 cycles, one line. A latch of 63 would make a timer of 64 cycles, which would drift by a cycle every line.
+8. The slide has to take one cycle less for every byte it is entered later, and NOPs only give steps of two. $A9 is LDA immediate, and its operand $A9 is the same instruction again, so from any byte the processor sees LDA #$A9 to the end; the $A5 at the end is LDA zero page, three cycles, or the operand of the last LDA #, followed by NOP, $EA: the odd entries and the even ones come out one cycle apart.
+9. Late by up to 9, the branch lands in the slide. Late by 10, it lands on `fixed` itself, one cycle early; by 11 or 13, past it, in the middle of the instructions that follow, which the processor would read as other instructions. tsprites.asm has 16 bytes: it corrects 0-17.
+10. Without the bad line, 44 cycles take LDA and CMP to the end of the line after the event. The bad line takes 43 of them, and 1 cycle is too short for any instruction. So counted.asm aims at the end of the next line instead: 44 + 63 − 43 = 64 cycles of its own, and the dash moves a line down.
+11. CYC becomes 65: 15 NOPs instead of 14, because the first handler's CLI comes further from the end of a longer line; the wait before LDA becomes 46 instead of 44; the delay to the dash stays, since the dash is counted from the start of its line. The tail, the vector and the comparison do not change.
+12. stable_init starts the timer a fixed number of cycles after sync returns, and sync returns in the same cycle whatever came before it. The JSR to stable_init comes before sync, and the RTS after the store: neither is between sync's return and the store, which falls in line 41, cycle 20, in both programs.
+
+Chapter 23
+
+1. 63 cycles on the 6569; 65 on the 6567R8.
+2. Cycles 61 to 63, and 1 to 12 of the next line: a write in cycle c shows from x = 8c + 1 of the debug photograph, and a television's picture starts at x = 104 and ends at 487.
+3. At x = 121: 8 × 28 + 1 − 104.
+4. 10 light red: the loop stops after line 126 of the table, in the added bar, and the last colour it wrote stays in the border until the next frame's first write, on line 41.
+5. 50 steps. The two photographs are fitted separately: one shows step 192, the other 242, and 242 − 192 is 50 = 25 × 2: a missed frame would make it less.
+6. 20: cycles 1 to 11 and 55 to 63. The chip takes 12 to 54, 43 cycles.
+7. The processor stops from cycle 12 to 54 of line 51: 43 cycles. The loop counts 63, so its next write comes 63 + 43 cycles after the first: cycle 4 + 43 = 47 of line 52.
+8. 16 lines: 59, 67, 83, 91, 107, 115, 131, 139, 155, 163, 179, 187, 195, 211, 219, 235. Each is the first line of a row: a bad line.
+9. Four cycles between stores, eight pixels a cycle; 12 of them across 384 pixels.
+10. 8 pixels to the right: each line starts one cycle later.
+11. The last line of row 13 is sand, drawn with the cell's own colour only (the bit pair 11); BG1 and BG2 appear nowhere on it, and below it the sea starts with the new colours already in place.
+12. On the 6567R8, 16 pixels to the left a line (the loop is 2 cycles short); on the 6567R56A, 8 (1 cycle short).
+
+Chapter 24
+
+1. In line 251 the compare with 251 has already matched when the write comes (late.asm writes in cycle 18): the vertical flip-flop is set, and the border comes down as usual. In line 247 the write comes in time to move the compare to 247, and that compare then matches in the same line: early.prg's border comes down on line 248, three lines early.
+2. One open frame. With 24 rows always on, the compare with 247 matches in the next frame, and from then on the one with 55 clears the vertical flip-flop and the one with 247 sets it: a 24-row screen, its window on lines 55-246, and nothing open.
+3. Y 55. A sprite starts on every line whose low eight bits are its Y; line 311 is the last of a PAL frame, so Y 55 starts there too, and its second copy is drawn on lines 0-20 of the next frame. From Y 56, Y + 256 is not a line.
+4. With 38 columns written in cycle 55, the check in cycle 56 sees 38 columns, whose compare is in cycle 56: it matches, and the border starts at X 335, nine pixels early. Written in cycle 57, the check in 56 saw 40 columns and did not match, but the one in 57 sees 40 columns still, whose compare is in 57: the border starts at X 344, where it always does.
+5. STA reads its opcode, its two operand bytes, and writes. Started in cycle 10, it reads the opcode and the low byte before the chip takes the bus, waits on the high byte until cycle 55, and writes in cycle 56. Started in cycle 11, it already waits on the low byte, reads the high byte in cycle 56, and writes in 57, too late: the border is as usual.
+6. $08 is the value $D016 already holds: 40 columns. The check in cycle 56 sees it, and the compare of 40 columns is in cycle 57, so it does not match. $07, written in cycle 56, is seen by the check in 57, too late for its own compare in 56.
+7. STA on its bad lines, as sidetext.asm, and DEC or STA on the other lines according to its sprites, and sprite 0 kept off every bad line: on a bad line STA has to start before the chip takes the bus and still read its last operand byte in cycle 55, which sprite 0 takes, and DEC cannot write in cycle 56 of a bad line at all.
+8. Sprite 2, at Y 40, is on lines 41-61, and the kernel was counted as if no sprite were there. From the handler's fixed cycle in line 49 to the first write, lines 49, 50 and 51 each lose 5 cycles to sprite 2: 15 cycles, and the write meant for line 51, cycle 56, lands in line 52, cycle 8.
+9. 38 columns land in cycle 13 and 40 columns in cycle 17. The left compare is in cycle 17 with 40 columns and 18 with 38. The check in 17 sees the stores up to cycle 16: 38 columns, no match. The check in 18 sees 40 columns, whose compare was in 17: no match. The main flip-flop, set at the right compare of the line before, is never cleared, and the whole line is border.
+10. Black wherever the chip is idle: $FF is eight black pixels, so the open top and bottom border would be black across the 320 pixels of the window, on all its lines, and the shapes would not be there. The photograph has the shapes, pixel for pixel as ghost.prg's: the idle chip read $39FF.
+11. The frame would be 19,658 cycles long, two more than the chip's: every write would come two cycles later each frame. From the second frame the DECs would land in cycle 58 and the side border would stay shut; as the frames go on, every write walks along its line and on into the next ones.
+12. Its lines are 65 cycles, not 63, and its frame 263 lines: every wait between one line's INC and the next line's DEC or STA is two cycles longer, the frame has other lines to go through, and sync, from chapter 23, is written for each chip. The cycle in the line where the write must land is the same.
+
+Chapter 25
+
+1. The loop sees the new line in its cycles 1-7 and writes to the timer a few cycles later. On a bad line the chip takes the bus from cycle 12 to 54, and that write could wait until cycle 55, at one end and not at the other: the count would be some 40 cycles off. Line 99's bad line is over in its cycle 54, and the loop is reading again before line 100 begins.
+2. The loop that waits for each line is seven cycles a turn: it sees the new line from 0 to 6 cycles after it begins, at both ends, so the count is the lines' 6,300 cycles, give or take 6, plus what the CIA adds in starting and stopping, the same every time. The limits, 6,250, 6,350, 6,450, 6,550, lie 50 cycles from 6,300, 6,400 and 6,500.
+3. Bit 8 and the low bits change together, in the same cycle. Read the low bits first, in the last line of the frame, and bit 8 a few cycles later, in line 0: the loop would stop before it kept the last line's low bits, and a 6569 would have 311 lines. Read bit 8 first: if the frame ends between the two reads, the low bits read 0, which is never kept as the highest.
+4. On a Drean C64 the flag is 1, PAL, and the program takes the 6569's timing, 63 cycles a line, on a chip of 65: every cycle-exact effect fails, and so does the KERNAL's own clock, which runs at 62.32 interrupts a second instead of 60. On the first NTSC C64s the KERNAL is revision 1, which never writes the flag: the program reads whatever the RAM held, 0 in VICE.
+5. BA goes low three cycles before the sprite's first cycle, and the processor stops at its first read after that; it starts again when the sprite's two cycles are over. Three and two: 5 cycles, for every read placed from BA's first low cycle on.
+6. Cycles 65 and 1: 65 is the last cycle of the line, 1 the first of the next. On the 6567R8 sprite 0 starts in cycle 59, and each sprite takes two cycles after the one before it, so sprite 3's pair straddles the end of the line; on the 6569, with 63 cycles, it falls in cycles 1 and 2.
+7. A sprite takes the bus on 21 lines, from the line of its Y. With 20 lines between them, the line of sprite n + 1's reads would be the last of sprite n's: the reads would meet both sprites' cycles, and the first late one would be sprite n's. For sprites 3-7, whose cycles come at the start of the next line, the handler's own correction would lose cycles too.
+8. Column 240 is X 128 (X 0 is column 112). The new colour starts one pixel later, in column 241, X 129: the dot takes the last pixel the old colour would have had.
+9. In cycles 61-63 and 1-12: a write in cycle c leaves its dot in column 8c, and VICE's normal geometry shows columns 104-487. Chapter 23's bars write in cycle 4.
+10. The loop is the same, but sync is not: it counts the lines to wait to line 40 from the line it finds itself in, and the 6572 has 312 lines, the 6567R8 263. With the 6567R8's sync, the 6572 would come back to its kernel in the wrong line.
+11. One pixel a frame: 59.83 pixels a second, the 6567R8's frames a second. The other two move 50 a second.
+12. sync, counted for 312 lines, comes back in line 89 instead of 40, and the loop of 196 turns then runs past the end of the frame, into the next. There the jump back to sync finds it past line 248, and sync waits for line 248 of that frame: one frame in two goes by with the loop's tail in its first lines, where nothing is drawn.
+
+Chapter 26
+
+1. 3 and 5. Column 0 starts at X 26, X 24 + XSCROLL, and the window at X 31: its last 3 pixels show. Column 38 ends at X 337 and the window at X 334: its first 5 show. In general k + 1 and 7 − k: together always eight, one character.
+2. The background: the row starts five pixels late, and nothing is drawn in front of it. Column 39 shows its first three pixels; the other five are under the right border, which starts at X 344 whatever XSCROLL says.
+3. Line 147 is the row's bad line: the processor stops in its cycle 12 and goes on in cycle 55, and the row's first pixel is drawn while it waits. vscroll.prg measures it: a handler whose first instruction is its store stores in cycle 57 or 58 when its line is a bad line. The last chance is the end of line 146, after row 11's last pixel: its right border.
+4. The row is read once, in line 147, cycles 15-54, while the processor waits. The cells copied by then would show the new characters, the rest the old ones, all with XSCROLL 7: where the two meet, one character would show twice, and the text to its right would stand seven pixels further right than in the frame before.
+5. The copy goes down the screen as the beam does, a row at a time. It finishes a row about every 665 cycles, the beam reads one every 504: the beam gains some 161 cycles a row, but it starts 7,008 behind. Row 0 is copied 6,390 cycles before its read, row 24 still 2,530.
+6. Rows 0-4. The copy finishes a row only with its last column, 9,406 cycles after it began, and row r is read 7,010 + 504 r cycles after: before the copy ends for rows 0-4, after it from row 5. Most of the cells it is late for hold a space before and after the copy.
+7. The loop: 16, from LDA abs,X 4, STA abs,X 5, INX 2, CPX 2 and BNE 3, and 17 when the read crosses a page; written out, 8, LDA abs and STA abs. In cycles of instructions, 15,765 against 7,800; in bytes of code, 325 against 5,850.
+8. YSCROLL 4: lines 100 and 108 are 52 and 60 lines after line 48, and a bad line's low three bits are YSCROLL. With 7: lines 55, 63, 71 and every eighth line to 247, the last of the 25.
+9. Lines 247-254, below the 24-row window, which ends with line 246. The row comes into the window one line a frame as YSCROLL goes down, from the frame after.
+10. The colours stay in their cells while the characters move. A cell is right when the character that has come to it had, in the map, the colour of the one that was there at the start: the same building, or another of the same grey. 121 cells are.
+11. Row 0 is read 7,010 cycles after the copy begins, and the screen alone takes 7,800 cycles of instructions: row 0's colours would come too late, and the top rows would show new characters in old colours. Row by row, each row's two copies stay together ahead of the beam: 2,697 cycles ahead at row 24.
+12. From the right: X from 38 down to 0, cell x to cell x + 1, so that every cell is read before it is written. The new column goes into cell 0, which XSCROLL 0 shows a pixel of: rightway.asm writes it at the end of each row's copy, so that the beam finds every row whole, 4,346 cycles ahead at row 24.
+
+Chapter 27
+
+1. As cells it is 128 columns of 24: 3,072 codes and 3,072 colours, 6,144 bytes. As tiles it is 768 bytes, one a tile, plus the 128 bytes of `tiletop`, `tilebot` and `tilecol`, which say what each tile is made of: 896 bytes, 6.9 times fewer.
+2. With tile numbers below 16, OR 16 is the same as adding 16, and ORA half takes three cycles where CLC and ADC take five. Each table, and each half of `tilecol`, has 32 entries: the left cells of tiles 0-15, then the right cells. Up to 16 tiles fit; with 13 the last three entries of each half are never read.
+3. $1C and $EC: the screen's address over $400 in the high four bits ($0400 is 1, $3800 is 14) and the set's over $800 in bits 1-3 ($3000 is 6). In bank 0 the VIC-II sees the character ROM at $1000-$1FFF (chapter 6): a screen there would show the ROM's bytes as codes, whatever the processor stored in the RAM under it.
+4. The beam reads the screen that $D018 names, and the copies write the other one. Nothing written there is seen until the swap, several frames later. Only the screen in front must not change while it is shown, and nothing writes it: the monitor saw 0 stores to it in nine frames.
+5. Row 11 is read in its bad line, 51 + 8 × 11 = 139, in cycles 15-54: the copy may begin in line 139 after cycle 54. Row 0 is read again in line 51 of the next frame, which shows the new screen; the copy writes row 0 in line 140 and is done with it 13,709 cycles before that read.
+6. Rows 12-23 are read in lines 147-235 of the same frame, which still shows the old screen. Copied from line 140, their new colours would be under the old codes for the rest of the frame: the colours of the next column in every cell below the middle.
+7. Row 20's fourth colour is 5, green, for every cell, and the other three are the shared ones, black, brown and grey. Any tile may go there, but whatever it draws with its own colour comes out green: the water's surface and the fire in row 20 are green in Figure 27.6. A map designed for it puts in each row only tiles drawn in that row's colour.
+8. Written out, the six copies take 16,998 bytes, against 1,086 as loops: 15,912 bytes more. loop.prg's top half of the Color RAM takes 8,223 cycles and ends in line 271, past line 251: the frame's interrupt is missed, a frame shows the same picture twice and, in it, 19 cells have the next column's colour.
+9. X = 460 + 31 − camera. At 235: 256, which is $00 in $D002 and bit 1 of $D010 at 1. At 0: 491, behind the right border (the routine's limit is 344): it parks the balloon at X $1F8, $F8 and the ninth bit at 1, which a PAL VIC-II never shows.
+10. A frame leaves the processor 18,392 cycles with the screen and three balloons on. 8,437 go to the handlers, 9,955 remain: 158 lines of 63 cycles.
+11. 9 pixels instead of 1, then 7 back. The map is shown from the new screen with XSCROLL 0, a column further on than XSCROLL 7 would show it; the balloons are placed by the camera, which moved one pixel: they sit 8 pixels to the right of their towers for one frame.
+12. XSCROLL counts up, the copies move cell x into cell x + 1 and the new column goes into column 0. Between the two screens the order does not matter, since each cell is read from one screen and written to the other. The Color RAM is copied in place, so its copy must run from the right, cell 38 into 39 first, as chapter 26's rightway.asm does.
+
+Chapter 28
+
+1. Row r is fetched in line 48 + YSCROLL + 8r and the window is lines 55-246. With YSCROLL 7, rows 0-23 fill lines 55-246 exactly and row 24, lines 247-254, is under the border. With YSCROLL 0, row 0 is lines 48-55 and shows only its last line; rows 1-23 are lines 56-239; row 24 is lines 240-247 and shows seven of them. With YSCROLL 0-6 the window shows parts of 25 rows.
+2. Line 198 is row 18's bad line when 48 + YSCROLL + 8 × 18 = 198, YSCROLL 6: the low three bits of 198 are 6. The processor stops from cycle 12 to cycle 54 of that line, in the middle of the handler's wait, and the store lands in cycle 39 of line 199 instead of cycle 57 of line 198: 45 cycles late.
+3. The copy takes 9,458 cycles and runs from line 255 to line 94 of the next frame; it writes all the rows together, a column at a time. Into the screen in front, the beam would read rows 0-5 or so while they were half copied: their left columns from the new screen, their right columns still the old one, a row apart. Into the screen behind, a frame early, the beam never sees it.
+4. On the leg down and right XSCROLL and YSCROLL both count down; it starts with XSCROLL 0 and YSCROLL 7, so they pass 0 in different frames, the steps across at 16, 24 and down at 23, 31. They would come together only if the two were equal. Down and left, XSCROLL counts up and YSCROLL down, from 0 and 7: their sum is 7, so XSCROLL reaches 7 as YSCROLL reaches 0, and both steps come at 55, 63.
+5. Row 18, column 0: putcol writes column 0, rows 0-18, and putrowx writes row 18, columns 0-39; the monitor saw 2 stores to it. Both store the same map byte. Leaving one out takes a test of cdx in putrowx, or a second entry to it, for one cell in the steps of two legs out of eight: more code than the six cycles of one STA (dst),y.
+6. Across, 741 bytes (19 rows of 39); down, 720 (18 rows of 40); both, 702 (18 of 39), plus the column's 19 and the row's 40. The busiest frame is eight239's step: 9,908 cycles from the interrupt's first instruction to the end of its RTI, to line 96.
+7. Line 199's low three bits are 7: the line would become a bad line half way through, after cycle 14, when the counters have already been set for an ordinary line. The VIC-II would start its row fetch late, the trick called DMA delay, which shifts the whole screen sideways; VICE says as it starts that it does not emulate the memory it can corrupt on a real machine. YSCROLL 6 matches no line before 206, and line 200 sets 7, which matches 207.
+8. Line 195 = 48 + 3 + 8 × 18 is row 18's bad line: VC = VCBASE = 720, RC = 0. Lines 195-202 show its glyph lines 0-7, 199-202 black under the invalid mode; in cycle 58 of line 202 RC is 7: VCBASE = VC = 760 and the chip goes idle. Lines 203-206 are idle, black too. Line 207, with YSCROLL 7, is a bad line: RC = 0, VC = 760, row 19, the panel's first row.
+9. Measured against eight.prg's panel: −7 lines with YSCROLL 0, +1 with YSCROLL 7, so 8 lines. With YSCROLL 7 row 18's bad line is 199; line 200, a bad line now that YSCROLL is 0, comes when RC is 1, not 7: VCBASE is still 720 and the row fetched is row 18 again. Lines 200-207 show row 18's top lines once more, and the panel starts in line 208.
+10. Band 2 in 129, 137, 145, 153; band 1 in 130, 146; band 0 in 132: never two in one frame. Band 2 steps in counts 1 more than a multiple of 8, band 1 in counts 2 more than a multiple of 16, band 0 only in multiples of 4. With XSCROLL 1, band 1 would step one move earlier, in counts 4 more than a multiple of 16, and in 8 of every 256 frames, from count 4, it would meet band 0: two copies in one interrupt.
+11. Turned right every frame, the wall moves a pixel right while XSCROLL moves the screen a pixel left: it stands still, like a sky at infinity. Turned left every other frame, it moves a pixel and a half a frame, faster than the pillars: the eye reads it as nearer than they are, though they cover it.
+12. 32 glyphs of 8 bytes, 256 bytes, codes $80-$9F. A glyph is drawn the same in every cell that shows it: two stars sharing one would have their pixel on the same glyph line at the same place in the cell, and layer would shift the shared byte once for each star, two pixels a frame.
+
+Chapter 29
+
+1. A copy's DMA starts in cycle 55 or 56 of line Y and goes off in cycle 16 of line Y + 21, after its 21 fetches; while it is on, a Y that matches is not looked at. A step of 20 makes the new Y match in line Y + 20, with the DMA still on: that copy is lost, and the next, 40 lines on, is drawn. Sprite 1 shows 5 of its 9. A step of 21 matches in line Y + 21, after cycle 16: every copy, as sprite 0 shows with all 9.
+2. Line 83 is a bad line: its low three bits are 3, YSCROLL 3. The interrupt comes in the line, but the processor stops in cycle 12, and with sprites 0-2 fetched in cycles 58-63 it gets the bus back in the next line: the store lands in line 84 in every frame. Elsewhere the store must land by cycle 55 of the line itself: stores in cycle 54 and 55 were in time; the next ones the handler could make land in cycles 2-7 of the next line, too late.
+3. Y has eight bits and a PAL frame 312 lines: lines 256-311 are compared with their low eight bits, so a Y of 0-55 matches twice a frame. Sprites 0 and 1 are given Y 50 in line 251, and line 306 = 50 + 256 comes first: their DMA runs 21 lines in the lower border and into the next frame, and ends before line 50 matches again. The cost is the DMA's cycles, two a line for each sprite and up to three before them. A multiplexer can store the frame's first Ys after line 311, in an interrupt at the top, or keep its objects at Y 56 or more.
+4. The order starts as 0-31, nothing like the order of the objects' Ys: the first pass moves objects past many others, 11,458 cycles. After that the order of the frame before is nearly right, the objects having moved a few lines, and a pass takes 1,611-2,109. A game can sort once in its setup, or start with the radix sort, whose cost does not depend on the order.
+5. 3,135, 4,143 and 5,151 cycles: 126 more for each object, 1,119 whatever the number, the clearing and adding up of the 16 counts in each of the two passes.
+6. The objects come in Y order and the first eight take sprites 0-7; the ninth can only take the sprite that comes free first, the one whose object is highest, eight places before it, and so on down. That object draws its last row in line Y + 21; the record's line is Y + 23, a line spare for an interrupt that takes it a line early; and the new object's Y must come 5 lines after that, so that its stores land before its Y: 23 + 5 = 28.
+7. The sprite starts when its Y matches in cycle 55 of a line, and an object's interrupt may be late: Y stored first gives it the most time. $D010 holds the ninth bit of all eight sprites, and a store sets all eight: build keeps the bits of the objects in the sprites at that point of the list, so the record's byte is right for the other seven too.
+8. In mux24128 the objects past the first eight came in 12 interrupts, 3,754 cycles with line 251's; in single24128 in 16, 4,051 cycles. The smallest margins over both photographs: 1 and 14 lines for mux24, 2 and 14 for single24. The objects are the same, so the difference is the interrupts: 297 cycles for 4 more, 74 each: the interrupt's own seven cycles, three pushes and the answer to the chip, the next line's test and RASTER, three pulls and RTI.
+9. Of the 11 objects of the band, over four frames, 2 had a sprite in all four, 2 in three and 7 in two: each at least every other frame, flickering at 25 Hz. Chosen from the top every frame, objects 1, 2, 3 would never have had one in these frames: gone, not flickering.
+10. The copy ran from line 279 to line 110 of the next frame, 9,005 cycles, and 2 of the objects' interrupts came in it, at lines 74 and 91. With the interrupts off they would have waited for the copy's end: their stores in line 110, past the Ys they were meant for. Those objects' sprites would have started again only where Y matched later, or not at all.
+11. Pass mux32131: 16,170 cycles of its own, 3,971 in 11 interrupts, 2,669 taken by the VIC-II: 22,810, more than a frame's 19,656. Without the radix sort and the check, 5,925 cycles, lean32.prg's pass takes 15,540 and ends in line 199.
+12. Its stores land 7 to 9 lines before the object before has drawn its last row. Its DMA is on, so the new Y is not looked at yet; but X, the colour and the shape are, and the rows still to come are drawn at the new object's X, in its colour, from its shape: 6-9 rows of each object. The new object's Y matches only after the DMA is off, so it comes out whole.
+
+Chapter 33
+
+1. The loop waits for $D012 to change, then loads and stores: 12 cycles after the line's start at the soonest. The lines that start a row are bad lines: from cycle 12 the processor stops, and a store that was not done by then waits until cycle 55, and lands in cycles 56-61. Each store is still in the line it is meant for, and that is all the rule asks: what it changes is the comparison at the start of the next line.
+2. Its own: the comparison holds again for the rest of the line, from the store on: the chip goes to display state in the middle of an empty line, and if it is before cycle 14, the line becomes a bad line, a row starts there and the processor stops for 40 cycles. Line L + 1's: the comparison holds as line L + 1 begins, and a row starts in line L + 1 instead of later; the gap ends there.
+3. The logo's four rows would take lines 61-92, and row 4 would start right under them, in line 93, 30 lines higher than 123; and it would move with the logo, from line 83 to line 123, every frame.
+4. The first, the one in which the chip compares line L + 1 with YSCROLL. A store in cycle 63 of line L is in place for it; a store in cycle 1 of line L + 1 is not. The comparison holds, for that one cycle: the chip goes to display state. It is not a bad line, since by cycle 14 the store has made the comparison false; but the whole line is drawn in display state, and VC counts 40 more.
+5. Two: lines 49, 50. Line 49 begins with the YSCROLL stored for line 47, 1, its own: the store made for line 48, which changes it, lands in cycle 1 of line 49, one cycle after the comparison; and so on. Each of those lines is in display state with RC at 7, and VC goes up 40; in cycle 58 RC = 7, so VCBASE = VC. When the row starts in line 51, VC = VCBASE = 80: screen row 2.
+6. Every empty line before it added 40 to VC, and VC has ten bits: it counts from 0 to 1,023 and starts again. 176 is row 4, column 16: the row shows the screen from there, 40 codes on. VC 1,000 to 1,023 read $07E8-$07FF, the bytes after the screen (the sprites' pointers are the last eight), shown as characters.
+7. Eight sets of 2,048 bytes fill a 16 KB bank, with no room for the screen. But $D018 picks the screen too: a second screen, at $0C00, whose rows of the logo hold the codes four columns on, gives with the four sets eight places of eight pixels, 0-63, still in one store a line. It costs 1,000 bytes, and every other row must be the same on both screens.
+8. In a bad line BA goes low in cycle 12 and the processor stops at its first read after that: STX, in cycles 9-12, writes in the last cycle it has before cycle 55, and a store after cycle 55 is too late, since the chip takes the line's set and XSCROLL in cycle 15 (chapter 28's model). $D018 goes first, in cycle 8, because the two stores cannot both be in cycle 12.
+9. Four characters are 32 lines: an eight-line letter can start at 0-24. A sixth character gives 48 lines and 0-40, and 240 codes for the 40 columns: with the 44 letters of the text rows, 284, more than a set holds. The text rows would need a set of their own, switched in a split, or the strip fewer columns.
+10. 9,969 cycles, 249 a letter. The strip's address, the letter's address and the step of the wave are the same every frame for a column: tables of the 40 addresses instead of the two pointers each time, or the whole routine unrolled with the addresses in its instructions, and clearing only the bytes the new letter does not cover.
+11. LDA xbuf,X 4, ADC # 2, TAY 2, LDA shade,Y 4, STA screen,X 5, DEX 2, BPL 3: 22 cycles, 10,560 for 480 cells. The rest, 4,190, is the sums of the 40 columns and the 12 rows, two sines each, the 12 stores of the ADC, the branches not taken, and the bad lines it runs through, which stop the processor for 40 cycles or more each.
+12. A PAL frame is 19,656 cycles. FLD by waiting for $D012 holds the processor 48.0% of it, the bouncing logo 31.5%, the tech-tech 18.1%, the DYCP 50.7% and the plasma 75.0%. The tech-tech and the DYCP fit together, 68.9%, and so do the bouncing logo and the DYCP, 82.2%, if the DYCP's work is put where the FLD does not wait; the plasma and the DYCP do not, 125.8%, nor the plasma with any FLD that waits for $D012.
+
+Chapter 34
+
+1. The chip reads the screen from cycle 15 on, and in these lines from cycle 18, three cycles after it asks for the bus: the pointer must be in $D018 before then. The $D011 store is the one that makes the line bad: from the next cycle the processor stands still until cycle 55, so a $D018 store after it would come too late for this line's reads, and right for none.
+2. Line 51 is a bad line the usual way: the frame's interrupt left YSCROLL 3 in $D011 and screen 0 in $D018, so the condition holds from the start of the line. The chip asks for the bus in cycle 12 and reads in cycles 15-54, with the bus its own from the first read. In line 52 the condition begins only with the store in cycle 14: the chip asks then, and its first three reads come before it has the bus.
+3. The screen byte is $FF, so both nybbles are 15: pairs 01 and 10 show light grey. The Color RAM nybble is the low nybble of the byte the processor reads in those cycles, the opcode after the store: LDA #, $A9, so 9, brown. After a NOP, $EA, pair 11 would show 10, light red.
+4. $D018 moves the screen; nothing moves Color RAM, which is always at $D800, and the chip reads the same 1,000 nybbles whatever screen it reads. To give a line its own, the processor would have to write the 40 nybbles of the row between two lines, and in a kernel line it runs 23 cycles, the most of them taken by its own two stores.
+5. Bad lines can only happen up to line 247, which is line 196 of the picture, line 4 of row 24. Lines 248-250 cannot be bad lines: the chip draws them with what it read in line 247. That is screen 4, so lines 196-199 share its byte, and the converter chooses one pair for all four.
+6. Worse: with black, 170 cells have more colours than they can show and 711 pixels change, against 119 and 527 with orange. mcconv.py tries all sixteen and keeps the one that leaves the fewest cells over the limit. The sky's cells have few colours, black among them, and fit either way; the planet's cells are where colours run out, and a colour they all use is worth more there as the background.
+7. Anywhere from column 3 on, 24 pixels or more from the window's left edge: the converter then covers only black. The cover changes only the bitmap and the screen bytes of columns 0-2; the kernel is the same, and the three columns still lose their colours, which the bitmap's pair 00 hides.
+8. 23: LDA # 2, the pad 11 (JMP * + 3, four NOPs), STA $D018 4, LDA # 2, STA $D011 4; the chip takes the other 40, from the cycle after the store to cycle 54. The pad holds the next store back to its cycle: the processor is free again in cycle 55 and the next line's $D018 store must wait for cycle 8. Any instructions of the same 11 cycles could stand there instead, the same in every line.
+9. The 24 bytes after each screen, $3E8-$3FF of it, 192 in all, and the 191 bytes from $7F41 to $7FFE; $7FFF must stay 0. A sprite needs its pointer at $3F8 + n of every one of the eight screens, since each line reads another, and its 63 bytes in a block of 64 the chip can see: two fit after the background, at $7F80 and $7FC0.
+10. The store is made in cycle 13 and holds from cycle 14, the cycle in which the chip sets RC = 0 if the condition holds: it does, in every line. VCBASE takes VC only in cycle 58 of a line whose RC is 7, and RC never gets past 1: VC stays at 0, and every line draws bitmap line 0 of row 0's cells, with the colours of its own screen.
+11. A bad line stops the processor wherever it is, and it still has as many instructions to run after it; so the 3 cycles of a late start are still there in line 52, and its store lands in cycle 17: 3 characters are not read at all and 3 more read as $FF. Then the processor stands still from the cycle after that store to cycle 54, and starts again at the same instruction in cycle 55 in every frame: from line 53 on each store lands in cycle 14.
+12. Something in front of them: three sprites side by side, black, in front of the bitmap and stretched in Y, moved down the picture by a multiplexer (chapter 29). Each sprite takes the processor's cycles in every line it is drawn in (chapter 21), at the end of the line, where the kernel's pad is: the kernel would have to be placed again around them.
+
+Chapter 35
+
+1. Behind the window's foreground: in multicolour bitmap that is the pixels of pairs 10 and 11, the screen's low nybble and Color RAM. The letters would show only over pairs 00 and 01, the background and the screen's high nybble, and break up wherever the planet used the other two.
+2. A multicolour pixel is two pixels wide: the chip reads the bitmap's bits in pairs. Two neighbours of the same pair are always one colour, so no pixel of the bitmap can differ from both of its neighbours. A hires sprite's bits are one each.
+3. Any from 9 to 57. Sprite 7 reads its pointer in cycle 9, the last of sprites 3-7 (cycles 1-10), for the old row's last line: it must still find the old screen. Sprite 0 reads in cycle 58 for the new row's first line: it must find the new one.
+4. One LDA # and one STA $D018: 6 cycles, anywhere in the 49 from cycle 9 to 57. Eight LDA # and STA: 48, and with eight sprites on the processor has only 63 − 19 = 44 cycles of the line, from 11 to 54: the stores would not fit. The swap's price is memory: four screens instead of one, 3 KB more.
+5. Line 147 is a bad line with eight sprites on: the chip leaves the processor one cycle of it, cycle 11, between the sprites and the screen's bytes. The loop's LDA $D012 reads the raster before the halt, in line 146, and after it, in line 148. A loop that waited for 147 exactly would wait for ever; this one takes 147 or later.
+6. Screen 2 is in $D018 from its swap in line 146 to the next in line 167. The bad lines in between, 147, 155 and 163, read their colours from it: character rows 12 to 14, lines 147-170, would show the other picture's colours over this picture's bitmap. The rest of the screen would not change.
+7. The last line of rows 0-2. The swap came a line early, before the sprites read their pointers for that line: each read the next row's shape at the old row's place, bytes 60-62, the next row's last line. Every other line reads its pointers after the right swap.
+8. Pairs 00, 01 and 10 come from the background and the two nybbles of the screen, and the two pictures have screens of their own: those can differ. Pair 11 comes from Color RAM, the one copy both pictures use: it must be the same colour in both, cell by cell, or the program must rewrite 1,000 nybbles every frame.
+9. By this chapter's rules a line is drawn in the mode the registers hold in cycle 15, and no store may fall in cycles 16 to 56, while its pixels are drawn. Cycle 59 comes after the last of them, in the right border: line 178 stays multicolour, the planet's last, and the new mode starts with line 179's first pixel.
+10. In banks 0 and 2 the chip sees the character ROM at $1000-$1FFF of the bank, not the RAM; the processor sees RAM there. $D018 = $14 points the chip at $1000 of bank 0: the ROM's letters.
+11. Sixteen steps between two colours: 8 × 16 + 1 = 129. A monochrome monitor shows each as a pattern of two greys whose mean rises step by step; from far enough, a finer ramp.
+12. Least: band 1, 9 and 8, whose greys differ by 32. Most: band 7, 15 and 1, 91. The brightness jumps by that much 25 times a second each way, and that jump is what the eye sees.
+
+Chapter 37
+
+1. Lines 252-255: their stores come in cycles 12-15, before column 0's read in cycle 16. The last store in time is one in cycle 15: the chip sees it from cycle 16, the read's own.
+2. Columns 2-24. Column p is read in cycle 16 + p. Line 257's ink is stored in cycle 17 and seen from cycle 18, column 2's read; the clear in cycle 40 is seen from cycle 41, column 25's. Columns 0-1 read the line's start, 0; 2-24 the ink; 25-39 the clear.
+3. The chip sees a store from the cycle after it. A store in cycle 63 of line L is seen from cycle 1 of line L + 1, so the condition is false in every cycle of L + 1. A store in cycle 1 of L + 1 is seen from cycle 2: in cycle 1 the old YSCROLL still matches, the condition holds for that cycle, and the display state switches on. No pointers are read (BA may fall only from cycle 12) and RC stays 7: the line shows the row's last line again, and VC moves on 40 (chapter 33's late.prg).
+4. One pointer. The chip sees the store from cycle 13: the condition holds in cycle 13, so BA falls there, and in cycle 14, so RC goes back to 0. Column 0's pointer, in cycle 15, is two cycles after BA fell, before the chip owns the bus: $FF. Column 1's, in cycle 16, is the third: in time. RC is 0 in every line, never 7, so VCBASE never moves: every line shows the first row's first line (VCBASE after 68 lines: 0), as with cycle 13 in chapter 34.
+5. Cycles 55-63: 9. BA falls three cycles before sprite 0's pointer, in cycle 55, and each sprite holds it to the end of its second cycle; the three sprites' cycles touch, so the lead is paid once: 2 × 3 + 3.
+6. Cycles 55-59, 6-10: 10. Sprite 0 holds BA in cycles 55-59, sprite 7 in cycles 6-10: two runs far apart, and each pays its own three cycles of lead, 2 × (2 + 3) = 10.
+7. Cycle 16: its first half begins at X $014, and X $18 is among its eight. The rule adds one: a comparison acts in the cycle after the one that holds its X, as chapter 24 measured on all four.
+8. It would read 30. The chip latches the X of the first half of the cycle after the store, cycle 21: $03C, halved. Twelve cycles earlier is 12 × 8 = 96 X, 48 in $D013.
+9. X and the line counter do not turn over together. The line starts in cycle 1: delay 31's edge, in cycle 63 of line 101, is seen in cycle 1 of line 102. X wraps from $1F7 to 0 in cycle 13: delay 44's edge, in cycle 13 of line 102, is seen in cycle 14, whose X is $004.
+10. It would read 22: the second edge is stored in cycle 18 of line 102, and the chip would latch the X of the cycle after. It keeps the first edge's X until the frame ends: one latch a frame.
+11. Run lightpen.prg on the real machine and read the 64 bytes at $0C00-$0C3F (the monitor of a cartridge, or a program that prints them). VICE's are 78, 82, 86 ... on the 6569 and one less on the 8565; the bars of the photograph show the same at one pixel.
+12. Where the reads become pixels: column p's eight pixels at X 24 + 8p (in chapter 24's terms, the window's X), the border's flip-flops in front of them, the colours each mode takes from the screen, Color RAM and the registers, and the sprites' pixels from their X. The model reads; a painter draws (meas37.py does both for ghost.prg).

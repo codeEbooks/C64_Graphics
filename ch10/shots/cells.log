@@ -1,0 +1,133 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmpc7rb0o31/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /opt/vice-3.10/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 4914000 -exitscreenshot /home/user/vic2/repo/ch10/shots/cells.png -moncommands /tmp/tmpc7rb0o31/mon.txt -autostart /home/user/vic2/repo/ch10/cells.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-1eq9plef/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-1eq9plef/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch10/cells.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch10/cells.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch10/cells.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch10/cells.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch10/cells.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch10/cells.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 094b
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$094b
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: command 1 "save \"/home/user/vic2/repo/ch10/shots/cells.bin\" 0 0000 ffff"
+Monitor: Setting checkpoint 1 command to: save "/home/user/vic2/repo/ch10/shots/cells.bin" 0 0000 ffff
+
+Monitor playback command: break exec 094c
+Monitor: BREAK: 
+Monitor: 2  C:$094c
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: command 2 "bank io"
+Monitor: Setting checkpoint 2 command to: bank io
+
+Monitor playback command: break exec 094d
+Monitor: BREAK: 
+Monitor: 3  C:$094d
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: command 3 "save \"/home/user/vic2/repo/ch10/shots/cells_col.bin\" 0 d800 dbff"
+Monitor: Setting checkpoint 3 command to: save "/home/user/vic2/repo/ch10/shots/cells_col.bin" 0 d800 dbff
+
+Monitor playback command: break exec 094e
+Monitor: BREAK: 
+Monitor: 4  C:$094e
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: command 4 "save \"/home/user/vic2/repo/ch10/shots/cells_vic.bin\" 0 d000 d03f"
+Monitor: Setting checkpoint 4 command to: save "/home/user/vic2/repo/ch10/shots/cells_vic.bin" 0 d000 d03f
+
+Monitor playback command: break exec 0810
+Monitor: BREAK: 
+Monitor: 5  C:$0810
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+VSync: Sync reset
+Unit 8: RESET.
+AUTOSTART: Injecting program data at $0801 (size $03f2)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Closed monitor command playback file: /tmp/tmpc7rb0o31/mon.txt
+VSync: Sync reset
+Monitor: #5 (Stop on  exec 0810)   37/$025,  58/$3a
+.C:0810  78          SEI            - A:00 X:00 Y:00 SP:f6 ..-.....    2970445
+#1 (Stop on  exec 094b)  231/$0e7,  24/$18
+.C:094b  EA          NOP            - A:09 X:15 Y:FF SP:f6 N.-B.I..    3041601
+Executing: save "/home/user/vic2/repo/ch10/shots/cells.bin" 0 0000 ffff
+Saving file '/home/user/vic2/repo/ch10/shots/cells.bin' from $0000 to $ffff
+
+Monitor: #2 (Stop on  exec 094c)  231/$0e7,  26/$1a
+.C:094c  EA          NOP            - A:09 X:15 Y:FF SP:f6 N.-B.I..    3041603
+Executing: bank io
+
+Monitor: #3 (Stop on  exec 094d)  231/$0e7,  28/$1c
+.C:094d  EA          NOP            - A:09 X:15 Y:FF SP:f6 N.-B.I..    3041605
+Executing: save "/home/user/vic2/repo/ch10/shots/cells_col.bin" 0 d800 dbff
+Saving file '/home/user/vic2/repo/ch10/shots/cells_col.bin' from $d800 to $dbff
+
+Monitor: #4 (Stop on  exec 094e)  231/$0e7,  30/$1e
+.C:094e  EA          NOP            - A:09 X:15 Y:FF SP:f6 N.-B.I..    3041607
+Executing: save "/home/user/vic2/repo/ch10/shots/cells_vic.bin" 0 d000 d03f
+Saving file '/home/user/vic2/repo/ch10/shots/cells_vic.bin' from $d000 to $d03f
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 0236. Emulation of memory corruption is disabled.

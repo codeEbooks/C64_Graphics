@@ -1,0 +1,2686 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmpoqup8tfo/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /usr/local/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 5542992 -exitscreenshot /home/user/vic2/repo/ch35/shots/interlace129.png -moncommands /tmp/tmpoqup8tfo/mon.txt -autostart /home/user/vic2/repo/ch35/interlace.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-b3wj6pc4/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-b3wj6pc4/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch35/interlace.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch35/interlace.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch35/interlace.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch35/interlace.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch35/interlace.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch35/interlace.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 10cd if @ram:$02 < $82
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$10cd
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 1 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $82
+Monitor: 
+
+Monitor playback command: command 1 "bank ram"
+Monitor: Setting checkpoint 1 command to: bank ram
+
+Monitor playback command: break exec 10ce if @ram:$02 < $82
+Monitor: BREAK: 
+Monitor: 2  C:$10ce
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 2 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $82
+Monitor: 
+
+Monitor playback command: command 2 "save \"/home/user/vic2/repo/ch35/shots/interlace129_ram.bin\" 0 0000 bfff"
+Monitor: Setting checkpoint 2 command to: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+
+Monitor playback command: break exec 10cf if @ram:$02 < $82
+Monitor: BREAK: 
+Monitor: 3  C:$10cf
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 3 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $82
+Monitor: 
+
+Monitor playback command: command 3 "bank io"
+Monitor: Setting checkpoint 3 command to: bank io
+
+Monitor playback command: break exec 10d0 if @ram:$02 < $82
+Monitor: BREAK: 
+Monitor: 4  C:$10d0
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 4 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $82
+Monitor: 
+
+Monitor playback command: command 4 "save \"/home/user/vic2/repo/ch35/shots/interlace129_io.bin\" 0 d000 dbff"
+Monitor: Setting checkpoint 4 command to: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+
+Monitor playback command: watch store d000 d02e if @ram:$02 >= $81
+Monitor: WATCH: 
+Monitor: 5  C:$d000
+Monitor: -$d02e
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 5 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: watch store d800 dbe7 if @ram:$02 >= $81
+Monitor: WATCH: 
+Monitor: 6  C:$d800
+Monitor: -$dbe7
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 6 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: watch store dd00 dd00 if @ram:$02 >= $81
+Monitor: WATCH: 
+Monitor: 7  C:$dd00
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 7 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: break exec 10be if @ram:$02 >= $81
+Monitor: BREAK: 
+Monitor: 8  C:$10be
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 8 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: break exec 10e9 if @ram:$02 >= $81
+Monitor: BREAK: 
+Monitor: 9  C:$10e9
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 9 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+Closed monitor command playback file: /tmp/tmpoqup8tfo/mon.txt
+VSync: Sync reset
+Monitor: #5 (Stop on store d016)    0/$000,  46/$2e
+.C:fcef  8E 16 D0    STX $D016      - A:30 X:05 Y:00 SP:ff ..-..I.C         46
+#7 (Stop on store dd00)    1/$001,  47/$2f
+.C:fdcd  8D 00 DD    STA $DD00      - A:07 X:FF Y:00 SP:fd ..-..I.C        110
+
+Unit 8: RESET.
+VSync: Sync reset
+Monitor: #7 (Stop on store dd00)    2/$002,  53/$35
+.C:ee93  8D 00 DD    STA $DD00      - A:57 X:FF Y:00 SP:fd ..-..I.C        179
+
+VSync: Sync reset
+AUTOSTART: Injecting program data at $0801 (size $bf10)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3003558
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3003560
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3003562
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3003564
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3023214
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3023216
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3023218
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3023220
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3042870
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3042872
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3042874
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3042876
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3062526
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3062528
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3062530
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3062532
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3082182
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3082184
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3082186
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3082188
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3101838
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3101840
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3101842
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3101844
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3121494
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3121496
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3121498
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3121500
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3141150
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3141152
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3141154
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3141156
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3160806
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3160808
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3160810
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3160812
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3180462
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3180464
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3180466
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3180468
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3200118
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3200120
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3200122
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3200124
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3219774
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3219776
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3219778
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3219780
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3239430
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3239432
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3239434
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3239436
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3259086
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3259088
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3259090
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3259092
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3278742
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3278744
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3278746
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3278748
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3298398
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3298400
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3298402
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3298404
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3318054
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3318056
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3318058
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3318060
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3337710
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3337712
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3337714
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3337716
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3357366
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3357368
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3357370
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3357372
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3377022
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3377024
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3377026
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3377028
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3396678
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3396680
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3396682
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3396684
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3416334
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3416336
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3416338
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3416340
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3435990
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3435992
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3435994
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3435996
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3455646
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3455648
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3455650
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3455652
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3475302
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3475304
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3475306
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3475308
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3494958
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3494960
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3494962
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3494964
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3514614
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3514616
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3514618
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3514620
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3534270
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3534272
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3534274
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3534276
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3553926
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3553928
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3553930
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3553932
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3573582
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3573584
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3573586
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3573588
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3593238
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3593240
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3593242
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3593244
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3612894
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3612896
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3612898
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3612900
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3632550
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3632552
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3632554
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3632556
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3652206
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3652208
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3652210
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3652212
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3671862
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3671864
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3671866
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3671868
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3691518
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3691520
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3691522
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3691524
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3711174
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3711176
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3711178
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3711180
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3730830
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3730832
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3730834
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3730836
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3750486
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3750488
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3750490
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3750492
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3770142
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3770144
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3770146
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3770148
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3789798
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3789800
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3789802
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3789804
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3809454
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3809456
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3809458
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3809460
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3829110
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3829112
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3829114
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3829116
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3848766
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3848768
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3848770
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3848772
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3868422
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3868424
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3868426
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3868428
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3888078
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3888080
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3888082
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3888084
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3907734
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3907736
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3907738
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3907740
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3927390
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3927392
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3927394
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3927396
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3947046
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3947048
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3947050
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3947052
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3966702
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3966704
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3966706
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    3966708
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3986358
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3986360
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3986362
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    3986364
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4006014
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4006016
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4006018
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4006020
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4025670
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4025672
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4025674
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4025676
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4045326
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4045328
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4045330
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4045332
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4064982
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4064984
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4064986
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4064988
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4084638
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4084640
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4084642
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4084644
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4104294
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4104296
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4104298
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4104300
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4123950
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4123952
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4123954
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4123956
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4143606
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4143608
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4143610
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4143612
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4163262
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4163264
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4163266
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4163268
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4182918
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4182920
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4182922
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4182924
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4202574
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4202576
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4202578
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4202580
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4222230
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4222232
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4222234
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4222236
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4241886
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4241888
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4241890
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4241892
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4261542
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4261544
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4261546
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4261548
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4281198
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4281200
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4281202
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4281204
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4300854
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4300856
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4300858
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4300860
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4320510
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4320512
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4320514
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4320516
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4340166
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4340168
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4340170
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4340172
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4359822
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4359824
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4359826
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4359828
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4379478
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4379480
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4379482
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4379484
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4399134
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4399136
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4399138
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4399140
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4418790
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4418792
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4418794
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4418796
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4438446
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4438448
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4438450
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4438452
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4458102
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4458104
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4458106
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4458108
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4477758
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4477760
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4477762
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4477764
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4497414
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4497416
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4497418
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4497420
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4517070
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4517072
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4517074
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4517076
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4536726
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4536728
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4536730
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4536732
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4556382
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4556384
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4556386
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4556388
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4576038
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4576040
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4576042
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4576044
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4595694
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4595696
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4595698
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4595700
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4615350
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4615352
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4615354
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4615356
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4635006
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4635008
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4635010
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4635012
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4654662
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4654664
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4654666
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4654668
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4674318
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4674320
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4674322
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4674324
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4693974
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4693976
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4693978
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4693980
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4713630
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4713632
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4713634
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4713636
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4733286
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4733288
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4733290
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4733292
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4752942
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4752944
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4752946
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4752948
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4772598
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4772600
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4772602
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4772604
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4792254
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4792256
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4792258
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4792260
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4811910
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4811912
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4811914
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4811916
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4831566
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4831568
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4831570
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4831572
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4851222
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4851224
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4851226
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4851228
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4870878
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4870880
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4870882
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4870884
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4890534
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4890536
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4890538
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4890540
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4910190
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4910192
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4910194
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4910196
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4929846
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4929848
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4929850
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4929852
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4949502
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4949504
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4949506
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4949508
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4969158
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4969160
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4969162
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    4969164
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4988814
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4988816
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4988818
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    4988820
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5008470
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5008472
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5008474
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5008476
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5028126
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5028128
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5028130
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5028132
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5047782
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5047784
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5047786
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5047788
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5067438
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5067440
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5067442
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5067444
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5087094
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5087096
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5087098
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5087100
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5106750
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5106752
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5106754
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5106756
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5126406
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5126408
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5126410
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5126412
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5146062
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5146064
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5146066
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5146068
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5165718
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5165720
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5165722
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5165724
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5185374
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5185376
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5185378
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5185380
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5205030
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5205032
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5205034
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5205036
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5224686
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5224688
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5224690
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5224692
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5244342
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5244344
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5244346
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5244348
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5263998
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5264000
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5264002
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5264004
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5283654
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5283656
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5283658
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5283660
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5303310
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5303312
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5303314
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5303316
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5322966
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5322968
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5322970
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5322972
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5342622
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5342624
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5342626
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5342628
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5362278
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5362280
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5362282
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5362284
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5381934
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5381936
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5381938
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5381940
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5401590
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5401592
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5401594
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5401596
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5421246
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5421248
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5421250
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5421252
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5440902
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5440904
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5440906
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5440908
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5460558
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5460560
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5460562
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 ..-..I..    5460564
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5480214
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5480216
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5480218
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 ..-..I..    5480220
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:97 X:00 Y:00 SP:f3 N.-..I..    5499870
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:97 X:00 Y:00 SP:f3 N.-..I..    5499872
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:97 X:00 Y:00 SP:f3 N.-..I..    5499874
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:97 X:00 Y:00 SP:f3 N.-..I..    5499876
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10cd)  251/$0fb,  33/$21
+.C:10cd  EA          NOP            - A:95 X:00 Y:00 SP:f3 N.-..I..    5519526
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10ce)  251/$0fb,  35/$23
+.C:10ce  EA          NOP            - A:95 X:00 Y:00 SP:f3 N.-..I..    5519528
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10cf)  251/$0fb,  37/$25
+.C:10cf  EA          NOP            - A:95 X:00 Y:00 SP:f3 N.-..I..    5519530
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10d0)  251/$0fb,  39/$27
+.C:10d0  EA          NOP            - A:95 X:00 Y:00 SP:f3 N.-..I..    5519532
+Executing: save "/home/user/vic2/repo/ch35/shots/interlace129_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/interlace129_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on store d012)  251/$0fb,  59/$3b
+.C:10dd  8D 12 D0    STA $D012      - A:FB X:00 Y:00 SP:f3 N.-..I..    5519552
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d019)  252/$0fc,   2/$02
+.C:10e2  8D 19 D0    STA $D019      - A:01 X:00 Y:00 SP:f3 ..-..I..    5519558
+
+Monitor: #9 (Stop on  exec 10e9)  252/$0fc,   8/$08
+.C:10e9  40          RTI            - A:01 X:00 Y:00 SP:f3 ..-..I..    5519564
+
+VSync: Sync reset
+Monitor: #8 (Stop on  exec 10be)  251/$0fb,  10/$0a
+.C:10be  85 04       STA $04        - A:01 X:00 Y:00 SP:f3 ..-..I..    5539159
+
+Monitor: #7 (Stop on store dd00)  251/$0fb,  25/$19
+.C:10c6  8D 00 DD    STA $DD00      - A:97 X:00 Y:00 SP:f3 N.-..I..    5539174
+
+Monitor: #5 (Stop on store d012)  251/$0fb,  59/$3b
+.C:10dd  8D 12 D0    STA $D012      - A:FB X:00 Y:00 SP:f3 N.-..I..    5539208
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d019)  252/$0fc,   2/$02
+.C:10e2  8D 19 D0    STA $D019      - A:01 X:00 Y:00 SP:f3 ..-..I..    5539214
+
+Monitor: #9 (Stop on  exec 10e9)  252/$0fc,   8/$08
+.C:10e9  40          RTI            - A:01 X:00 Y:00 SP:f3 ..-..I..    5539220
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 0134. Emulation of memory corruption is disabled.

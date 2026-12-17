@@ -1,0 +1,3855 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmpv3kjy_6x/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /opt/vice-3.10/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 2 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 3341520 -exitscreenshot /home/user/vic2/repo/ch24/shots/ghost.png -moncommands /tmp/tmpv3kjy_6x/mon.txt -autostart /home/user/vic2/repo/ch24/ghost.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-eblda4gh/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-eblda4gh/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch24/ghost.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch24/ghost.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch24/ghost.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch24/ghost.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch24/ghost.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch24/ghost.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 0810
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$0810
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: break exec 0900
+Monitor: BREAK: 
+Monitor: 2  C:$0900
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store d011
+Monitor: WATCH: 
+Monitor: 3  C:$d011
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store d016
+Monitor: WATCH: 
+Monitor: 4  C:$d016
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store 3fff
+Monitor: WATCH: 
+Monitor: 5  C:$3fff
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store 39ff
+Monitor: WATCH: 
+Monitor: 6  C:$39ff
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+Closed monitor command playback file: /tmp/tmpv3kjy_6x/mon.txt
+VSync: Sync reset
+Unit 8: RESET.
+Monitor: #4 (Stop on store d016)    0/$000,  46/$2e
+.C:fcef  8E 16 D0    STX $D016      - A:30 X:05 Y:00 SP:ff ..-..I.C         46
+#6 (Stop on store 39ff)  141/$08d,  29/$1d
+.C:fd73  91 C1       STA ($C1),Y    - A:55 X:00 Y:FF SP:fd ..-..I.C     696872
+
+Monitor: #6 (Stop on store 39ff)  141/$08d,  44/$2c
+.C:fd7a  91 C1       STA ($C1),Y    - A:AB X:00 Y:FF SP:fd N.-..I..     696887
+
+Monitor: #6 (Stop on store 39ff)  141/$08d,  59/$3b
+.C:fd81  91 C1       STA ($C1),Y    - A:00 X:00 Y:FF SP:fd ..-..IZC     696902
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  113/$071,  11/$0b
+.C:fd73  91 C1       STA ($C1),Y    - A:55 X:00 Y:FF SP:fd ..-..I.C     773714
+
+Monitor: #5 (Stop on store 3fff)  113/$071,  26/$1a
+.C:fd7a  91 C1       STA ($C1),Y    - A:AB X:00 Y:FF SP:fd N.-..I..     773729
+
+Monitor: #5 (Stop on store 3fff)  113/$071,  41/$29
+.C:fd81  91 C1       STA ($C1),Y    - A:00 X:00 Y:FF SP:fd ..-..IZC     773744
+
+VSync: Sync reset
+Monitor: #4 (Stop on store d016)  306/$132,  28/$1c
+.C:e5ad  9D FF CF    STA $CFFF,X    - A:08 X:17 Y:FF SP:f9 ..-..I..    2004562
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  307/$133,  35/$23
+.C:e5ad  9D FF CF    STA $CFFF,X    - A:9B X:12 Y:FF SP:f9 N.-..I..    2004632
+
+VSync: Sync reset
+AUTOSTART: Injecting program data at $0801 (size $082f)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Monitor: #1 (Stop on  exec 0810)   37/$025,  58/$3a
+.C:0810  78          SEI            - A:00 X:00 Y:00 SP:f6 ..-.....    2970445
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  149/$095,   6/$06
+.C:0843  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f6 ..-..I..    2977449
+
+Monitor: #5 (Stop on store 3fff)  149/$095,  18/$12
+.C:084d  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f6 ..-..IZ.    2977461
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  10/$0a
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3003409
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3003446
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3003522
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3003585
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3003618
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3003648
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3003711
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3003774
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3003837
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3003900
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3003963
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3004026
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3004089
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3004152
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3004215
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3004278
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3004341
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3004404
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3004467
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3004530
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3004593
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3004656
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3004719
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3004782
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3004845
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3004908
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3004971
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3005034
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3005097
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3005160
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3005223
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3005286
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3005349
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3005412
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3005475
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3005538
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3005601
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3005664
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3005727
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3005790
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3005853
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3005916
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3005979
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3006042
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3006105
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3006168
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3006231
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3006294
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3006357
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3006420
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3006483
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3006546
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  11/$0b
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3023066
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3023102
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3023178
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3023241
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3023274
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3023304
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3023367
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3023430
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3023493
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3023556
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3023619
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3023682
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3023745
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3023808
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3023871
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3023934
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3023997
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3024060
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3024123
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3024186
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3024249
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3024312
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3024375
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3024438
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3024501
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3024564
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3024627
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3024690
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3024753
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3024816
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3024879
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3024942
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3025005
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3025068
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3025131
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3025194
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3025257
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3025320
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3025383
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3025446
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3025509
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3025572
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3025635
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3025698
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3025761
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3025824
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3025887
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3025950
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3026013
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3026076
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3026139
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3026202
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  11/$0b
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3042722
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3042758
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3042834
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3042897
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3042930
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3042960
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3043023
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3043086
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3043149
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3043212
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3043275
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3043338
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3043401
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3043464
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3043527
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3043590
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3043653
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3043716
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3043779
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3043842
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3043905
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3043968
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3044031
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3044094
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3044157
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3044220
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3044283
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3044346
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3044409
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3044472
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3044535
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3044598
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3044661
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3044724
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3044787
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3044850
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3044913
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3044976
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3045039
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3045102
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3045165
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3045228
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3045291
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3045354
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3045417
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3045480
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3045543
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3045606
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3045669
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3045732
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3045795
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3045858
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  11/$0b
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3062378
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3062414
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3062490
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3062553
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3062586
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3062616
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3062679
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3062742
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3062805
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3062868
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3062931
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3062994
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3063057
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3063120
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3063183
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3063246
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3063309
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3063372
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3063435
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3063498
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3063561
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3063624
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3063687
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3063750
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3063813
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3063876
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3063939
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3064002
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3064065
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3064128
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3064191
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3064254
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3064317
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3064380
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3064443
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3064506
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3064569
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3064632
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3064695
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3064758
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3064821
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3064884
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3064947
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3065010
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3065073
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3065136
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3065199
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3065262
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3065325
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3065388
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3065451
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3065514
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  11/$0b
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3082034
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3082070
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3082146
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3082209
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3082242
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3082272
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3082335
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3082398
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3082461
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3082524
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3082587
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3082650
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3082713
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3082776
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3082839
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3082902
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3082965
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3083028
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3083091
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3083154
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3083217
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3083280
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3083343
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3083406
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3083469
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3083532
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3083595
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3083658
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3083721
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3083784
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3083847
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3083910
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3083973
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3084036
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3084099
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3084162
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3084225
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3084288
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3084351
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3084414
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3084477
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3084540
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3084603
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3084666
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3084729
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3084792
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3084855
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3084918
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3084981
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3085044
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3085107
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3085170
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  11/$0b
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3101690
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3101726
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3101802
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3101865
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3101898
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3101928
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3101991
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3102054
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3102117
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3102180
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3102243
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3102306
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3102369
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3102432
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3102495
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3102558
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3102621
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3102684
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3102747
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3102810
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3102873
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3102936
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3102999
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3103062
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3103125
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3103188
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3103251
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3103314
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3103377
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3103440
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3103503
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3103566
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3103629
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3103692
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3103755
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3103818
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3103881
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3103944
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3104007
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3104070
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3104133
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3104196
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3104259
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3104322
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3104385
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3104448
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3104511
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3104574
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3104637
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3104700
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3104763
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3104826
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  11/$0b
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3121346
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3121382
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3121458
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3121521
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3121554
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3121584
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3121647
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3121710
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3121773
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3121836
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3121899
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3121962
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3122025
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3122088
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3122151
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3122214
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3122277
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3122340
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3122403
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3122466
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3122529
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3122592
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3122655
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3122718
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3122781
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3122844
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3122907
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3122970
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3123033
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3123096
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3123159
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3123222
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3123285
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3123348
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3123411
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3123474
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3123537
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3123600
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3123663
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3123726
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3123789
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3123852
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3123915
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3123978
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3124041
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3124104
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3124167
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3124230
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3124293
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3124356
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3124419
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3124482
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  11/$0b
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3141002
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3141038
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3141114
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3141177
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3141210
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3141240
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3141303
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3141366
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3141429
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3141492
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3141555
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3141618
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3141681
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3141744
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3141807
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3141870
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3141933
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3141996
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3142059
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3142122
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3142185
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3142248
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3142311
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3142374
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3142437
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3142500
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3142563
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3142626
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3142689
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3142752
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3142815
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3142878
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3142941
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3143004
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3143067
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3143130
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3143193
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3143256
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3143319
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3143382
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3143445
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3143508
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3143571
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3143634
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3143697
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3143760
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3143823
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3143886
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3143949
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3144012
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3144075
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3144138
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  11/$0b
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3160658
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3160694
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3160770
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3160833
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3160866
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3160896
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3160959
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3161022
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3161085
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3161148
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3161211
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3161274
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3161337
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3161400
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3161463
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3161526
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3161589
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3161652
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3161715
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3161778
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3161841
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3161904
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3161967
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3162030
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3162093
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3162156
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3162219
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3162282
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3162345
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3162408
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3162471
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3162534
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3162597
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3162660
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3162723
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3162786
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3162849
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3162912
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3162975
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3163038
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3163101
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3163164
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3163227
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3163290
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3163353
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3163416
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3163479
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3163542
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3163605
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3163668
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3163731
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3163794
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  11/$0b
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3180314
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3180350
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3180426
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3180489
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3180522
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3180552
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3180615
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3180678
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3180741
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3180804
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3180867
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3180930
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3180993
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3181056
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3181119
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3181182
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3181245
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3181308
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3181371
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3181434
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3181497
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3181560
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3181623
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3181686
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3181749
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3181812
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3181875
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3181938
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3182001
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3182064
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3182127
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3182190
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3182253
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3182316
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3182379
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3182442
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3182505
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3182568
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3182631
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3182694
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3182757
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3182820
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3182883
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3182946
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3183009
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3183072
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3183135
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3183198
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3183261
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3183324
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3183387
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3183450
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  11/$0b
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3199970
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3200006
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3200082
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3200145
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3200178
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3200208
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3200271
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3200334
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3200397
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3200460
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3200523
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3200586
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3200649
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3200712
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3200775
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3200838
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3200901
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3200964
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3201027
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3201090
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3201153
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3201216
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3201279
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3201342
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3201405
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3201468
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3201531
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3201594
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3201657
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3201720
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3201783
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3201846
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3201909
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3201972
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3202035
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3202098
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3202161
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3202224
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3202287
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3202350
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3202413
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3202476
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3202539
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3202602
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3202665
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3202728
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3202791
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3202854
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3202917
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3202980
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3203043
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3203106
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  11/$0b
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3219626
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3219662
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3219738
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3219801
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3219834
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3219864
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3219927
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3219990
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3220053
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3220116
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3220179
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3220242
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3220305
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3220368
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3220431
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3220494
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3220557
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3220620
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3220683
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3220746
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3220809
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3220872
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3220935
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3220998
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3221061
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3221124
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3221187
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3221250
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3221313
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3221376
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3221439
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3221502
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3221565
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3221628
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3221691
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3221754
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3221817
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3221880
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3221943
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3222006
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3222069
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3222132
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3222195
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3222258
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3222321
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3222384
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3222447
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3222510
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3222573
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3222636
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3222699
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3222762
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  11/$0b
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3239282
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3239318
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3239394
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3239457
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3239490
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3239520
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3239583
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3239646
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3239709
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3239772
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3239835
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3239898
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3239961
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3240024
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3240087
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3240150
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3240213
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3240276
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3240339
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3240402
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3240465
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3240528
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3240591
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3240654
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3240717
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3240780
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3240843
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3240906
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3240969
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3241032
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3241095
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3241158
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3241221
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3241284
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3241347
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3241410
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3241473
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3241536
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3241599
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3241662
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3241725
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3241788
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3241851
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3241914
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3241977
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3242040
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3242103
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3242166
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3242229
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3242292
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3242355
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3242418
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  11/$0b
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3258938
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3258974
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3259050
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3259113
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3259146
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3259176
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3259239
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3259302
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3259365
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3259428
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3259491
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3259554
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3259617
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3259680
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3259743
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3259806
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3259869
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3259932
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3259995
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3260058
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3260121
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3260184
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3260247
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3260310
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3260373
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3260436
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3260499
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3260562
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3260625
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3260688
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3260751
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3260814
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3260877
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3260940
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3261003
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3261066
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3261129
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3261192
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3261255
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3261318
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3261381
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3261444
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3261507
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3261570
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3261633
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3261696
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3261759
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3261822
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3261885
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3261948
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3262011
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3262074
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  11/$0b
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3278594
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3278630
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3278706
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3278769
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3278802
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3278832
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3278895
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3278958
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3279021
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3279084
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3279147
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3279210
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3279273
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3279336
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3279399
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3279462
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3279525
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3279588
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3279651
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3279714
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3279777
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3279840
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3279903
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3279966
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3280029
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3280092
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3280155
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3280218
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3280281
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3280344
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3280407
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3280470
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3280533
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3280596
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3280659
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3280722
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3280785
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3280848
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3280911
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3280974
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3281037
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3281100
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3281163
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3281226
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3281289
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3281352
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3281415
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3281478
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3281541
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3281604
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3281667
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3281730
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  11/$0b
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3298250
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3298286
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3298362
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3298425
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3298458
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3298488
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3298551
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3298614
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3298677
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3298740
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3298803
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3298866
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3298929
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3298992
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3299055
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3299118
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3299181
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3299244
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3299307
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3299370
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3299433
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3299496
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3299559
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3299622
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3299685
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3299748
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3299811
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3299874
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3299937
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3300000
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3300063
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3300126
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3300189
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3300252
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3300315
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3300378
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3300441
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3300504
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3300567
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3300630
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3300693
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3300756
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3300819
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3300882
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3300945
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3301008
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3301071
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3301134
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3301197
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3301260
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3301323
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3301386
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  11/$0b
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3317906
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3317942
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3318018
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3318081
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3318114
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3318144
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3318207
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3318270
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3318333
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3318396
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3318459
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3318522
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3318585
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3318648
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3318711
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3318774
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3318837
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3318900
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3318963
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3319026
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3319089
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3319152
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3319215
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3319278
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3319341
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3319404
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3319467
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3319530
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3319593
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3319656
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3319719
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3319782
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3319845
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3319908
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3319971
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3320034
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3320097
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3320160
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3320223
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3320286
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3320349
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3320412
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3320475
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3320538
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3320601
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3320664
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3320727
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3320790
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3320853
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3320916
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3320979
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3321042
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 0900)  249/$0f9,  11/$0b
+.C:0900  85 30       STA $30        - A:01 X:00 Y:00 SP:f3 ..-..I..    3337562
+
+Monitor: #3 (Stop on store d011)  249/$0f9,  47/$2f
+.C:091b  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    3337598
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  250/$0fa,  60/$3c
+.C:0943  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3337674
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  251/$0fb,  60/$3c
+.C:0966  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3337737
+
+VSync: Sync reset
+Monitor: #3 (Stop on store d011)  252/$0fc,  30/$1e
+.C:097a  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f3 ..-..I.C    3337770
+
+Monitor: #5 (Stop on store 3fff)  252/$0fc,  60/$3c
+.C:098b  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3337800
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  253/$0fd,  60/$3c
+.C:09ae  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3337863
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  254/$0fe,  60/$3c
+.C:09d1  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3337926
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  255/$0ff,  60/$3c
+.C:09f4  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3337989
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  256/$100,  60/$3c
+.C:0a17  8D FF 3F    STA $3FFF      - A:81 X:00 Y:00 SP:f3 N.-..I.C    3338052
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  257/$101,  60/$3c
+.C:0a3a  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3338115
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  258/$102,  60/$3c
+.C:0a5d  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3338178
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  259/$103,  60/$3c
+.C:0a80  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3338241
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  260/$104,  60/$3c
+.C:0aa3  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3338304
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  261/$105,  60/$3c
+.C:0ac6  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3338367
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  262/$106,  60/$3c
+.C:0ae9  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3338430
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  263/$107,  60/$3c
+.C:0b0c  8D FF 3F    STA $3FFF      - A:7E X:00 Y:00 SP:f3 ..-..I.C    3338493
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  264/$108,  60/$3c
+.C:0b2f  8D FF 3F    STA $3FFF      - A:3C X:00 Y:00 SP:f3 ..-..I.C    3338556
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  265/$109,  60/$3c
+.C:0b52  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3338619
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  266/$10a,  60/$3c
+.C:0b75  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3338682
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  267/$10b,  60/$3c
+.C:0b98  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3338745
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  268/$10c,  60/$3c
+.C:0bbb  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3338808
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  269/$10d,  60/$3c
+.C:0bde  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3338871
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  270/$10e,  60/$3c
+.C:0c01  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3338934
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  271/$10f,  60/$3c
+.C:0c24  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3338997
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  272/$110,  60/$3c
+.C:0c47  8D FF 3F    STA $3FFF      - A:AA X:00 Y:00 SP:f3 N.-..I.C    3339060
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  273/$111,  60/$3c
+.C:0c6a  8D FF 3F    STA $3FFF      - A:55 X:00 Y:00 SP:f3 ..-..I.C    3339123
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  274/$112,  60/$3c
+.C:0c8d  8D FF 3F    STA $3FFF      - A:80 X:00 Y:00 SP:f3 N.-..I.C    3339186
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  275/$113,  60/$3c
+.C:0cb0  8D FF 3F    STA $3FFF      - A:40 X:00 Y:00 SP:f3 ..-..I.C    3339249
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  276/$114,  60/$3c
+.C:0cd3  8D FF 3F    STA $3FFF      - A:20 X:00 Y:00 SP:f3 ..-..I.C    3339312
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  277/$115,  60/$3c
+.C:0cf6  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3339375
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  278/$116,  60/$3c
+.C:0d19  8D FF 3F    STA $3FFF      - A:08 X:00 Y:00 SP:f3 ..-..I.C    3339438
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  279/$117,  60/$3c
+.C:0d3c  8D FF 3F    STA $3FFF      - A:04 X:00 Y:00 SP:f3 ..-..I.C    3339501
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  280/$118,  60/$3c
+.C:0d5f  8D FF 3F    STA $3FFF      - A:02 X:00 Y:00 SP:f3 ..-..I.C    3339564
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  281/$119,  60/$3c
+.C:0d82  8D FF 3F    STA $3FFF      - A:01 X:00 Y:00 SP:f3 ..-..I.C    3339627
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  282/$11a,  60/$3c
+.C:0da5  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3339690
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  283/$11b,  60/$3c
+.C:0dc8  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3339753
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  284/$11c,  60/$3c
+.C:0deb  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3339816
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  285/$11d,  60/$3c
+.C:0e0e  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3339879
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  286/$11e,  60/$3c
+.C:0e31  8D FF 3F    STA $3FFF      - A:7F X:00 Y:00 SP:f3 ..-..I.C    3339942
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  287/$11f,  60/$3c
+.C:0e54  8D FF 3F    STA $3FFF      - A:30 X:00 Y:00 SP:f3 ..-..I.C    3340005
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  288/$120,  60/$3c
+.C:0e77  8D FF 3F    STA $3FFF      - A:10 X:00 Y:00 SP:f3 ..-..I.C    3340068
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  289/$121,  60/$3c
+.C:0e9a  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3340131
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  290/$122,  60/$3c
+.C:0ebd  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3340194
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  291/$123,  60/$3c
+.C:0ee0  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3340257
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  292/$124,  60/$3c
+.C:0f03  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3340320
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  293/$125,  60/$3c
+.C:0f26  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3340383
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  294/$126,  60/$3c
+.C:0f49  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3340446
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  295/$127,  60/$3c
+.C:0f6c  8D FF 3F    STA $3FFF      - A:FF X:00 Y:00 SP:f3 N.-..I.C    3340509
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  296/$128,  60/$3c
+.C:0f8f  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3340572
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  297/$129,  60/$3c
+.C:0fb2  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f3 ..-..IZC    3340635
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 3fff)  298/$12a,  60/$3c
+.C:0fd5  8D FF 3F    STA $3FFF      - A:18 X:00 Y:00 SP:f3 ..-..I.C    3340698
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 025. Emulation of memory corruption is disabled.

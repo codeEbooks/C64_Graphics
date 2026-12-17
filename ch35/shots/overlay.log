@@ -1,0 +1,2662 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmpbq79i8pg/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /usr/local/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 5523336 -exitscreenshot /home/user/vic2/repo/ch35/shots/overlay.png -moncommands /tmp/tmpbq79i8pg/mon.txt -autostart /home/user/vic2/repo/ch35/overlay.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-rbuz7iga/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-rbuz7iga/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch35/overlay.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch35/overlay.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch35/overlay.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch35/overlay.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch35/overlay.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch35/overlay.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 1106 if @ram:$02 < $81
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$1106
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 1 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 1 "bank ram"
+Monitor: Setting checkpoint 1 command to: bank ram
+
+Monitor playback command: break exec 1107 if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 2  C:$1107
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 2 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 2 "save \"/home/user/vic2/repo/ch35/shots/overlay_ram.bin\" 0 0000 bfff"
+Monitor: Setting checkpoint 2 command to: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+
+Monitor playback command: break exec 1108 if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 3  C:$1108
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 3 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 3 "bank io"
+Monitor: Setting checkpoint 3 command to: bank io
+
+Monitor playback command: break exec 1109 if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 4  C:$1109
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 4 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 4 "save \"/home/user/vic2/repo/ch35/shots/overlay_io.bin\" 0 d000 dbff"
+Monitor: Setting checkpoint 4 command to: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+
+Monitor playback command: watch store d000 d02e if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 5  C:$d000
+Monitor: -$d02e
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 5 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: watch store d800 dbe7 if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 6  C:$d800
+Monitor: -$dbe7
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 6 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: watch store dd00 dd00 if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 7  C:$dd00
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 7 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 1100 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 8  C:$1100
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 8 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 1122 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 9  C:$1122
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 9 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+Closed monitor command playback file: /tmp/tmpbq79i8pg/mon.txt
+VSync: Sync reset
+Monitor: #5 (Stop on store d016)    0/$000,  46/$2e
+.C:fcef  8E 16 D0    STX $D016      - A:30 X:05 Y:00 SP:ff ..-..I.C         46
+#7 (Stop on store dd00)    1/$001,  47/$2f
+.C:fdcd  8D 00 DD    STA $DD00      - A:07 X:FF Y:00 SP:fd ..-..I.C        110
+
+Unit 8: RESET.
+VSync: Sync reset
+Monitor: #7 (Stop on store dd00)    2/$002,  53/$35
+.C:ee93  8D 00 DD    STA $DD00      - A:57 X:FF Y:00 SP:fd ..-..I.C        179
+
+VSync: Sync reset
+AUTOSTART: Injecting program data at $0801 (size $7f10)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3003545
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3003547
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3003549
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3003551
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3023201
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3023203
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3023205
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3023207
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3042857
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3042859
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3042861
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3042863
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3062513
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3062515
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3062517
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3062519
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3082169
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3082171
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3082173
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3082175
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3101825
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3101827
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3101829
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3101831
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3121481
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3121483
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3121485
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3121487
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3141137
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3141139
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3141141
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3141143
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3160793
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3160795
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3160797
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3160799
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3180449
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3180451
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3180453
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3180455
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3200105
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3200107
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3200109
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3200111
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3219761
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3219763
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3219765
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3219767
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3239417
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3239419
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3239421
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3239423
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3259073
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3259075
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3259077
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3259079
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3278729
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3278731
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3278733
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3278735
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3298385
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3298387
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3298389
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3298391
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3318041
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3318043
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3318045
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3318047
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3337697
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3337699
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3337701
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3337703
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3357353
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3357355
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3357357
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3357359
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3377009
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3377011
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3377013
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3377015
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3396665
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3396667
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3396669
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3396671
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3416321
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3416323
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3416325
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3416327
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3435977
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3435979
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3435981
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3435983
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3455633
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3455635
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3455637
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3455639
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3475289
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3475291
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3475293
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3475295
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3494945
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3494947
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3494949
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3494951
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3514601
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3514603
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3514605
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3514607
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3534257
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3534259
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3534261
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3534263
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3553913
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3553915
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3553917
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3553919
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3573569
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3573571
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3573573
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3573575
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3593225
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3593227
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3593229
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3593231
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3612881
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3612883
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3612885
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3612887
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3632537
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3632539
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3632541
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3632543
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3652193
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3652195
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3652197
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3652199
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3671849
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3671851
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3671853
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3671855
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3691505
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3691507
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3691509
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3691511
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3711161
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3711163
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3711165
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3711167
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3730817
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3730819
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3730821
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3730823
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3750473
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3750475
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3750477
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3750479
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3770129
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3770131
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3770133
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3770135
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3789785
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3789787
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3789789
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3789791
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3809441
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3809443
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3809445
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3809447
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3829097
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3829099
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3829101
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3829103
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3848753
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3848755
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3848757
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3848759
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3868409
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3868411
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3868413
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3868415
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3888065
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3888067
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3888069
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3888071
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3907721
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3907723
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3907725
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3907727
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3927377
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3927379
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3927381
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3927383
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3947033
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3947035
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3947037
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3947039
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3966689
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3966691
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3966693
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3966695
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3986345
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3986347
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3986349
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    3986351
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4006001
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4006003
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4006005
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4006007
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4025657
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4025659
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4025661
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4025663
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4045313
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4045315
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4045317
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4045319
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4064969
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4064971
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4064973
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4064975
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4084625
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4084627
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4084629
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4084631
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4104281
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4104283
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4104285
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4104287
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4123937
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4123939
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4123941
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4123943
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4143593
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4143595
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4143597
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4143599
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4163249
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4163251
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4163253
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4163255
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4182905
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4182907
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4182909
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4182911
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4202561
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4202563
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4202565
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4202567
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4222217
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4222219
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4222221
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4222223
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4241873
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4241875
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4241877
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4241879
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4261529
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4261531
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4261533
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4261535
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4281185
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4281187
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4281189
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4281191
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4300841
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4300843
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4300845
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4300847
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4320497
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4320499
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4320501
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4320503
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4340153
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4340155
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4340157
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4340159
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4359809
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4359811
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4359813
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4359815
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4379465
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4379467
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4379469
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4379471
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4399121
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4399123
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4399125
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4399127
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4418777
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4418779
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4418781
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4418783
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4438433
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4438435
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4438437
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4438439
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4458089
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4458091
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4458093
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4458095
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4477745
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4477747
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4477749
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4477751
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4497401
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4497403
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4497405
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4497407
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4517057
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4517059
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4517061
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4517063
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4536713
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4536715
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4536717
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4536719
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4556369
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4556371
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4556373
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4556375
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4576025
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4576027
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4576029
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4576031
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4595681
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4595683
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4595685
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4595687
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4615337
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4615339
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4615341
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4615343
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4634993
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4634995
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4634997
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4634999
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4654649
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4654651
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4654653
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4654655
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4674305
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4674307
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4674309
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4674311
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4693961
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4693963
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4693965
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4693967
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4713617
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4713619
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4713621
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4713623
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4733273
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4733275
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4733277
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4733279
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4752929
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4752931
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4752933
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4752935
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4772585
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4772587
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4772589
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4772591
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4792241
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4792243
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4792245
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4792247
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4811897
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4811899
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4811901
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4811903
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4831553
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4831555
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4831557
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4831559
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4851209
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4851211
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4851213
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4851215
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4870865
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4870867
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4870869
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4870871
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4890521
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4890523
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4890525
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4890527
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4910177
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4910179
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4910181
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4910183
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4929833
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4929835
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4929837
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4929839
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4949489
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4949491
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4949493
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4949495
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4969145
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4969147
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4969149
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4969151
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4988801
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4988803
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4988805
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    4988807
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5008457
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5008459
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5008461
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5008463
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5028113
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5028115
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5028117
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5028119
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5047769
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5047771
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5047773
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5047775
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5067425
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5067427
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5067429
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5067431
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5087081
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5087083
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5087085
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5087087
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5106737
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5106739
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5106741
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5106743
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5126393
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5126395
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5126397
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5126399
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5146049
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5146051
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5146053
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5146055
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5165705
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5165707
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5165709
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5165711
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5185361
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5185363
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5185365
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5185367
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5205017
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5205019
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5205021
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5205023
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5224673
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5224675
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5224677
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5224679
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5244329
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5244331
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5244333
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5244335
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5263985
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5263987
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5263989
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5263991
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5283641
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5283643
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5283645
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5283647
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5303297
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5303299
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5303301
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5303303
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5322953
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5322955
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5322957
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5322959
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5342609
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5342611
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5342613
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5342615
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5362265
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5362267
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5362269
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5362271
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5381921
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5381923
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5381925
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5381927
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5401577
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5401579
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5401581
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5401583
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5421233
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5421235
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5421237
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5421239
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5440889
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5440891
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5440893
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5440895
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5460545
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5460547
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5460549
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5460551
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5480201
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5480203
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5480205
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 ..-..I..    5480207
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1106)  251/$0fb,  20/$14
+.C:1106  EA          NOP            - A:01 X:FF Y:00 SP:f3 N.-..I..    5499857
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1107)  251/$0fb,  22/$16
+.C:1107  EA          NOP            - A:01 X:FF Y:00 SP:f3 N.-..I..    5499859
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1108)  251/$0fb,  24/$18
+.C:1108  EA          NOP            - A:01 X:FF Y:00 SP:f3 N.-..I..    5499861
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1109)  251/$0fb,  26/$1a
+.C:1109  EA          NOP            - A:01 X:FF Y:00 SP:f3 N.-..I..    5499863
+Executing: save "/home/user/vic2/repo/ch35/shots/overlay_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/overlay_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on store d012)  251/$0fb,  46/$2e
+.C:1116  8D 12 D0    STA $D012      - A:FB X:FF Y:00 SP:f3 N.-..I..    5499883
+
+Monitor: #5 (Stop on store d019)  251/$0fb,  52/$34
+.C:111b  8D 19 D0    STA $D019      - A:01 X:FF Y:00 SP:f3 ..-..I..    5499889
+
+Monitor: #9 (Stop on  exec 1122)  251/$0fb,  58/$3a
+.C:1122  40          RTI            - A:01 X:FF Y:00 SP:f3 ..-..I..    5499895
+
+VSync: Sync reset
+Monitor: #8 (Stop on  exec 1100)  251/$0fb,   9/$09
+.C:1100  85 04       STA $04        - A:01 X:FF Y:00 SP:f3 ..-..I..    5519502
+
+Monitor: #5 (Stop on store d012)  251/$0fb,  46/$2e
+.C:1116  8D 12 D0    STA $D012      - A:FB X:FF Y:00 SP:f3 N.-..I..    5519539
+
+Monitor: #5 (Stop on store d019)  251/$0fb,  52/$34
+.C:111b  8D 19 D0    STA $D019      - A:01 X:FF Y:00 SP:f3 ..-..I..    5519545
+
+Monitor: #9 (Stop on  exec 1122)  251/$0fb,  58/$3a
+.C:1122  40          RTI            - A:01 X:FF Y:00 SP:f3 ..-..I..    5519551
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 0123457. Emulation of memory corruption is disabled.

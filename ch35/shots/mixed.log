@@ -1,0 +1,2774 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmpat7qxcfc/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /usr/local/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 5523336 -exitscreenshot /home/user/vic2/repo/ch35/shots/mixed.png -moncommands /tmp/tmpat7qxcfc/mon.txt -autostart /home/user/vic2/repo/ch35/mixed.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-35d0uw7l/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-35d0uw7l/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch35/mixed.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch35/mixed.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch35/mixed.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch35/mixed.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch35/mixed.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch35/mixed.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 10bc if @ram:$02 < $81
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$10bc
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 1 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 1 "bank ram"
+Monitor: Setting checkpoint 1 command to: bank ram
+
+Monitor playback command: break exec 10bd if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 2  C:$10bd
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 2 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 2 "save \"/home/user/vic2/repo/ch35/shots/mixed_ram.bin\" 0 0000 bfff"
+Monitor: Setting checkpoint 2 command to: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+
+Monitor playback command: break exec 10be if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 3  C:$10be
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 3 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 3 "bank io"
+Monitor: Setting checkpoint 3 command to: bank io
+
+Monitor playback command: break exec 10bf if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 4  C:$10bf
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 4 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 4 "save \"/home/user/vic2/repo/ch35/shots/mixed_io.bin\" 0 d000 dbff"
+Monitor: Setting checkpoint 4 command to: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+
+Monitor playback command: watch store d000 d02e if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 5  C:$d000
+Monitor: -$d02e
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 5 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: watch store d800 dbe7 if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 6  C:$d800
+Monitor: -$dbe7
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 6 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: watch store dd00 dd00 if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 7  C:$dd00
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 7 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 10a1 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 8  C:$10a1
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 8 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 10d8 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 9  C:$10d8
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 9 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 10d9 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 10  C:$10d9
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 10 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 1110 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 11  C:$1110
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 11 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 1111 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 12  C:$1111
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 12 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 1150 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 13  C:$1150
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 13 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+Closed monitor command playback file: /tmp/tmpat7qxcfc/mon.txt
+VSync: Sync reset
+Monitor: #5 (Stop on store d016)    0/$000,  46/$2e
+.C:fcef  8E 16 D0    STX $D016      - A:30 X:05 Y:00 SP:ff ..-..I.C         46
+#7 (Stop on store dd00)    1/$001,  47/$2f
+.C:fdcd  8D 00 DD    STA $DD00      - A:07 X:FF Y:00 SP:fd ..-..I.C        110
+
+Unit 8: RESET.
+VSync: Sync reset
+Monitor: #7 (Stop on store dd00)    2/$002,  53/$35
+.C:ee93  8D 00 DD    STA $DD00      - A:57 X:FF Y:00 SP:fd ..-..I.C        179
+
+VSync: Sync reset
+AUTOSTART: Injecting program data at $0801 (size $3f10)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  47/$2f
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3003572
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  49/$31
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3003574
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  51/$33
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3003576
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  53/$35
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3003578
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3023227
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3023229
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3023231
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3023233
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3042883
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3042885
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3042887
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3042889
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3062539
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3062541
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3062543
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3062545
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3082195
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3082197
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3082199
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3082201
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3101851
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3101853
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3101855
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3101857
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3121507
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3121509
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3121511
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3121513
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3141163
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3141165
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3141167
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3141169
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3160819
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3160821
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3160823
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3160825
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3180475
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3180477
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3180479
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3180481
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3200131
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3200133
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3200135
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3200137
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3219787
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3219789
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3219791
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3219793
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3239443
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3239445
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3239447
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3239449
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3259099
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3259101
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3259103
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3259105
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3278755
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3278757
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3278759
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3278761
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3298411
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3298413
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3298415
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3298417
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3318067
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3318069
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3318071
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3318073
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3337723
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3337725
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3337727
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3337729
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3357379
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3357381
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3357383
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3357385
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3377035
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3377037
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3377039
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3377041
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3396691
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3396693
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3396695
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3396697
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3416347
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3416349
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3416351
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3416353
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3436003
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3436005
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3436007
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3436009
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3455659
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3455661
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3455663
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3455665
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3475315
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3475317
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3475319
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3475321
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3494971
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3494973
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3494975
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3494977
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3514627
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3514629
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3514631
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3514633
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3534283
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3534285
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3534287
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3534289
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3553939
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3553941
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3553943
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3553945
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3573595
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3573597
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3573599
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3573601
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3593251
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3593253
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3593255
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3593257
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3612907
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3612909
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3612911
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3612913
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3632563
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3632565
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3632567
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3632569
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3652219
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3652221
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3652223
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3652225
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3671875
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3671877
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3671879
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3671881
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3691531
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3691533
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3691535
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3691537
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3711187
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3711189
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3711191
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3711193
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3730843
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3730845
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3730847
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3730849
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3750499
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3750501
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3750503
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3750505
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3770155
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3770157
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3770159
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3770161
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3789811
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3789813
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3789815
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3789817
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3809467
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3809469
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3809471
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3809473
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3829123
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3829125
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3829127
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3829129
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3848779
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3848781
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3848783
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3848785
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3868435
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3868437
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3868439
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3868441
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3888091
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3888093
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3888095
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3888097
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3907747
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3907749
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3907751
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3907753
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3927403
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3927405
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3927407
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3927409
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3947059
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3947061
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3947063
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3947065
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3966715
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3966717
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3966719
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3966721
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3986371
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3986373
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3986375
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    3986377
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4006027
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4006029
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4006031
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4006033
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4025683
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4025685
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4025687
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4025689
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4045339
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4045341
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4045343
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4045345
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4064995
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4064997
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4064999
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4065001
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4084651
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4084653
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4084655
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4084657
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4104307
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4104309
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4104311
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4104313
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4123963
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4123965
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4123967
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4123969
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4143619
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4143621
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4143623
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4143625
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4163275
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4163277
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4163279
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4163281
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4182931
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4182933
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4182935
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4182937
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4202587
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4202589
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4202591
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4202593
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4222243
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4222245
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4222247
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4222249
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4241899
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4241901
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4241903
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4241905
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4261555
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4261557
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4261559
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4261561
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4281211
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4281213
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4281215
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4281217
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4300867
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4300869
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4300871
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4300873
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4320523
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4320525
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4320527
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4320529
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4340179
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4340181
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4340183
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4340185
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4359835
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4359837
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4359839
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4359841
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4379491
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4379493
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4379495
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4379497
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4399147
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4399149
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4399151
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4399153
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4418803
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4418805
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4418807
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4418809
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4438459
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4438461
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4438463
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4438465
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4458115
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4458117
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4458119
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4458121
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4477771
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4477773
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4477775
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4477777
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4497427
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4497429
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4497431
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4497433
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4517083
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4517085
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4517087
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4517089
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4536739
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4536741
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4536743
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4536745
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4556395
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4556397
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4556399
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4556401
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4576051
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4576053
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4576055
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4576057
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4595707
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4595709
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4595711
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4595713
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4615363
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4615365
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4615367
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4615369
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4635019
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4635021
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4635023
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4635025
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4654675
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4654677
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4654679
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4654681
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4674331
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4674333
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4674335
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4674337
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4693987
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4693989
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4693991
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4693993
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4713643
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4713645
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4713647
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4713649
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4733299
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4733301
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4733303
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4733305
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4752955
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4752957
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4752959
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4752961
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4772611
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4772613
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4772615
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4772617
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4792267
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4792269
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4792271
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4792273
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4811923
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4811925
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4811927
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4811929
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4831579
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4831581
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4831583
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4831585
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4851235
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4851237
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4851239
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4851241
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4870891
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4870893
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4870895
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4870897
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4890547
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4890549
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4890551
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4890553
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4910203
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4910205
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4910207
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4910209
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4929859
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4929861
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4929863
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4929865
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4949515
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4949517
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4949519
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4949521
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4969171
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4969173
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4969175
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4969177
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4988827
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4988829
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4988831
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    4988833
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5008483
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5008485
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5008487
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5008489
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5028139
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5028141
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5028143
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5028145
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5047795
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5047797
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5047799
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5047801
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5067451
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5067453
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5067455
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5067457
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5087107
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5087109
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5087111
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5087113
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5106763
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5106765
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5106767
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5106769
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5126419
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5126421
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5126423
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5126425
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5146075
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5146077
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5146079
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5146081
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5165731
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5165733
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5165735
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5165737
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5185387
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5185389
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5185391
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5185393
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5205043
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5205045
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5205047
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5205049
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5224699
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5224701
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5224703
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5224705
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5244355
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5244357
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5244359
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5244361
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5264011
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5264013
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5264015
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5264017
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5283667
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5283669
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5283671
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5283673
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5303323
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5303325
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5303327
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5303329
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5322979
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5322981
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5322983
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5322985
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5342635
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5342637
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5342639
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5342641
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5362291
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5362293
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5362295
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5362297
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5381947
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5381949
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5381951
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5381953
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5401603
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5401605
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5401607
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5401609
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5421259
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5421261
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5421263
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5421265
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5440915
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5440917
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5440919
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5440921
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5460571
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5460573
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5460575
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5460577
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5480227
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5480229
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5480231
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 ..-..I..    5480233
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10bc)  251/$0fb,  46/$2e
+.C:10bc  EA          NOP            - A:08 X:00 Y:00 SP:f3 N.-..I..    5499883
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10bd)  251/$0fb,  48/$30
+.C:10bd  EA          NOP            - A:08 X:00 Y:00 SP:f3 N.-..I..    5499885
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10be)  251/$0fb,  50/$32
+.C:10be  EA          NOP            - A:08 X:00 Y:00 SP:f3 N.-..I..    5499887
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10bf)  251/$0fb,  52/$34
+.C:10bf  EA          NOP            - A:08 X:00 Y:00 SP:f3 N.-..I..    5499889
+Executing: save "/home/user/vic2/repo/ch35/shots/mixed_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/mixed_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d012)  252/$0fc,   9/$09
+.C:10cc  8D 12 D0    STA $D012      - A:B2 X:00 Y:00 SP:f3 N.-..I..    5499909
+
+Monitor: #5 (Stop on store d019)  252/$0fc,  15/$0f
+.C:10d1  8D 19 D0    STA $D019      - A:01 X:00 Y:00 SP:f3 ..-..I..    5499915
+
+Monitor: #9 (Stop on  exec 10d8)  252/$0fc,  21/$15
+.C:10d8  40          RTI            - A:01 X:00 Y:00 SP:f3 ..-..I..    5499921
+
+VSync: Sync reset
+Monitor: #10 (Stop on  exec 10d9)  178/$0b2,  11/$0b
+.C:10d9  85 04       STA $04        - A:01 X:00 Y:00 SP:f3 ..-..I..    5514905
+
+Monitor: #5 (Stop on store d016)  178/$0b2,  59/$3b
+.C:10f3  8D 16 D0    STA $D016      - A:08 X:00 Y:00 SP:f3 ..-..I..    5514953
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d012)  179/$0b3,  57/$39
+.C:1102  8D 12 D0    STA $D012      - A:CA X:00 Y:00 SP:f3 N.-..I..    5515014
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d019)  180/$0b4,   0/$00
+.C:1107  8D 19 D0    STA $D019      - A:01 X:00 Y:00 SP:f3 ..-..I..    5515020
+
+Monitor: #11 (Stop on  exec 1110)  180/$0b4,   9/$09
+.C:1110  40          RTI            - A:01 X:00 Y:00 SP:f3 ..-..I..    5515029
+
+VSync: Sync reset
+Monitor: #12 (Stop on  exec 1111)  202/$0ca,   9/$09
+.C:1111  85 04       STA $04        - A:01 X:00 Y:00 SP:f3 ..-..I..    5516415
+
+Monitor: #5 (Stop on store d011)  202/$0ca,  57/$39
+.C:112d  8D 11 D0    STA $D011      - A:1B X:14 Y:00 SP:f3 ..-..IZ.    5516463
+
+Monitor: #5 (Stop on store d018)  202/$0ca,  61/$3d
+.C:1130  8E 18 D0    STX $D018      - A:1B X:14 Y:00 SP:f3 ..-..IZ.    5516467
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d021)  203/$0cb,   2/$02
+.C:1133  8C 21 D0    STY $D021      - A:1B X:14 Y:00 SP:f3 ..-..IZ.    5516471
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d012)  204/$0cc,   0/$00
+.C:1142  8D 12 D0    STA $D012      - A:FB X:14 Y:00 SP:f3 N.-..I..    5516532
+
+Monitor: #5 (Stop on store d019)  204/$0cc,   6/$06
+.C:1147  8D 19 D0    STA $D019      - A:01 X:14 Y:00 SP:f3 ..-..I..    5516538
+
+Monitor: #13 (Stop on  exec 1150)  204/$0cc,  15/$0f
+.C:1150  40          RTI            - A:01 X:00 Y:00 SP:f3 ..-..I..    5516547
+
+VSync: Sync reset
+Monitor: #8 (Stop on  exec 10a1)  251/$0fb,   9/$09
+.C:10a1  85 04       STA $04        - A:01 X:00 Y:00 SP:f3 ..-..I..    5519502
+
+Monitor: #5 (Stop on store d011)  251/$0fb,  21/$15
+.C:10a7  8D 11 D0    STA $D011      - A:3B X:00 Y:00 SP:f3 ..-..I..    5519514
+
+Monitor: #5 (Stop on store d016)  251/$0fb,  27/$1b
+.C:10ac  8D 16 D0    STA $D016      - A:18 X:00 Y:00 SP:f3 ..-..I..    5519520
+
+Monitor: #5 (Stop on store d018)  251/$0fb,  33/$21
+.C:10b1  8D 18 D0    STA $D018      - A:18 X:00 Y:00 SP:f3 ..-..I..    5519526
+
+Monitor: #5 (Stop on store d021)  251/$0fb,  41/$29
+.C:10b7  8D 21 D0    STA $D021      - A:08 X:00 Y:00 SP:f3 ..-..I..    5519534
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d012)  252/$0fc,   9/$09
+.C:10cc  8D 12 D0    STA $D012      - A:B2 X:00 Y:00 SP:f3 N.-..I..    5519565
+
+Monitor: #5 (Stop on store d019)  252/$0fc,  15/$0f
+.C:10d1  8D 19 D0    STA $D019      - A:01 X:00 Y:00 SP:f3 ..-..I..    5519571
+
+Monitor: #9 (Stop on  exec 10d8)  252/$0fc,  21/$15
+.C:10d8  40          RTI            - A:01 X:00 Y:00 SP:f3 ..-..I..    5519577
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 02345. Emulation of memory corruption is disabled.

@@ -1,0 +1,4142 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmp0tgdinz6/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /usr/local/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 5523336 -exitscreenshot /home/user/vic2/repo/ch31/shots/map128.png -moncommands /tmp/tmp0tgdinz6/mon.txt -autostart /home/user/vic2/repo/ch31/map.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-fg6avzes/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-fg6avzes/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch31/map.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch31/map.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch31/map.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch31/map.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch31/map.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch31/map.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 092a if @ram:$02 < $81
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$092a
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 1 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 1 "bank ram"
+Monitor: Setting checkpoint 1 command to: bank ram
+
+Monitor playback command: break exec 092b if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 2  C:$092b
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 2 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 2 "save \"/home/user/vic2/repo/ch31/shots/map128_ram.bin\" 0 0000 3fff"
+Monitor: Setting checkpoint 2 command to: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+
+Monitor playback command: break exec 092c if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 3  C:$092c
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 3 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 3 "bank io"
+Monitor: Setting checkpoint 3 command to: bank io
+
+Monitor playback command: break exec 092d if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 4  C:$092d
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 4 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 4 "save \"/home/user/vic2/repo/ch31/shots/map128_io.bin\" 0 d000 dbff"
+Monitor: Setting checkpoint 4 command to: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+
+Monitor playback command: break exec 092e if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 5  C:$092e
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 5 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 5 "bank ram"
+Monitor: Setting checkpoint 5 command to: bank ram
+
+Monitor playback command: break exec 092f if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 6  C:$092f
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 6 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 6 "save \"/home/user/vic2/repo/ch31/shots/map128_map.bin\" 0 4000 47ff"
+Monitor: Setting checkpoint 6 command to: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+
+Monitor playback command: watch store 0400 07ff if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 7  C:$0400
+Monitor: -$07ff
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 7 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: watch store 3800 3bff if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 8  C:$3800
+Monitor: -$3bff
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 8 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: watch store d800 dbe7 if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 9  C:$d800
+Monitor: -$dbe7
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 9 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: watch store d000 d02e if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 10  C:$d000
+Monitor: -$d02e
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 10 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 091e if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 11  C:$091e
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 11 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 0937 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 12  C:$0937
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 12 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 093a if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 13  C:$093a
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 13 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 0949 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 14  C:$0949
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 14 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 094a if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 15  C:$094a
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 15 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 0950 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 16  C:$0950
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 16 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 0961 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 17  C:$0961
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 17 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 0966 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 18  C:$0966
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 18 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 0977 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 19  C:$0977
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 19 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 0983 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 20  C:$0983
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 20 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 0999 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 21  C:$0999
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 21 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 09e7 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 22  C:$09e7
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 22 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 09fb if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 23  C:$09fb
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 23 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 09e8 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 24  C:$09e8
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 24 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 0a0b if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 25  C:$0a0b
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 25 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 0a8e if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 26  C:$0a8e
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 26 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 0ab7 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 27  C:$0ab7
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 27 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+Closed monitor command playback file: /tmp/tmp0tgdinz6/mon.txt
+VSync: Sync reset
+Unit 8: RESET.
+AUTOSTART: Injecting program data at $0801 (size $3fff)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Monitor: #10 (Stop on store d016)    0/$000,  46/$2e
+.C:fcef  8E 16 D0    STX $D016      - A:30 X:05 Y:00 SP:ff ..-..I.C         46
+#1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3003560
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3003562
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3003564
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3003566
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3003568
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3003570
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3023214
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3023216
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3023218
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3023220
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3023222
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3023224
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3042871
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3042873
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3042875
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3042877
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3042879
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3042881
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3062528
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3062530
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3062532
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3062534
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3062536
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3062538
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3082182
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3082184
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3082186
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3082188
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3082190
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3082192
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3101839
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3101841
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3101843
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3101845
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3101847
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3101849
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3121496
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3121498
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3121500
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3121502
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3121504
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3121506
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3141150
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3141152
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3141154
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3141156
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3141158
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3141160
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3160807
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3160809
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3160811
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3160813
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3160815
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3160817
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3180464
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3180466
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3180468
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3180470
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3180472
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3180474
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3200118
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3200120
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3200122
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3200124
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3200126
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3200128
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3219775
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3219777
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3219779
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3219781
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3219783
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3219785
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3239432
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3239434
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3239436
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3239438
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3239440
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3239442
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3259086
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3259088
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3259090
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3259092
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3259094
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3259096
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3278743
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3278745
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3278747
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3278749
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3278751
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3278753
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3298400
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3298402
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3298404
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3298406
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3298408
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3298410
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3318054
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3318056
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3318058
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3318060
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3318062
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3318064
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3337711
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3337713
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3337715
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3337717
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3337719
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3337721
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3357368
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3357370
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3357372
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3357374
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3357376
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3357378
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3377022
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3377024
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3377026
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3377028
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3377030
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3377032
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3396679
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3396681
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3396683
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3396685
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3396687
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3396689
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3416336
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3416338
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3416340
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3416342
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3416344
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3416346
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3435990
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3435992
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3435994
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3435996
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3435998
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3436000
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3455647
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3455649
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3455651
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3455653
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3455655
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3455657
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3475304
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3475306
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3475308
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3475310
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3475312
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3475314
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3494958
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3494960
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3494962
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3494964
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3494966
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3494968
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3514615
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3514617
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3514619
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3514621
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3514623
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3514625
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3534272
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3534274
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3534276
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3534278
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3534280
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3534282
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3553926
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3553928
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3553930
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3553932
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3553934
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3553936
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3573583
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3573585
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3573587
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3573589
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3573591
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3573593
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3593240
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3593242
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3593244
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3593246
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3593248
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3593250
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3612894
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3612896
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3612898
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3612900
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3612902
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3612904
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3632551
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3632553
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3632555
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3632557
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3632559
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3632561
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3652208
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3652210
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3652212
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3652214
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3652216
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3652218
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3671862
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3671864
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3671866
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3671868
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3671870
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3671872
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3691519
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3691521
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3691523
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3691525
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3691527
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3691529
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3711176
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3711178
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3711180
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3711182
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3711184
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3711186
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3730830
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3730832
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3730834
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3730836
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3730838
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3730840
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3750487
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3750489
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3750491
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3750493
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3750495
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3750497
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3770144
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3770146
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3770148
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3770150
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3770152
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3770154
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3789798
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3789800
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3789802
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3789804
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3789806
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3789808
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3809455
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3809457
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3809459
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3809461
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3809463
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3809465
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3829112
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3829114
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3829116
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3829118
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3829120
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3829122
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3848766
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3848768
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3848770
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3848772
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3848774
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3848776
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3868423
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3868425
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3868427
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3868429
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3868431
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3868433
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3888080
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3888082
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3888084
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3888086
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3888088
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3888090
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3907734
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3907736
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3907738
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3907740
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3907742
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3907744
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3927391
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3927393
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3927395
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3927397
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3927399
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3927401
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3947048
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3947050
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3947052
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3947054
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3947056
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3947058
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3966702
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3966704
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3966706
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3966708
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3966710
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3966712
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3986359
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3986361
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3986363
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3986365
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3986367
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    3986369
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4006016
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4006018
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4006020
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4006022
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4006024
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4006026
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4025670
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4025672
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4025674
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4025676
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4025678
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4025680
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4045327
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4045329
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4045331
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4045333
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4045335
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4045337
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4064984
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4064986
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4064988
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4064990
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4064992
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4064994
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4084638
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4084640
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4084642
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4084644
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4084646
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4084648
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4104295
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4104297
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4104299
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4104301
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4104303
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4104305
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4123952
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4123954
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4123956
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4123958
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4123960
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4123962
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4143606
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4143608
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4143610
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4143612
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4143614
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4143616
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4163263
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4163265
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4163267
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4163269
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4163271
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4163273
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4182920
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4182922
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4182924
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4182926
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4182928
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4182930
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4202574
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4202576
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4202578
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4202580
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4202582
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4202584
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4222231
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4222233
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4222235
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4222237
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4222239
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4222241
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4241888
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4241890
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4241892
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4241894
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4241896
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4241898
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4261542
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4261544
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4261546
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4261548
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4261550
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4261552
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4281199
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4281201
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4281203
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4281205
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4281207
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4281209
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4300856
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4300858
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4300860
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4300862
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4300864
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4300866
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4320510
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4320512
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4320514
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4320516
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4320518
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4320520
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4340167
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4340169
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4340171
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4340173
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4340175
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4340177
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4359824
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4359826
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4359828
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4359830
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4359832
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4359834
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4379478
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4379480
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4379482
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4379484
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4379486
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4379488
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4399135
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4399137
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4399139
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4399141
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4399143
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4399145
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4418792
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4418794
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4418796
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4418798
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4418800
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4418802
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4438446
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4438448
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4438450
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4438452
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4438454
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4438456
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4458103
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4458105
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4458107
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4458109
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4458111
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4458113
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4477760
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4477762
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4477764
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4477766
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4477768
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4477770
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4497414
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4497416
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4497418
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4497420
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4497422
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4497424
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4517071
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4517073
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4517075
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4517077
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4517079
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4517081
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4536728
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4536730
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4536732
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4536734
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4536736
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4536738
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4556382
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4556384
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4556386
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4556388
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4556390
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4556392
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4576039
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4576041
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4576043
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4576045
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4576047
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4576049
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4595696
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4595698
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4595700
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4595702
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4595704
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4595706
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4615350
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4615352
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4615354
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4615356
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4615358
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4615360
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4635007
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4635009
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4635011
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4635013
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4635015
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4635017
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4654664
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4654666
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4654668
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4654670
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4654672
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4654674
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4674318
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4674320
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4674322
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4674324
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4674326
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4674328
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4693975
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4693977
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4693979
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4693981
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4693983
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4693985
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4713632
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4713634
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4713636
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4713638
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4713640
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4713642
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4733286
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4733288
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4733290
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4733292
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4733294
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4733296
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4752943
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4752945
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4752947
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4752949
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4752951
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4752953
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4772600
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4772602
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4772604
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4772606
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4772608
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4772610
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4792254
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4792256
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4792258
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4792260
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4792262
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4792264
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4811911
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4811913
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4811915
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4811917
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4811919
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4811921
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4831568
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4831570
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4831572
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4831574
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4831576
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4831578
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4851222
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4851224
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4851226
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4851228
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4851230
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4851232
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4870879
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4870881
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4870883
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4870885
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4870887
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4870889
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4890536
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4890538
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4890540
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4890542
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4890544
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4890546
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4910190
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4910192
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4910194
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4910196
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4910198
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4910200
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4929847
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4929849
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4929851
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4929853
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4929855
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4929857
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4949504
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4949506
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4949508
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4949510
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4949512
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4949514
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4969158
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4969160
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4969162
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4969164
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4969166
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4969168
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4988815
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4988817
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4988819
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4988821
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4988823
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    4988825
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5008472
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5008474
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5008476
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5008478
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5008480
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5008482
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5028126
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5028128
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5028130
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5028132
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5028134
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5028136
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5047783
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5047785
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5047787
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5047789
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5047791
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5047793
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5067440
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5067442
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5067444
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5067446
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5067448
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5067450
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5087094
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5087096
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5087098
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5087100
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5087102
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5087104
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5106751
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5106753
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5106755
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5106757
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5106759
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5106761
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5126408
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5126410
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5126412
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5126414
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5126416
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5126418
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5146062
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5146064
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5146066
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5146068
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5146070
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5146072
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5165719
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5165721
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5165723
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5165725
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5165727
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5165729
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5185376
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5185378
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5185380
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5185382
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5185384
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5185386
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5205030
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5205032
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5205034
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5205036
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5205038
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5205040
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5224687
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5224689
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5224691
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5224693
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5224695
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5224697
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5244344
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5244346
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5244348
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5244350
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5244352
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5244354
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5263998
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5264000
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5264002
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5264004
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5264006
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5264008
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5283655
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5283657
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5283659
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5283661
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5283663
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5283665
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5303312
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5303314
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5303316
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5303318
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5303320
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5303322
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5322966
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5322968
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5322970
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5322972
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5322974
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5322976
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5342623
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5342625
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5342627
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5342629
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5342631
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5342633
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5362280
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5362282
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5362284
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5362286
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5362288
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5362290
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5381934
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5381936
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5381938
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5381940
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5381942
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5381944
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5401591
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5401593
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5401595
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5401597
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5401599
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5401601
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5421248
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5421250
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5421252
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5421254
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5421256
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5421258
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5440902
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5440904
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5440906
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5440908
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5440910
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5440912
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  34/$22
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5460559
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  36/$24
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5460561
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  38/$26
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5460563
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  40/$28
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5460565
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  42/$2a
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5460567
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  44/$2c
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5460569
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  35/$23
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5480216
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  37/$25
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5480218
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  39/$27
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5480220
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  41/$29
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5480222
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  43/$2b
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5480224
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  45/$2d
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 ..-..I.C    5480226
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 092a)  251/$0fb,  33/$21
+.C:092a  EA          NOP            - A:01 X:12 Y:FF SP:f0 N.-..I.C    5499870
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 092b)  251/$0fb,  35/$23
+.C:092b  EA          NOP            - A:01 X:12 Y:FF SP:f0 N.-..I.C    5499872
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 092c)  251/$0fb,  37/$25
+.C:092c  EA          NOP            - A:01 X:12 Y:FF SP:f0 N.-..I.C    5499874
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 092d)  251/$0fb,  39/$27
+.C:092d  EA          NOP            - A:01 X:12 Y:FF SP:f0 N.-..I.C    5499876
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on  exec 092e)  251/$0fb,  41/$29
+.C:092e  EA          NOP            - A:01 X:12 Y:FF SP:f0 N.-..I.C    5499878
+Executing: bank ram
+
+Monitor: #6 (Stop on  exec 092f)  251/$0fb,  43/$2b
+.C:092f  EA          NOP            - A:01 X:12 Y:FF SP:f0 N.-..I.C    5499880
+Executing: save "/home/user/vic2/repo/ch31/shots/map128_map.bin" 0 4000 47ff
+Saving file '/home/user/vic2/repo/ch31/shots/map128_map.bin' from $4000 to $47ff
+
+Monitor: #24 (Stop on  exec 09e8)  251/$0fb,  51/$33
+.C:09e8  A5 04       LDA $04        - A:01 X:12 Y:FF SP:ee N.-..I.C    5499888
+
+Monitor: #10 (Stop on store d016)  251/$0fb,  60/$3c
+.C:09ec  8D 16 D0    STA $D016      - A:D7 X:12 Y:FF SP:ee N.-..I.C    5499897
+
+VSync: Sync reset
+Monitor: #10 (Stop on store d011)  252/$0fc,   6/$06
+.C:09f3  8D 11 D0    STA $D011      - A:14 X:12 Y:FF SP:ee ..-..I.C    5499906
+
+Monitor: #12 (Stop on  exec 0937)  252/$0fc,  22/$16
+.C:0937  4C 3A 09    JMP $093A      - A:00 X:12 Y:FF SP:f0 ..-..IZC    5499922
+
+Monitor: #13 (Stop on  exec 093a)  252/$0fc,  25/$19
+.C:093a  A9 50       LDA #$50       - A:00 X:12 Y:FF SP:f0 ..-..IZC    5499925
+
+Monitor: #14 (Stop on  exec 0949)  252/$0fc,  43/$2b
+.C:0949  EA          NOP            - A:C5 X:12 Y:FF SP:f0 N.-..I.C    5499943
+
+Monitor: #10 (Stop on store d012)  252/$0fc,  43/$2b
+.C:0946  8D 12 D0    STA $D012      - A:C5 X:12 Y:FF SP:f0 N.-..I.C    5499943
+
+Monitor: #15 (Stop on  exec 094a)  252/$0fc,  45/$2d
+.C:094a  68          PLA            - A:C5 X:12 Y:FF SP:f0 N.-..I.C    5499945
+
+VSync: Sync reset
+Monitor: #16 (Stop on  exec 0950)  197/$0c5,   9/$09
+.C:0950  48          PHA            - A:01 X:12 Y:FF SP:f3 ..-..I.C    5516100
+
+Monitor: #10 (Stop on store d019)  197/$0c5,  23/$17
+.C:0955  8D 19 D0    STA $D019      - A:01 X:12 Y:FF SP:f1 ..-..I.C    5516114
+
+VSync: Sync reset
+Monitor: #17 (Stop on  exec 0961)  199/$0c7,   6/$06
+.C:0961  8E 11 D0    STX $D011      - A:C7 X:74 Y:FF SP:f1 ..-..IZC    5516223
+
+Monitor: #10 (Stop on store d011)  199/$0c7,  10/$0a
+.C:0961  8E 11 D0    STX $D011      - A:C7 X:74 Y:FF SP:f1 ..-..IZC    5516227
+
+Monitor: #18 (Stop on  exec 0966)  199/$0c7,  12/$0c
+.C:0966  8D 11 D0    STA $D011      - A:76 X:74 Y:FF SP:f1 ..-..I.C    5516229
+
+Monitor: #10 (Stop on store d011)  199/$0c7,  16/$10
+.C:0966  8D 11 D0    STA $D011      - A:76 X:74 Y:FF SP:f1 ..-..I.C    5516233
+
+Monitor: #10 (Stop on store d016)  199/$0c7,  22/$16
+.C:096b  8D 16 D0    STA $D016      - A:D7 X:74 Y:FF SP:f1 N.-..I.C    5516239
+
+VSync: Sync reset
+Monitor: #19 (Stop on  exec 0977)  200/$0c8,   4/$04
+.C:0977  8E 11 D0    STX $D011      - A:C8 X:77 Y:FF SP:f1 ..-..IZC    5516284
+
+Monitor: #10 (Stop on store d011)  200/$0c8,   8/$08
+.C:0977  8E 11 D0    STX $D011      - A:C8 X:77 Y:FF SP:f1 ..-..IZC    5516288
+
+VSync: Sync reset
+Monitor: #20 (Stop on  exec 0983)  207/$0cf,   4/$04
+.C:0983  8E 11 D0    STX $D011      - A:CF X:17 Y:FF SP:f1 ..-..IZC    5516725
+
+Monitor: #10 (Stop on store d011)  207/$0cf,   8/$08
+.C:0983  8E 11 D0    STX $D011      - A:CF X:17 Y:FF SP:f1 ..-..IZC    5516729
+
+VSync: Sync reset
+Monitor: #10 (Stop on store d012)  208/$0d0,   6/$06
+.C:0992  8D 12 D0    STA $D012      - A:FB X:17 Y:FF SP:f1 N.-..I.C    5516790
+
+VSync: Sync reset
+Monitor: #11 (Stop on  exec 091e)  251/$0fb,  10/$0a
+.C:091e  48          PHA            - A:01 X:12 Y:FF SP:f3 ..-..I.C    5519503
+
+Monitor: #10 (Stop on store d019)  251/$0fb,  29/$1d
+.C:0925  8D 19 D0    STA $D019      - A:01 X:12 Y:FF SP:f0 ..-..I.C    5519522
+
+Monitor: #24 (Stop on  exec 09e8)  251/$0fb,  52/$34
+.C:09e8  A5 04       LDA $04        - A:01 X:12 Y:FF SP:ee N.-..I.C    5519545
+
+Monitor: #10 (Stop on store d016)  251/$0fb,  61/$3d
+.C:09ec  8D 16 D0    STA $D016      - A:D7 X:12 Y:FF SP:ee N.-..I.C    5519554
+
+VSync: Sync reset
+Monitor: #10 (Stop on store d011)  252/$0fc,   7/$07
+.C:09f3  8D 11 D0    STA $D011      - A:14 X:12 Y:FF SP:ee ..-..I.C    5519563
+
+Monitor: #12 (Stop on  exec 0937)  252/$0fc,  23/$17
+.C:0937  4C 3A 09    JMP $093A      - A:00 X:12 Y:FF SP:f0 ..-..IZC    5519579
+
+Monitor: #13 (Stop on  exec 093a)  252/$0fc,  26/$1a
+.C:093a  A9 50       LDA #$50       - A:00 X:12 Y:FF SP:f0 ..-..IZC    5519582
+
+Monitor: #14 (Stop on  exec 0949)  252/$0fc,  44/$2c
+.C:0949  EA          NOP            - A:C5 X:12 Y:FF SP:f0 N.-..I.C    5519600
+
+Monitor: #10 (Stop on store d012)  252/$0fc,  44/$2c
+.C:0946  8D 12 D0    STA $D012      - A:C5 X:12 Y:FF SP:f0 N.-..I.C    5519600
+
+Monitor: #15 (Stop on  exec 094a)  252/$0fc,  46/$2e
+.C:094a  68          PLA            - A:C5 X:12 Y:FF SP:f0 N.-..I.C    5519602
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 026. Emulation of memory corruption is disabled.

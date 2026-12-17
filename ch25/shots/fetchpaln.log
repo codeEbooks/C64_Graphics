@@ -1,0 +1,366 @@
+Main CPU: Initializing chip model "MOS6572" (65 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmp2v10i9_c/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /opt/vice-3.10/bin/x64sc -default -seed 1 -model drean +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 5272800 -exitscreenshot /home/user/vic2/repo/ch25/shots/fetchpaln.png -moncommands /tmp/tmp2v10i9_c/mon.txt -autostart /home/user/vic2/repo/ch25/fetchdrean.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-zy8rxstm/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6572" (65 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-zy8rxstm/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch25/fetchdrean.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch25/fetchdrean.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch25/fetchdrean.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch25/fetchdrean.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch25/fetchdrean.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch25/fetchdrean.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 0810
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$0810
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store c000 c047
+Monitor: WATCH: 
+Monitor: 2  C:$c000
+Monitor: -$c047
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+VSync: Sync reset
+Unit 8: RESET.
+AUTOSTART: Injecting program data at $0801 (size $0c2e)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Closed monitor command playback file: /tmp/tmp2v10i9_c/mon.txt
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0810)   37/$025,  27/$1b
+.C:0810  78          SEI            - A:00 X:00 Y:00 SP:f6 ..-.....    3084992
+#2 (Stop on store c000)   40/$028,  56/$38
+.C:0982  8D 00 C0    STA $C000      - A:23 X:FF Y:00 SP:f3 ..-..I.C    3125776
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c009)   64/$040,  58/$3a
+.C:099a  8D 09 C0    STA $C009      - A:21 X:FF Y:00 SP:f3 ..-..I.C    3127338
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c012)   88/$058,  60/$3c
+.C:09b3  8D 12 C0    STA $C012      - A:1F X:FF Y:00 SP:f3 ..-..I.C    3128900
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c01b)  112/$070,  62/$3e
+.C:09cd  8D 1B C0    STA $C01B      - A:1D X:FF Y:00 SP:f3 ..-..I.C    3130462
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c024)  136/$088,  64/$40
+.C:09e8  8D 24 C0    STA $C024      - A:1B X:FF Y:00 SP:f3 ..-..I.C    3132024
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c02d)  161/$0a1,   1/$01
+.C:0a04  8D 2D C0    STA $C02D      - A:19 X:FF Y:00 SP:f3 ..-..I.C    3133586
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c036)  185/$0b9,   3/$03
+.C:0a21  8D 36 C0    STA $C036      - A:17 X:FF Y:00 SP:f3 ..-..I.C    3135148
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c03f)  209/$0d1,   5/$05
+.C:0a3f  8D 3F C0    STA $C03F      - A:15 X:FF Y:00 SP:f3 ..-..I.C    3136710
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c001)   40/$028,  62/$3e
+.C:0a58  8D 01 C0    STA $C001      - A:22 X:FF Y:00 SP:f3 ..-..I.C    3146062
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c00a)   64/$040,  64/$40
+.C:0a72  8D 0A C0    STA $C00A      - A:20 X:FF Y:00 SP:f3 ..-..I.C    3147624
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c013)   89/$059,   1/$01
+.C:0a8d  8D 13 C0    STA $C013      - A:1E X:FF Y:00 SP:f3 ..-..I.C    3149186
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c01c)  113/$071,   3/$03
+.C:0aa9  8D 1C C0    STA $C01C      - A:1C X:FF Y:00 SP:f3 ..-..I.C    3150748
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c025)  137/$089,   5/$05
+.C:0ac6  8D 25 C0    STA $C025      - A:1A X:FF Y:00 SP:f3 ..-..I.C    3152310
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c02e)  161/$0a1,   7/$07
+.C:0ae4  8D 2E C0    STA $C02E      - A:18 X:FF Y:00 SP:f3 ..-..I.C    3153872
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c037)  185/$0b9,   9/$09
+.C:0b03  8D 37 C0    STA $C037      - A:16 X:FF Y:00 SP:f3 ..-..I.C    3155434
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c040)  209/$0d1,  11/$0b
+.C:0b23  8D 40 C0    STA $C040      - A:14 X:FF Y:00 SP:f3 ..-..I.C    3156996
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c002)   40/$028,  63/$3f
+.C:0b3b  8D 02 C0    STA $C002      - A:21 X:FF Y:00 SP:f3 ..-..I.C    3166343
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c00b)   65/$041,   0/$00
+.C:0b54  8D 0B C0    STA $C00B      - A:1F X:FF Y:00 SP:f3 ..-..I.C    3167905
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c014)   89/$059,   2/$02
+.C:0b6e  8D 14 C0    STA $C014      - A:1D X:FF Y:00 SP:f3 ..-..I.C    3169467
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c01d)  113/$071,   4/$04
+.C:0b89  8D 1D C0    STA $C01D      - A:1B X:FF Y:00 SP:f3 ..-..I.C    3171029
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c026)  137/$089,   6/$06
+.C:0ba5  8D 26 C0    STA $C026      - A:19 X:FF Y:00 SP:f3 ..-..I.C    3172591
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c02f)  161/$0a1,   8/$08
+.C:0bc2  8D 2F C0    STA $C02F      - A:17 X:FF Y:00 SP:f3 ..-..I.C    3174153
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c038)  185/$0b9,  10/$0a
+.C:0be0  8D 38 C0    STA $C038      - A:15 X:FF Y:00 SP:f3 ..-..I.C    3175715
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c041)  209/$0d1,  12/$0c
+.C:0bff  8D 41 C0    STA $C041      - A:13 X:FF Y:00 SP:f3 ..-..I.C    3177277
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c003)   40/$028,  64/$40
+.C:0c19  8D 03 C0    STA $C003      - A:20 X:FF Y:00 SP:f3 ..-..I.C    3186624
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c00c)   65/$041,   1/$01
+.C:0c34  8D 0C C0    STA $C00C      - A:1E X:FF Y:00 SP:f3 ..-..I.C    3188186
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c015)   89/$059,   3/$03
+.C:0c50  8D 15 C0    STA $C015      - A:1C X:FF Y:00 SP:f3 ..-..I.C    3189748
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c01e)  113/$071,   5/$05
+.C:0c6d  8D 1E C0    STA $C01E      - A:1A X:FF Y:00 SP:f3 ..-..I.C    3191310
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c027)  137/$089,   7/$07
+.C:0c8b  8D 27 C0    STA $C027      - A:18 X:FF Y:00 SP:f3 ..-..I.C    3192872
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c030)  161/$0a1,   9/$09
+.C:0caa  8D 30 C0    STA $C030      - A:16 X:FF Y:00 SP:f3 ..-..I.C    3194434
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c039)  185/$0b9,  11/$0b
+.C:0cca  8D 39 C0    STA $C039      - A:14 X:FF Y:00 SP:f3 ..-..I.C    3195996
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c042)  209/$0d1,  13/$0d
+.C:0ceb  8D 42 C0    STA $C042      - A:12 X:FF Y:00 SP:f3 ..-..I.C    3197558
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c004)   41/$029,   0/$00
+.C:0d04  8D 04 C0    STA $C004      - A:1A X:FF Y:00 SP:f3 ..-..I.C    3206905
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c00d)   65/$041,   2/$02
+.C:0d1e  8D 0D C0    STA $C00D      - A:18 X:FF Y:00 SP:f3 ..-..I.C    3208467
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c016)   89/$059,   4/$04
+.C:0d39  8D 16 C0    STA $C016      - A:16 X:FF Y:00 SP:f3 ..-..I.C    3210029
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c01f)  113/$071,   6/$06
+.C:0d55  8D 1F C0    STA $C01F      - A:14 X:FF Y:00 SP:f3 ..-..I.C    3211591
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c028)  137/$089,   8/$08
+.C:0d72  8D 28 C0    STA $C028      - A:12 X:FF Y:00 SP:f3 ..-..I.C    3213153
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c031)  161/$0a1,  10/$0a
+.C:0d90  8D 31 C0    STA $C031      - A:10 X:FF Y:00 SP:f3 ..-..I.C    3214715
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c03a)  185/$0b9,  12/$0c
+.C:0daf  8D 3A C0    STA $C03A      - A:0E X:FF Y:00 SP:f3 ..-..I.C    3216277
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c043)  209/$0d1,  14/$0e
+.C:0dcf  8D 43 C0    STA $C043      - A:0C X:FF Y:00 SP:f3 ..-..I.C    3217839
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c005)   41/$029,   1/$01
+.C:0dea  8D 05 C0    STA $C005      - A:19 X:FF Y:00 SP:f3 ..-..I.C    3227186
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c00e)   65/$041,   3/$03
+.C:0e06  8D 0E C0    STA $C00E      - A:17 X:FF Y:00 SP:f3 ..-..I.C    3228748
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c017)   89/$059,   5/$05
+.C:0e23  8D 17 C0    STA $C017      - A:15 X:FF Y:00 SP:f3 ..-..I.C    3230310
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c020)  113/$071,   7/$07
+.C:0e41  8D 20 C0    STA $C020      - A:13 X:FF Y:00 SP:f3 ..-..I.C    3231872
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c029)  137/$089,   9/$09
+.C:0e60  8D 29 C0    STA $C029      - A:11 X:FF Y:00 SP:f3 ..-..I.C    3233434
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c032)  161/$0a1,  11/$0b
+.C:0e80  8D 32 C0    STA $C032      - A:0F X:FF Y:00 SP:f3 ..-..I.C    3234996
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c03b)  185/$0b9,  13/$0d
+.C:0ea1  8D 3B C0    STA $C03B      - A:0D X:FF Y:00 SP:f3 ..-..I.C    3236558
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c044)  209/$0d1,  15/$0f
+.C:0ec3  8D 44 C0    STA $C044      - A:0B X:FF Y:00 SP:f3 ..-..I.C    3238120
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c006)   41/$029,   2/$02
+.C:0edd  8D 06 C0    STA $C006      - A:18 X:FF Y:00 SP:f3 ..-..I.C    3247467
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c00f)   65/$041,   4/$04
+.C:0ef8  8D 0F C0    STA $C00F      - A:16 X:FF Y:00 SP:f3 ..-..I.C    3249029
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c018)   89/$059,   6/$06
+.C:0f14  8D 18 C0    STA $C018      - A:14 X:FF Y:00 SP:f3 ..-..I.C    3250591
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c021)  113/$071,   8/$08
+.C:0f31  8D 21 C0    STA $C021      - A:12 X:FF Y:00 SP:f3 ..-..I.C    3252153
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c02a)  137/$089,  10/$0a
+.C:0f4f  8D 2A C0    STA $C02A      - A:10 X:FF Y:00 SP:f3 ..-..I.C    3253715
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c033)  161/$0a1,  12/$0c
+.C:0f6e  8D 33 C0    STA $C033      - A:0E X:FF Y:00 SP:f3 ..-..I.C    3255277
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c03c)  185/$0b9,  14/$0e
+.C:0f8e  8D 3C C0    STA $C03C      - A:0C X:FF Y:00 SP:f3 ..-..I.C    3256839
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c045)  209/$0d1,  16/$10
+.C:0faf  8D 45 C0    STA $C045      - A:0A X:FF Y:00 SP:f3 ..-..I.C    3258401
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c007)   41/$029,   3/$03
+.C:0fcb  8D 07 C0    STA $C007      - A:17 X:FF Y:00 SP:f3 ..-..I.C    3267748
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c010)   65/$041,   5/$05
+.C:0fe8  8D 10 C0    STA $C010      - A:15 X:FF Y:00 SP:f3 ..-..I.C    3269310
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c019)   89/$059,   7/$07
+.C:1006  8D 19 C0    STA $C019      - A:13 X:FF Y:00 SP:f3 ..-..I.C    3270872
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c022)  113/$071,   9/$09
+.C:1025  8D 22 C0    STA $C022      - A:11 X:FF Y:00 SP:f3 ..-..I.C    3272434
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c02b)  137/$089,  11/$0b
+.C:1045  8D 2B C0    STA $C02B      - A:0F X:FF Y:00 SP:f3 ..-..I.C    3273996
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c034)  161/$0a1,  13/$0d
+.C:1066  8D 34 C0    STA $C034      - A:0D X:FF Y:00 SP:f3 ..-..I.C    3275558
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c03d)  185/$0b9,  15/$0f
+.C:1088  8D 3D C0    STA $C03D      - A:0B X:FF Y:00 SP:f3 ..-..I.C    3277120
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c046)  209/$0d1,  17/$11
+.C:10ab  8D 46 C0    STA $C046      - A:09 X:FF Y:00 SP:f3 ..-..I.C    3278682
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c008)   41/$029,   4/$04
+.C:10c6  8D 08 C0    STA $C008      - A:16 X:FF Y:00 SP:f3 ..-..I.C    3288029
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c011)   65/$041,   6/$06
+.C:10e2  8D 11 C0    STA $C011      - A:14 X:FF Y:00 SP:f3 ..-..I.C    3289591
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c01a)   89/$059,   8/$08
+.C:10ff  8D 1A C0    STA $C01A      - A:12 X:FF Y:00 SP:f3 ..-..I.C    3291153
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c023)  113/$071,  10/$0a
+.C:111d  8D 23 C0    STA $C023      - A:10 X:FF Y:00 SP:f3 ..-..I.C    3292715
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c02c)  137/$089,  12/$0c
+.C:113c  8D 2C C0    STA $C02C      - A:0E X:FF Y:00 SP:f3 ..-..I.C    3294277
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c035)  161/$0a1,  14/$0e
+.C:115c  8D 35 C0    STA $C035      - A:0C X:FF Y:00 SP:f3 ..-..I.C    3295839
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c03e)  185/$0b9,  16/$10
+.C:117d  8D 3E C0    STA $C03E      - A:0A X:FF Y:00 SP:f3 ..-..I.C    3297401
+
+VSync: Sync reset
+Monitor: #2 (Stop on store c047)  209/$0d1,  18/$12
+.C:119f  8D 47 C0    STA $C047      - A:08 X:FF Y:00 SP:f3 ..-..I.C    3298963
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 2. Emulation of memory corruption is disabled.

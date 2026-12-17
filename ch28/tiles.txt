@@ -1,0 +1,247 @@
+; chapter 28: the file of ch09, the same glyphs; parallax.asm and charpar.asm build their ground with them.
+; tiles.txt -- chapter 9: the glyphs of the tiles, for codes $40-$57 of the
+; set, in place of the ROM's PETSCII graphics. Four of them move: the surf
+; and the belt turn sideways, the fall moves down, the fire takes one of four
+; frames, kept in codes $53-$56. The ball of 9.6 is code $57. A # is a bit at
+; 1: the cell's own colour, from Color RAM; a . is the background.
+; tools/glyphs.py turns it into tiles.bin: python3 ../tools/glyphs.py tiles.txt -o tiles.bin
+
+glyph $40 brick
+#######.
+#######.
+#######.
+........
+###.####
+###.####
+###.####
+........
+
+glyph $41 grass
+.#...#..
+.#.#.#.#
+##.#####
+########
+########
+########
+#.######
+########
+
+glyph $42 earth
+##.#####
+########
+#####.##
+########
+.#######
+####.###
+########
+##.#####
+
+glyph $43 surf: the water's surface, turned one pixel at a time
+........
+........
+..##....
+.####...
+######..
+########
+########
+########
+
+glyph $44 deep water
+########
+#####.##
+########
+.#######
+########
+###.####
+########
+######.#
+
+glyph $45 fall: the waterfall, moved down one row at a time
+#.##.###
+##.##.##
+###.##.#
+.###.##.
+#.###.##
+##.###.#
+#.#.####
+.##.##.#
+
+glyph $46 belt: the conveyor, turned one pixel at a time
+########
+##..##..
+##..##..
+########
+........
+........
+........
+........
+
+glyph $47 rollers
+........
+.##..##.
+#..##..#
+#..##..#
+.##..##.
+...##...
+...##...
+...##...
+
+glyph $48 fire: frame 0 is copied here, then 1, 2 and 3
+...#....
+..##..#.
+..###.#.
+.####.#.
+.##.####
+###.###.
+.######.
+########
+
+glyph $49 coals
+########
+#.##.###
+########
+##.###.#
+########
+.#####.#
+########
+########
+
+glyph $4a ladder, left
+##......
+########
+##......
+##......
+##......
+########
+##......
+##......
+
+glyph $4b ladder, right
+......##
+########
+......##
+......##
+......##
+########
+......##
+......##
+
+glyph $4c girder
+########
+#..##..#
+.##..##.
+########
+........
+........
+........
+........
+
+glyph $4d gem, top left
+........
+........
+......##
+.....#.#
+....#..#
+...#...#
+..######
+..#..#.#
+
+glyph $4e gem, top right
+........
+........
+##......
+#.#.....
+#..#....
+#...#...
+######..
+#.#..#..
+
+glyph $4f gem, bottom left
+...#..#.
+....#.#.
+.....##.
+......#.
+.......#
+........
+........
+........
+
+glyph $50 gem, bottom right
+.#..#...
+.#.#....
+.##.....
+.#......
+#.......
+........
+........
+........
+
+glyph $51 star
+........
+...#....
+...#....
+.#####..
+...#....
+...#....
+........
+........
+
+glyph $52 twinkle
+........
+........
+........
+....#...
+........
+........
+........
+........
+
+glyph $53 fire, frame 0: never on the screen
+...#....
+..##..#.
+..###.#.
+.####.#.
+.##.####
+###.###.
+.######.
+########
+
+glyph $54 fire, frame 1: never on the screen
+.....#..
+.#..##..
+.#.###..
+.#.####.
+####.##.
+.###.###
+.######.
+########
+
+glyph $55 fire, frame 2: never on the screen
+....#...
+..#.##..
+.##.##..
+.######.
+.##.###.
+###.####
+.######.
+########
+
+glyph $56 fire, frame 3: never on the screen
+..#.....
+..##..#.
+.###.##.
+.###.##.
+.#######
+##.###.#
+.######.
+########
+
+glyph $57 ball: the object of 9.6, never on the screen
+..####..
+.######.
+##..####
+##.#####
+########
+########
+.######.
+..####..

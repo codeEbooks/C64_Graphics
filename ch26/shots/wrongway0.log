@@ -1,0 +1,1144 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmp9gau9h5b/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /opt/vice-3.10/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 3144960 -exitscreenshot /home/user/vic2/repo/ch26/shots/wrongway0.png -moncommands /tmp/tmp9gau9h5b/mon.txt -autostart /home/user/vic2/repo/ch26/wrongway.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-crgcxl3v/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-crgcxl3v/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch26/wrongway.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch26/wrongway.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch26/wrongway.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch26/wrongway.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch26/wrongway.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch26/wrongway.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 08ac if @ram:$02 < $08
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$08ac
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 1 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $08
+Monitor: 
+
+Monitor playback command: command 1 "bank ram"
+Monitor: Setting checkpoint 1 command to: bank ram
+
+Monitor playback command: break exec 08ad if @ram:$02 < $08
+Monitor: BREAK: 
+Monitor: 2  C:$08ad
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 2 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $08
+Monitor: 
+
+Monitor playback command: command 2 "save \"/home/user/vic2/repo/ch26/shots/wrongway0_ram.bin\" 0 0000 07ff"
+Monitor: Setting checkpoint 2 command to: save "/home/user/vic2/repo/ch26/shots/wrongway0_ram.bin" 0 0000 07ff
+
+Monitor playback command: break exec 08ae if @ram:$02 < $08
+Monitor: BREAK: 
+Monitor: 3  C:$08ae
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 3 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $08
+Monitor: 
+
+Monitor playback command: command 3 "bank io"
+Monitor: Setting checkpoint 3 command to: bank io
+
+Monitor playback command: break exec 08af if @ram:$02 < $08
+Monitor: BREAK: 
+Monitor: 4  C:$08af
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 4 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $08
+Monitor: 
+
+Monitor playback command: command 4 "save \"/home/user/vic2/repo/ch26/shots/wrongway0_io.bin\" 0 d000 dbff"
+Monitor: Setting checkpoint 4 command to: save "/home/user/vic2/repo/ch26/shots/wrongway0_io.bin" 0 d000 dbff
+
+Monitor playback command: watch store 0400 07e7 if @ram:$02 >= $07
+Monitor: WATCH: 
+Monitor: 5  C:$0400
+Monitor: -$07e7
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 5 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $07
+Monitor: 
+
+Monitor playback command: watch store d800 dbe7 if @ram:$02 >= $07
+Monitor: WATCH: 
+Monitor: 6  C:$d800
+Monitor: -$dbe7
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 6 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $07
+Monitor: 
+
+Monitor playback command: watch store d011 if @ram:$02 >= $07
+Monitor: WATCH: 
+Monitor: 7  C:$d011
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 7 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $07
+Monitor: 
+
+Monitor playback command: watch store d016 if @ram:$02 >= $07
+Monitor: WATCH: 
+Monitor: 8  C:$d016
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 8 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $07
+Monitor: 
+
+Monitor playback command: watch store d020 if @ram:$02 >= $07
+Monitor: WATCH: 
+Monitor: 9  C:$d020
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 9 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $07
+Monitor: 
+
+Monitor playback command: watch store d021 if @ram:$02 >= $07
+Monitor: WATCH: 
+Monitor: 10  C:$d021
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 10 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $07
+Monitor: 
+
+Monitor playback command: break exec 08c4 if @ram:$02 >= $07
+Monitor: BREAK: 
+Monitor: 11  C:$08c4
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 11 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $07
+Monitor: 
+
+Monitor playback command: break exec 0a09 if @ram:$02 >= $07
+Monitor: BREAK: 
+Monitor: 12  C:$0a09
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 12 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $07
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+Closed monitor command playback file: /tmp/tmp9gau9h5b/mon.txt
+VSync: Sync reset
+Unit 8: RESET.
+AUTOSTART: Injecting program data at $0801 (size $3ebf)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Monitor: #8 (Stop on store d016)    0/$000,  46/$2e
+.C:fcef  8E 16 D0    STX $D016      - A:30 X:05 Y:00 SP:ff ..-..I.C         46
+#1 (Stop on  exec 08ac)  251/$0fb,  35/$23
+.C:08ac  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3003560
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08ad)  251/$0fb,  37/$25
+.C:08ad  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3003562
+Executing: save "/home/user/vic2/repo/ch26/shots/wrongway0_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/wrongway0_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 08ae)  251/$0fb,  39/$27
+.C:08ae  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3003564
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08af)  251/$0fb,  41/$29
+.C:08af  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3003566
+Executing: save "/home/user/vic2/repo/ch26/shots/wrongway0_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/wrongway0_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08ac)  251/$0fb,  34/$22
+.C:08ac  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3023215
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08ad)  251/$0fb,  36/$24
+.C:08ad  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3023217
+Executing: save "/home/user/vic2/repo/ch26/shots/wrongway0_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/wrongway0_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 08ae)  251/$0fb,  38/$26
+.C:08ae  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3023219
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08af)  251/$0fb,  40/$28
+.C:08af  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3023221
+Executing: save "/home/user/vic2/repo/ch26/shots/wrongway0_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/wrongway0_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08ac)  251/$0fb,  33/$21
+.C:08ac  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3042870
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08ad)  251/$0fb,  35/$23
+.C:08ad  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3042872
+Executing: save "/home/user/vic2/repo/ch26/shots/wrongway0_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/wrongway0_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 08ae)  251/$0fb,  37/$25
+.C:08ae  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3042874
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08af)  251/$0fb,  39/$27
+.C:08af  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3042876
+Executing: save "/home/user/vic2/repo/ch26/shots/wrongway0_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/wrongway0_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08ac)  251/$0fb,  35/$23
+.C:08ac  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3062528
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08ad)  251/$0fb,  37/$25
+.C:08ad  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3062530
+Executing: save "/home/user/vic2/repo/ch26/shots/wrongway0_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/wrongway0_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 08ae)  251/$0fb,  39/$27
+.C:08ae  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3062532
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08af)  251/$0fb,  41/$29
+.C:08af  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3062534
+Executing: save "/home/user/vic2/repo/ch26/shots/wrongway0_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/wrongway0_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08ac)  251/$0fb,  34/$22
+.C:08ac  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3082183
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08ad)  251/$0fb,  36/$24
+.C:08ad  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3082185
+Executing: save "/home/user/vic2/repo/ch26/shots/wrongway0_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/wrongway0_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 08ae)  251/$0fb,  38/$26
+.C:08ae  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3082187
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08af)  251/$0fb,  40/$28
+.C:08af  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3082189
+Executing: save "/home/user/vic2/repo/ch26/shots/wrongway0_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/wrongway0_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08ac)  251/$0fb,  33/$21
+.C:08ac  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3101838
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08ad)  251/$0fb,  35/$23
+.C:08ad  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3101840
+Executing: save "/home/user/vic2/repo/ch26/shots/wrongway0_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/wrongway0_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 08ae)  251/$0fb,  37/$25
+.C:08ae  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3101842
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08af)  251/$0fb,  39/$27
+.C:08af  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3101844
+Executing: save "/home/user/vic2/repo/ch26/shots/wrongway0_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/wrongway0_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08ac)  251/$0fb,  35/$23
+.C:08ac  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3121496
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08ad)  251/$0fb,  37/$25
+.C:08ad  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3121498
+Executing: save "/home/user/vic2/repo/ch26/shots/wrongway0_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/wrongway0_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 08ae)  251/$0fb,  39/$27
+.C:08ae  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3121500
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08af)  251/$0fb,  41/$29
+.C:08af  EA          NOP            - A:01 X:28 Y:18 SP:f0 ..-..I.C    3121502
+Executing: save "/home/user/vic2/repo/ch26/shots/wrongway0_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/wrongway0_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #8 (Stop on store d016)  252/$0fc,   4/$04
+.C:0a1f  8D 16 D0    STA $D016      - A:C7 X:28 Y:18 SP:f0 N.-..I..    3121528
+
+VSync: Sync reset
+Monitor: #11 (Stop on  exec 08c4)  252/$0fc,   3/$03
+.C:08c4  A2 00       LDX #$00       - A:C0 X:28 Y:18 SP:f0 N.-..I.C    3141183
+
+Monitor: #8 (Stop on store d016)  252/$0fc,   3/$03
+.C:08c1  8D 16 D0    STA $D016      - A:C0 X:28 Y:18 SP:f0 N.-..I.C    3141183
+
+Monitor: #5 (Stop on store 0401)  252/$0fc,  14/$0e
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:00 Y:18 SP:f0 ..-..I.C    3141194
+
+Monitor: #5 (Stop on store 0402)  252/$0fc,  30/$1e
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:01 Y:18 SP:f0 ..-..I..    3141210
+
+Monitor: #5 (Stop on store 0403)  252/$0fc,  46/$2e
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:02 Y:18 SP:f0 ..-..I..    3141226
+
+Monitor: #5 (Stop on store 0404)  252/$0fc,  62/$3e
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:03 Y:18 SP:f0 ..-..I..    3141242
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0405)  253/$0fd,  15/$0f
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:04 Y:18 SP:f0 ..-..I..    3141258
+
+Monitor: #5 (Stop on store 0406)  253/$0fd,  31/$1f
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:05 Y:18 SP:f0 ..-..I..    3141274
+
+Monitor: #5 (Stop on store 0407)  253/$0fd,  47/$2f
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:06 Y:18 SP:f0 ..-..I..    3141290
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0408)  254/$0fe,   0/$00
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:07 Y:18 SP:f0 ..-..I..    3141306
+
+Monitor: #5 (Stop on store 0409)  254/$0fe,  16/$10
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:08 Y:18 SP:f0 ..-..I..    3141322
+
+Monitor: #5 (Stop on store 040a)  254/$0fe,  32/$20
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:09 Y:18 SP:f0 ..-..I..    3141338
+
+Monitor: #5 (Stop on store 040b)  254/$0fe,  48/$30
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:0A Y:18 SP:f0 ..-..I..    3141354
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 040c)  255/$0ff,   1/$01
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:0B Y:18 SP:f0 ..-..I..    3141370
+
+Monitor: #5 (Stop on store 040d)  255/$0ff,  17/$11
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:0C Y:18 SP:f0 ..-..I..    3141386
+
+Monitor: #5 (Stop on store 040e)  255/$0ff,  33/$21
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:0D Y:18 SP:f0 ..-..I..    3141402
+
+Monitor: #5 (Stop on store 040f)  255/$0ff,  49/$31
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:0E Y:18 SP:f0 ..-..I..    3141418
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0410)  256/$100,   2/$02
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:0F Y:18 SP:f0 ..-..I..    3141434
+
+Monitor: #5 (Stop on store 0411)  256/$100,  18/$12
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:10 Y:18 SP:f0 ..-..I..    3141450
+
+Monitor: #5 (Stop on store 0412)  256/$100,  34/$22
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:11 Y:18 SP:f0 ..-..I..    3141466
+
+Monitor: #5 (Stop on store 0413)  256/$100,  50/$32
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:12 Y:18 SP:f0 ..-..I..    3141482
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0414)  257/$101,   3/$03
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:13 Y:18 SP:f0 ..-..I..    3141498
+
+Monitor: #5 (Stop on store 0415)  257/$101,  19/$13
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:14 Y:18 SP:f0 ..-..I..    3141514
+
+Monitor: #5 (Stop on store 0416)  257/$101,  35/$23
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:15 Y:18 SP:f0 ..-..I..    3141530
+
+Monitor: #5 (Stop on store 0417)  257/$101,  51/$33
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:16 Y:18 SP:f0 ..-..I..    3141546
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0418)  258/$102,   4/$04
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:17 Y:18 SP:f0 ..-..I..    3141562
+
+Monitor: #5 (Stop on store 0419)  258/$102,  20/$14
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:18 Y:18 SP:f0 ..-..I..    3141578
+
+Monitor: #5 (Stop on store 041a)  258/$102,  36/$24
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:19 Y:18 SP:f0 ..-..I..    3141594
+
+Monitor: #5 (Stop on store 041b)  258/$102,  52/$34
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:1A Y:18 SP:f0 ..-..I..    3141610
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 041c)  259/$103,   5/$05
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:1B Y:18 SP:f0 ..-..I..    3141626
+
+Monitor: #5 (Stop on store 041d)  259/$103,  21/$15
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:1C Y:18 SP:f0 ..-..I..    3141642
+
+Monitor: #5 (Stop on store 041e)  259/$103,  37/$25
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:1D Y:18 SP:f0 ..-..I..    3141658
+
+Monitor: #5 (Stop on store 041f)  259/$103,  53/$35
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:1E Y:18 SP:f0 ..-..I..    3141674
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0420)  260/$104,   6/$06
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:1F Y:18 SP:f0 ..-..I..    3141690
+
+Monitor: #5 (Stop on store 0421)  260/$104,  22/$16
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:20 Y:18 SP:f0 ..-..I..    3141706
+
+Monitor: #5 (Stop on store 0422)  260/$104,  38/$26
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:21 Y:18 SP:f0 ..-..I..    3141722
+
+Monitor: #5 (Stop on store 0423)  260/$104,  54/$36
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:22 Y:18 SP:f0 ..-..I..    3141738
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0424)  261/$105,   7/$07
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:23 Y:18 SP:f0 ..-..I..    3141754
+
+Monitor: #5 (Stop on store 0425)  261/$105,  23/$17
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:24 Y:18 SP:f0 ..-..I..    3141770
+
+Monitor: #5 (Stop on store 0426)  261/$105,  39/$27
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:25 Y:18 SP:f0 ..-..I..    3141786
+
+Monitor: #5 (Stop on store 0427)  261/$105,  55/$37
+.C:08c9  9D 01 04    STA $0401,X    - A:20 X:26 Y:18 SP:f0 ..-..I..    3141802
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0429)  262/$106,   9/$09
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:00 Y:18 SP:f0 ..-..I.C    3141819
+
+Monitor: #5 (Stop on store 042a)  262/$106,  25/$19
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:01 Y:18 SP:f0 ..-..I..    3141835
+
+Monitor: #5 (Stop on store 042b)  262/$106,  41/$29
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:02 Y:18 SP:f0 ..-..I..    3141851
+
+Monitor: #5 (Stop on store 042c)  262/$106,  57/$39
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:03 Y:18 SP:f0 ..-..I..    3141867
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 042d)  263/$107,  10/$0a
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:04 Y:18 SP:f0 ..-..I..    3141883
+
+Monitor: #5 (Stop on store 042e)  263/$107,  26/$1a
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:05 Y:18 SP:f0 ..-..I..    3141899
+
+Monitor: #5 (Stop on store 042f)  263/$107,  42/$2a
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:06 Y:18 SP:f0 ..-..I..    3141915
+
+Monitor: #5 (Stop on store 0430)  263/$107,  58/$3a
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:07 Y:18 SP:f0 ..-..I..    3141931
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0431)  264/$108,  11/$0b
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:08 Y:18 SP:f0 ..-..I..    3141947
+
+Monitor: #5 (Stop on store 0432)  264/$108,  27/$1b
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:09 Y:18 SP:f0 ..-..I..    3141963
+
+Monitor: #5 (Stop on store 0433)  264/$108,  43/$2b
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:0A Y:18 SP:f0 ..-..I..    3141979
+
+Monitor: #5 (Stop on store 0434)  264/$108,  59/$3b
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:0B Y:18 SP:f0 ..-..I..    3141995
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0435)  265/$109,  12/$0c
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:0C Y:18 SP:f0 ..-..I..    3142011
+
+Monitor: #5 (Stop on store 0436)  265/$109,  28/$1c
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:0D Y:18 SP:f0 ..-..I..    3142027
+
+Monitor: #5 (Stop on store 0437)  265/$109,  44/$2c
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:0E Y:18 SP:f0 ..-..I..    3142043
+
+Monitor: #5 (Stop on store 0438)  265/$109,  60/$3c
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:0F Y:18 SP:f0 ..-..I..    3142059
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0439)  266/$10a,  13/$0d
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:10 Y:18 SP:f0 ..-..I..    3142075
+
+Monitor: #5 (Stop on store 043a)  266/$10a,  29/$1d
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:11 Y:18 SP:f0 ..-..I..    3142091
+
+Monitor: #5 (Stop on store 043b)  266/$10a,  45/$2d
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:12 Y:18 SP:f0 ..-..I..    3142107
+
+Monitor: #5 (Stop on store 043c)  266/$10a,  61/$3d
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:13 Y:18 SP:f0 ..-..I..    3142123
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 043d)  267/$10b,  14/$0e
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:14 Y:18 SP:f0 ..-..I..    3142139
+
+Monitor: #5 (Stop on store 043e)  267/$10b,  30/$1e
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:15 Y:18 SP:f0 ..-..I..    3142155
+
+Monitor: #5 (Stop on store 043f)  267/$10b,  46/$2e
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:16 Y:18 SP:f0 ..-..I..    3142171
+
+Monitor: #5 (Stop on store 0440)  267/$10b,  62/$3e
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:17 Y:18 SP:f0 ..-..I..    3142187
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0441)  268/$10c,  15/$0f
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:18 Y:18 SP:f0 ..-..I..    3142203
+
+Monitor: #5 (Stop on store 0442)  268/$10c,  31/$1f
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:19 Y:18 SP:f0 ..-..I..    3142219
+
+Monitor: #5 (Stop on store 0443)  268/$10c,  47/$2f
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:1A Y:18 SP:f0 ..-..I..    3142235
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0444)  269/$10d,   0/$00
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:1B Y:18 SP:f0 ..-..I..    3142251
+
+Monitor: #5 (Stop on store 0445)  269/$10d,  16/$10
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:1C Y:18 SP:f0 ..-..I..    3142267
+
+Monitor: #5 (Stop on store 0446)  269/$10d,  32/$20
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:1D Y:18 SP:f0 ..-..I..    3142283
+
+Monitor: #5 (Stop on store 0447)  269/$10d,  48/$30
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:1E Y:18 SP:f0 ..-..I..    3142299
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0448)  270/$10e,   1/$01
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:1F Y:18 SP:f0 ..-..I..    3142315
+
+Monitor: #5 (Stop on store 0449)  270/$10e,  17/$11
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:20 Y:18 SP:f0 ..-..I..    3142331
+
+Monitor: #5 (Stop on store 044a)  270/$10e,  33/$21
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:21 Y:18 SP:f0 ..-..I..    3142347
+
+Monitor: #5 (Stop on store 044b)  270/$10e,  49/$31
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:22 Y:18 SP:f0 ..-..I..    3142363
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 044c)  271/$10f,   2/$02
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:23 Y:18 SP:f0 ..-..I..    3142379
+
+Monitor: #5 (Stop on store 044d)  271/$10f,  18/$12
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:24 Y:18 SP:f0 ..-..I..    3142395
+
+Monitor: #5 (Stop on store 044e)  271/$10f,  34/$22
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:25 Y:18 SP:f0 ..-..I..    3142411
+
+Monitor: #5 (Stop on store 044f)  271/$10f,  50/$32
+.C:08d6  9D 29 04    STA $0429,X    - A:20 X:26 Y:18 SP:f0 ..-..I..    3142427
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0451)  272/$110,   4/$04
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:00 Y:18 SP:f0 ..-..I.C    3142444
+
+Monitor: #5 (Stop on store 0452)  272/$110,  20/$14
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:01 Y:18 SP:f0 ..-..I..    3142460
+
+Monitor: #5 (Stop on store 0453)  272/$110,  36/$24
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:02 Y:18 SP:f0 ..-..I..    3142476
+
+Monitor: #5 (Stop on store 0454)  272/$110,  52/$34
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:03 Y:18 SP:f0 ..-..I..    3142492
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0455)  273/$111,   5/$05
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:04 Y:18 SP:f0 ..-..I..    3142508
+
+Monitor: #5 (Stop on store 0456)  273/$111,  21/$15
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:05 Y:18 SP:f0 ..-..I..    3142524
+
+Monitor: #5 (Stop on store 0457)  273/$111,  37/$25
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:06 Y:18 SP:f0 ..-..I..    3142540
+
+Monitor: #5 (Stop on store 0458)  273/$111,  53/$35
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:07 Y:18 SP:f0 ..-..I..    3142556
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0459)  274/$112,   6/$06
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:08 Y:18 SP:f0 ..-..I..    3142572
+
+Monitor: #5 (Stop on store 045a)  274/$112,  22/$16
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:09 Y:18 SP:f0 ..-..I..    3142588
+
+Monitor: #5 (Stop on store 045b)  274/$112,  38/$26
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:0A Y:18 SP:f0 ..-..I..    3142604
+
+Monitor: #5 (Stop on store 045c)  274/$112,  54/$36
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:0B Y:18 SP:f0 ..-..I..    3142620
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 045d)  275/$113,   7/$07
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:0C Y:18 SP:f0 ..-..I..    3142636
+
+Monitor: #5 (Stop on store 045e)  275/$113,  23/$17
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:0D Y:18 SP:f0 ..-..I..    3142652
+
+Monitor: #5 (Stop on store 045f)  275/$113,  39/$27
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:0E Y:18 SP:f0 ..-..I..    3142668
+
+Monitor: #5 (Stop on store 0460)  275/$113,  55/$37
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:0F Y:18 SP:f0 ..-..I..    3142684
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0461)  276/$114,   8/$08
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:10 Y:18 SP:f0 ..-..I..    3142700
+
+Monitor: #5 (Stop on store 0462)  276/$114,  24/$18
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:11 Y:18 SP:f0 ..-..I..    3142716
+
+Monitor: #5 (Stop on store 0463)  276/$114,  40/$28
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:12 Y:18 SP:f0 ..-..I..    3142732
+
+Monitor: #5 (Stop on store 0464)  276/$114,  56/$38
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:13 Y:18 SP:f0 ..-..I..    3142748
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0465)  277/$115,   9/$09
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:14 Y:18 SP:f0 ..-..I..    3142764
+
+Monitor: #5 (Stop on store 0466)  277/$115,  25/$19
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:15 Y:18 SP:f0 ..-..I..    3142780
+
+Monitor: #5 (Stop on store 0467)  277/$115,  41/$29
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:16 Y:18 SP:f0 ..-..I..    3142796
+
+Monitor: #5 (Stop on store 0468)  277/$115,  57/$39
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:17 Y:18 SP:f0 ..-..I..    3142812
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0469)  278/$116,  10/$0a
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:18 Y:18 SP:f0 ..-..I..    3142828
+
+Monitor: #5 (Stop on store 046a)  278/$116,  26/$1a
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:19 Y:18 SP:f0 ..-..I..    3142844
+
+Monitor: #5 (Stop on store 046b)  278/$116,  42/$2a
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:1A Y:18 SP:f0 ..-..I..    3142860
+
+Monitor: #5 (Stop on store 046c)  278/$116,  58/$3a
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:1B Y:18 SP:f0 ..-..I..    3142876
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 046d)  279/$117,  11/$0b
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:1C Y:18 SP:f0 ..-..I..    3142892
+
+Monitor: #5 (Stop on store 046e)  279/$117,  27/$1b
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:1D Y:18 SP:f0 ..-..I..    3142908
+
+Monitor: #5 (Stop on store 046f)  279/$117,  43/$2b
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:1E Y:18 SP:f0 ..-..I..    3142924
+
+Monitor: #5 (Stop on store 0470)  279/$117,  59/$3b
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:1F Y:18 SP:f0 ..-..I..    3142940
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0471)  280/$118,  12/$0c
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:20 Y:18 SP:f0 ..-..I..    3142956
+
+Monitor: #5 (Stop on store 0472)  280/$118,  28/$1c
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:21 Y:18 SP:f0 ..-..I..    3142972
+
+Monitor: #5 (Stop on store 0473)  280/$118,  44/$2c
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:22 Y:18 SP:f0 ..-..I..    3142988
+
+Monitor: #5 (Stop on store 0474)  280/$118,  60/$3c
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:23 Y:18 SP:f0 ..-..I..    3143004
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0475)  281/$119,  13/$0d
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:24 Y:18 SP:f0 ..-..I..    3143020
+
+Monitor: #5 (Stop on store 0476)  281/$119,  29/$1d
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:25 Y:18 SP:f0 ..-..I..    3143036
+
+Monitor: #5 (Stop on store 0477)  281/$119,  45/$2d
+.C:08e3  9D 51 04    STA $0451,X    - A:20 X:26 Y:18 SP:f0 ..-..I..    3143052
+
+Monitor: #5 (Stop on store 0479)  281/$119,  62/$3e
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:00 Y:18 SP:f0 ..-..I.C    3143069
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 047a)  282/$11a,  15/$0f
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:01 Y:18 SP:f0 ..-..I..    3143085
+
+Monitor: #5 (Stop on store 047b)  282/$11a,  31/$1f
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:02 Y:18 SP:f0 ..-..I..    3143101
+
+Monitor: #5 (Stop on store 047c)  282/$11a,  47/$2f
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:03 Y:18 SP:f0 ..-..I..    3143117
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 047d)  283/$11b,   0/$00
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:04 Y:18 SP:f0 ..-..I..    3143133
+
+Monitor: #5 (Stop on store 047e)  283/$11b,  16/$10
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:05 Y:18 SP:f0 ..-..I..    3143149
+
+Monitor: #5 (Stop on store 047f)  283/$11b,  32/$20
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:06 Y:18 SP:f0 ..-..I..    3143165
+
+Monitor: #5 (Stop on store 0480)  283/$11b,  48/$30
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:07 Y:18 SP:f0 ..-..I..    3143181
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0481)  284/$11c,   1/$01
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:08 Y:18 SP:f0 ..-..I..    3143197
+
+Monitor: #5 (Stop on store 0482)  284/$11c,  17/$11
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:09 Y:18 SP:f0 ..-..I..    3143213
+
+Monitor: #5 (Stop on store 0483)  284/$11c,  33/$21
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:0A Y:18 SP:f0 ..-..I..    3143229
+
+Monitor: #5 (Stop on store 0484)  284/$11c,  49/$31
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:0B Y:18 SP:f0 ..-..I..    3143245
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0485)  285/$11d,   2/$02
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:0C Y:18 SP:f0 ..-..I..    3143261
+
+Monitor: #5 (Stop on store 0486)  285/$11d,  18/$12
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:0D Y:18 SP:f0 ..-..I..    3143277
+
+Monitor: #5 (Stop on store 0487)  285/$11d,  34/$22
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:0E Y:18 SP:f0 ..-..I..    3143293
+
+Monitor: #5 (Stop on store 0488)  285/$11d,  50/$32
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:0F Y:18 SP:f0 ..-..I..    3143309
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0489)  286/$11e,   3/$03
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:10 Y:18 SP:f0 ..-..I..    3143325
+
+Monitor: #5 (Stop on store 048a)  286/$11e,  19/$13
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:11 Y:18 SP:f0 ..-..I..    3143341
+
+Monitor: #5 (Stop on store 048b)  286/$11e,  35/$23
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:12 Y:18 SP:f0 ..-..I..    3143357
+
+Monitor: #5 (Stop on store 048c)  286/$11e,  51/$33
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:13 Y:18 SP:f0 ..-..I..    3143373
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 048d)  287/$11f,   4/$04
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:14 Y:18 SP:f0 ..-..I..    3143389
+
+Monitor: #5 (Stop on store 048e)  287/$11f,  20/$14
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:15 Y:18 SP:f0 ..-..I..    3143405
+
+Monitor: #5 (Stop on store 048f)  287/$11f,  36/$24
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:16 Y:18 SP:f0 ..-..I..    3143421
+
+Monitor: #5 (Stop on store 0490)  287/$11f,  52/$34
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:17 Y:18 SP:f0 ..-..I..    3143437
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0491)  288/$120,   5/$05
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:18 Y:18 SP:f0 ..-..I..    3143453
+
+Monitor: #5 (Stop on store 0492)  288/$120,  21/$15
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:19 Y:18 SP:f0 ..-..I..    3143469
+
+Monitor: #5 (Stop on store 0493)  288/$120,  37/$25
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:1A Y:18 SP:f0 ..-..I..    3143485
+
+Monitor: #5 (Stop on store 0494)  288/$120,  53/$35
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:1B Y:18 SP:f0 ..-..I..    3143501
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0495)  289/$121,   6/$06
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:1C Y:18 SP:f0 ..-..I..    3143517
+
+Monitor: #5 (Stop on store 0496)  289/$121,  22/$16
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:1D Y:18 SP:f0 ..-..I..    3143533
+
+Monitor: #5 (Stop on store 0497)  289/$121,  38/$26
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:1E Y:18 SP:f0 ..-..I..    3143549
+
+Monitor: #5 (Stop on store 0498)  289/$121,  54/$36
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:1F Y:18 SP:f0 ..-..I..    3143565
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0499)  290/$122,   7/$07
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:20 Y:18 SP:f0 ..-..I..    3143581
+
+Monitor: #5 (Stop on store 049a)  290/$122,  23/$17
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:21 Y:18 SP:f0 ..-..I..    3143597
+
+Monitor: #5 (Stop on store 049b)  290/$122,  39/$27
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:22 Y:18 SP:f0 ..-..I..    3143613
+
+Monitor: #5 (Stop on store 049c)  290/$122,  55/$37
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:23 Y:18 SP:f0 ..-..I..    3143629
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 049d)  291/$123,   8/$08
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:24 Y:18 SP:f0 ..-..I..    3143645
+
+Monitor: #5 (Stop on store 049e)  291/$123,  24/$18
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:25 Y:18 SP:f0 ..-..I..    3143661
+
+Monitor: #5 (Stop on store 049f)  291/$123,  40/$28
+.C:08f0  9D 79 04    STA $0479,X    - A:20 X:26 Y:18 SP:f0 ..-..I..    3143677
+
+Monitor: #5 (Stop on store 04a1)  291/$123,  57/$39
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:00 Y:18 SP:f0 ..-..I.C    3143694
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04a2)  292/$124,  11/$0b
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:01 Y:18 SP:f0 ..-..I..    3143711
+
+Monitor: #5 (Stop on store 04a3)  292/$124,  28/$1c
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:02 Y:18 SP:f0 ..-..I..    3143728
+
+Monitor: #5 (Stop on store 04a4)  292/$124,  45/$2d
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:03 Y:18 SP:f0 ..-..I..    3143745
+
+Monitor: #5 (Stop on store 04a5)  292/$124,  62/$3e
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:04 Y:18 SP:f0 ..-..I..    3143762
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04a6)  293/$125,  16/$10
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:05 Y:18 SP:f0 ..-..I..    3143779
+
+Monitor: #5 (Stop on store 04a7)  293/$125,  33/$21
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:06 Y:18 SP:f0 ..-..I..    3143796
+
+Monitor: #5 (Stop on store 04a8)  293/$125,  50/$32
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:07 Y:18 SP:f0 ..-..I..    3143813
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04a9)  294/$126,   4/$04
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:08 Y:18 SP:f0 ..-..I..    3143830
+
+Monitor: #5 (Stop on store 04aa)  294/$126,  21/$15
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:09 Y:18 SP:f0 ..-..I..    3143847
+
+Monitor: #5 (Stop on store 04ab)  294/$126,  38/$26
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:0A Y:18 SP:f0 ..-..I..    3143864
+
+Monitor: #5 (Stop on store 04ac)  294/$126,  55/$37
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:0B Y:18 SP:f0 ..-..I..    3143881
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04ad)  295/$127,   9/$09
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:0C Y:18 SP:f0 ..-..I..    3143898
+
+Monitor: #5 (Stop on store 04ae)  295/$127,  26/$1a
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:0D Y:18 SP:f0 ..-..I..    3143915
+
+Monitor: #5 (Stop on store 04af)  295/$127,  43/$2b
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:0E Y:18 SP:f0 ..-..I..    3143932
+
+Monitor: #5 (Stop on store 04b0)  295/$127,  60/$3c
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:0F Y:18 SP:f0 ..-..I..    3143949
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04b1)  296/$128,  14/$0e
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:10 Y:18 SP:f0 ..-..I..    3143966
+
+Monitor: #5 (Stop on store 04b2)  296/$128,  31/$1f
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:11 Y:18 SP:f0 ..-..I..    3143983
+
+Monitor: #5 (Stop on store 04b3)  296/$128,  48/$30
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:12 Y:18 SP:f0 ..-..I..    3144000
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04b4)  297/$129,   2/$02
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:13 Y:18 SP:f0 ..-..I..    3144017
+
+Monitor: #5 (Stop on store 04b5)  297/$129,  19/$13
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:14 Y:18 SP:f0 ..-..I..    3144034
+
+Monitor: #5 (Stop on store 04b6)  297/$129,  36/$24
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:15 Y:18 SP:f0 ..-..I..    3144051
+
+Monitor: #5 (Stop on store 04b7)  297/$129,  53/$35
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:16 Y:18 SP:f0 ..-..I..    3144068
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04b8)  298/$12a,   7/$07
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:17 Y:18 SP:f0 ..-..I..    3144085
+
+Monitor: #5 (Stop on store 04b9)  298/$12a,  24/$18
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:18 Y:18 SP:f0 ..-..I..    3144102
+
+Monitor: #5 (Stop on store 04ba)  298/$12a,  41/$29
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:19 Y:18 SP:f0 ..-..I..    3144119
+
+Monitor: #5 (Stop on store 04bb)  298/$12a,  58/$3a
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:1A Y:18 SP:f0 ..-..I..    3144136
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04bc)  299/$12b,  12/$0c
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:1B Y:18 SP:f0 ..-..I..    3144153
+
+Monitor: #5 (Stop on store 04bd)  299/$12b,  29/$1d
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:1C Y:18 SP:f0 ..-..I..    3144170
+
+Monitor: #5 (Stop on store 04be)  299/$12b,  46/$2e
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:1D Y:18 SP:f0 ..-..I..    3144187
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04bf)  300/$12c,   0/$00
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:1E Y:18 SP:f0 ..-..I..    3144204
+
+Monitor: #5 (Stop on store 04c0)  300/$12c,  17/$11
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:1F Y:18 SP:f0 ..-..I..    3144221
+
+Monitor: #5 (Stop on store 04c1)  300/$12c,  34/$22
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:20 Y:18 SP:f0 ..-..I..    3144238
+
+Monitor: #5 (Stop on store 04c2)  300/$12c,  51/$33
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:21 Y:18 SP:f0 ..-..I..    3144255
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04c3)  301/$12d,   5/$05
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:22 Y:18 SP:f0 ..-..I..    3144272
+
+Monitor: #5 (Stop on store 04c4)  301/$12d,  22/$16
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:23 Y:18 SP:f0 ..-..I..    3144289
+
+Monitor: #5 (Stop on store 04c5)  301/$12d,  39/$27
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:24 Y:18 SP:f0 ..-..I..    3144306
+
+Monitor: #5 (Stop on store 04c6)  301/$12d,  56/$38
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:25 Y:18 SP:f0 ..-..I..    3144323
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04c7)  302/$12e,  10/$0a
+.C:08fd  9D A1 04    STA $04A1,X    - A:20 X:26 Y:18 SP:f0 ..-..I..    3144340
+
+Monitor: #5 (Stop on store 04c9)  302/$12e,  27/$1b
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:00 Y:18 SP:f0 ..-..I.C    3144357
+
+Monitor: #5 (Stop on store 04ca)  302/$12e,  43/$2b
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:01 Y:18 SP:f0 ..-..I..    3144373
+
+Monitor: #5 (Stop on store 04cb)  302/$12e,  59/$3b
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:02 Y:18 SP:f0 ..-..I..    3144389
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04cc)  303/$12f,  12/$0c
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:03 Y:18 SP:f0 ..-..I..    3144405
+
+Monitor: #5 (Stop on store 04cd)  303/$12f,  28/$1c
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:04 Y:18 SP:f0 ..-..I..    3144421
+
+Monitor: #5 (Stop on store 04ce)  303/$12f,  44/$2c
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:05 Y:18 SP:f0 ..-..I..    3144437
+
+Monitor: #5 (Stop on store 04cf)  303/$12f,  60/$3c
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:06 Y:18 SP:f0 ..-..I..    3144453
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04d0)  304/$130,  13/$0d
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:07 Y:18 SP:f0 ..-..I..    3144469
+
+Monitor: #5 (Stop on store 04d1)  304/$130,  29/$1d
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:08 Y:18 SP:f0 ..-..I..    3144485
+
+Monitor: #5 (Stop on store 04d2)  304/$130,  45/$2d
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:09 Y:18 SP:f0 ..-..I..    3144501
+
+Monitor: #5 (Stop on store 04d3)  304/$130,  61/$3d
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:0A Y:18 SP:f0 ..-..I..    3144517
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04d4)  305/$131,  14/$0e
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:0B Y:18 SP:f0 ..-..I..    3144533
+
+Monitor: #5 (Stop on store 04d5)  305/$131,  30/$1e
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:0C Y:18 SP:f0 ..-..I..    3144549
+
+Monitor: #5 (Stop on store 04d6)  305/$131,  46/$2e
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:0D Y:18 SP:f0 ..-..I..    3144565
+
+Monitor: #5 (Stop on store 04d7)  305/$131,  62/$3e
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:0E Y:18 SP:f0 ..-..I..    3144581
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04d8)  306/$132,  15/$0f
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:0F Y:18 SP:f0 ..-..I..    3144597
+
+Monitor: #5 (Stop on store 04d9)  306/$132,  31/$1f
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:10 Y:18 SP:f0 ..-..I..    3144613
+
+Monitor: #5 (Stop on store 04da)  306/$132,  47/$2f
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:11 Y:18 SP:f0 ..-..I..    3144629
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04db)  307/$133,   0/$00
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:12 Y:18 SP:f0 ..-..I..    3144645
+
+Monitor: #5 (Stop on store 04dc)  307/$133,  16/$10
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:13 Y:18 SP:f0 ..-..I..    3144661
+
+Monitor: #5 (Stop on store 04dd)  307/$133,  32/$20
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:14 Y:18 SP:f0 ..-..I..    3144677
+
+Monitor: #5 (Stop on store 04de)  307/$133,  48/$30
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:15 Y:18 SP:f0 ..-..I..    3144693
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04df)  308/$134,   1/$01
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:16 Y:18 SP:f0 ..-..I..    3144709
+
+Monitor: #5 (Stop on store 04e0)  308/$134,  17/$11
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:17 Y:18 SP:f0 ..-..I..    3144725
+
+Monitor: #5 (Stop on store 04e1)  308/$134,  33/$21
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:18 Y:18 SP:f0 ..-..I..    3144741
+
+Monitor: #5 (Stop on store 04e2)  308/$134,  49/$31
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:19 Y:18 SP:f0 ..-..I..    3144757
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04e3)  309/$135,   2/$02
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:1A Y:18 SP:f0 ..-..I..    3144773
+
+Monitor: #5 (Stop on store 04e4)  309/$135,  18/$12
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:1B Y:18 SP:f0 ..-..I..    3144789
+
+Monitor: #5 (Stop on store 04e5)  309/$135,  34/$22
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:1C Y:18 SP:f0 ..-..I..    3144805
+
+Monitor: #5 (Stop on store 04e6)  309/$135,  50/$32
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:1D Y:18 SP:f0 ..-..I..    3144821
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04e7)  310/$136,   3/$03
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:1E Y:18 SP:f0 ..-..I..    3144837
+
+Monitor: #5 (Stop on store 04e8)  310/$136,  19/$13
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:1F Y:18 SP:f0 ..-..I..    3144853
+
+Monitor: #5 (Stop on store 04e9)  310/$136,  35/$23
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:20 Y:18 SP:f0 ..-..I..    3144869
+
+Monitor: #5 (Stop on store 04ea)  310/$136,  51/$33
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:21 Y:18 SP:f0 ..-..I..    3144885
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 04eb)  311/$137,   4/$04
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:22 Y:18 SP:f0 ..-..I..    3144901
+
+Monitor: #5 (Stop on store 04ec)  311/$137,  20/$14
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:23 Y:18 SP:f0 ..-..I..    3144917
+
+Monitor: #5 (Stop on store 04ed)  311/$137,  36/$24
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:24 Y:18 SP:f0 ..-..I..    3144933
+
+Monitor: #5 (Stop on store 04ee)  311/$137,  52/$34
+.C:090a  9D C9 04    STA $04C9,X    - A:20 X:25 Y:18 SP:f0 ..-..I..    3144949
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 012367. Emulation of memory corruption is disabled.

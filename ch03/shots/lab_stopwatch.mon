@@ -1,0 +1,19 @@
+(C:) sw reset
+BREAK: 1  C:$08cd  (Stop on exec)
+#1 (Stop on  exec 08cd)  250/$0fa,   3/$03
+.C:08cd  EE 13 09    INC $0913      - A:FA X:FF Y:00 SP:f6 ..-..IZC    3003465
+Stopwatch reset to 0.
+
+(C:) z 1c
+Stepping through the next 28 instruction(s).
+
+.C:0909  A9 FA       LDA #$FA       - A:31 X:01 Y:00 SP:f6 ..-..I..         85
+
+(C:) sw
+Stopwatch:         85
+
+(C:) r
+  ADDR A  X  Y  SP 00 01 NV-BDIZC LIN CYC  STOPWATCH
+.;0909 31 01 00 f6 2f 37 00100100 251 025         85
+
+(C:) x

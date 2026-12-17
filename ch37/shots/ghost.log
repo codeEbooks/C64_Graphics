@@ -1,0 +1,3104 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmpgwbhzxsc/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /usr/local/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 5523336 -exitscreenshot /home/user/vic2/repo/ch37/shots/ghost.png -moncommands /tmp/tmpgwbhzxsc/mon.txt -autostart /home/user/vic2/repo/ch37/ghost.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-_xc7xrdf/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-_xc7xrdf/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch37/ghost.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch37/ghost.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch37/ghost.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch37/ghost.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch37/ghost.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch37/ghost.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 1705 if @ram:$02 < $81
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$1705
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 1 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 1 "bank ram"
+Monitor: Setting checkpoint 1 command to: bank ram
+
+Monitor playback command: break exec 1706 if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 2  C:$1706
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 2 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 2 "save \"/home/user/vic2/repo/ch37/shots/ghost_ram.bin\" 0 0000 bfff"
+Monitor: Setting checkpoint 2 command to: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+
+Monitor playback command: break exec 1707 if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 3  C:$1707
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 3 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 3 "bank io"
+Monitor: Setting checkpoint 3 command to: bank io
+
+Monitor playback command: break exec 1708 if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 4  C:$1708
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 4 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 4 "save \"/home/user/vic2/repo/ch37/shots/ghost_io.bin\" 0 d000 dbff"
+Monitor: Setting checkpoint 4 command to: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+
+Monitor playback command: watch store d011 d011 if @ram:$02 >= $7f
+Monitor: WATCH: 
+Monitor: 5  C:$d011
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 5 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $7f
+Monitor: 
+
+Monitor playback command: watch store 3fff 3fff if @ram:$02 >= $7f
+Monitor: WATCH: 
+Monitor: 6  C:$3fff
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 6 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $7f
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+VSync: Sync reset
+Unit 8: RESET.
+AUTOSTART: Injecting program data at $0801 (size $112f)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Closed monitor command playback file: /tmp/tmpgwbhzxsc/mon.txt
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3005891
+Executing: bank ram
+#2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3005893
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3005895
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3005897
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3025547
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3025549
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3025551
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3025553
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3045203
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3045205
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3045207
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3045209
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3064859
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3064861
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3064863
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3064865
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3084515
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3084517
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3084519
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3084521
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3104171
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3104173
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3104175
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3104177
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3123827
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3123829
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3123831
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3123833
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3143483
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3143485
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3143487
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3143489
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3163139
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3163141
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3163143
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3163145
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3182795
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3182797
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3182799
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3182801
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3202451
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3202453
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3202455
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3202457
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3222107
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3222109
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3222111
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3222113
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3241763
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3241765
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3241767
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3241769
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3261419
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3261421
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3261423
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3261425
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3281075
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3281077
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3281079
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3281081
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3300731
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3300733
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3300735
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3300737
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3320387
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3320389
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3320391
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3320393
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3340043
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3340045
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3340047
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3340049
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3359699
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3359701
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3359703
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3359705
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3379355
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3379357
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3379359
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3379361
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3399011
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3399013
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3399015
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3399017
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3418667
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3418669
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3418671
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3418673
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3438323
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3438325
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3438327
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3438329
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3457979
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3457981
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3457983
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3457985
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3477635
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3477637
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3477639
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3477641
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3497291
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3497293
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3497295
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3497297
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3516947
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3516949
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3516951
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3516953
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3536603
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3536605
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3536607
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3536609
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3556259
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3556261
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3556263
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3556265
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3575915
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3575917
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3575919
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3575921
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3595571
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3595573
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3595575
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3595577
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3615227
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3615229
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3615231
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3615233
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3634883
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3634885
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3634887
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3634889
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3654539
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3654541
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3654543
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3654545
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3674195
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3674197
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3674199
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3674201
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3693851
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3693853
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3693855
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3693857
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3713507
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3713509
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3713511
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3713513
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3733163
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3733165
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3733167
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3733169
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3752819
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3752821
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3752823
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3752825
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3772475
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3772477
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3772479
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3772481
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3792131
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3792133
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3792135
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3792137
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3811787
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3811789
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3811791
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3811793
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3831443
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3831445
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3831447
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3831449
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3851099
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3851101
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3851103
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3851105
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3870755
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3870757
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3870759
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3870761
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3890411
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3890413
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3890415
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3890417
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3910067
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3910069
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3910071
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3910073
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3929723
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3929725
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3929727
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3929729
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3949379
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3949381
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3949383
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3949385
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3969035
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3969037
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3969039
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3969041
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3988691
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3988693
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3988695
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    3988697
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4008347
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4008349
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4008351
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4008353
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4028003
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4028005
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4028007
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4028009
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4047659
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4047661
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4047663
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4047665
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4067315
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4067317
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4067319
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4067321
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4086971
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4086973
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4086975
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4086977
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4106627
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4106629
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4106631
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4106633
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4126283
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4126285
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4126287
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4126289
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4145939
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4145941
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4145943
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4145945
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4165595
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4165597
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4165599
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4165601
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4185251
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4185253
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4185255
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4185257
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4204907
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4204909
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4204911
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4204913
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4224563
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4224565
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4224567
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4224569
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4244219
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4244221
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4244223
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4244225
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4263875
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4263877
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4263879
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4263881
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4283531
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4283533
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4283535
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4283537
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4303187
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4303189
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4303191
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4303193
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4322843
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4322845
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4322847
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4322849
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4342499
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4342501
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4342503
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4342505
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4362155
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4362157
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4362159
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4362161
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4381811
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4381813
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4381815
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4381817
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4401467
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4401469
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4401471
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4401473
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4421123
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4421125
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4421127
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4421129
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4440779
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4440781
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4440783
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4440785
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4460435
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4460437
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4460439
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4460441
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4480091
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4480093
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4480095
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4480097
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4499747
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4499749
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4499751
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4499753
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4519403
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4519405
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4519407
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4519409
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4539059
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4539061
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4539063
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4539065
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4558715
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4558717
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4558719
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4558721
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4578371
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4578373
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4578375
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4578377
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4598027
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4598029
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4598031
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4598033
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4617683
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4617685
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4617687
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4617689
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4637339
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4637341
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4637343
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4637345
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4656995
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4656997
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4656999
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4657001
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4676651
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4676653
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4676655
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4676657
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4696307
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4696309
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4696311
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4696313
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4715963
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4715965
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4715967
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4715969
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4735619
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4735621
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4735623
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4735625
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4755275
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4755277
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4755279
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4755281
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4774931
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4774933
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4774935
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4774937
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4794587
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4794589
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4794591
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4794593
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4814243
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4814245
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4814247
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4814249
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4833899
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4833901
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4833903
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4833905
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4853555
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4853557
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4853559
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4853561
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4873211
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4873213
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4873215
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4873217
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4892867
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4892869
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4892871
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4892873
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4912523
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4912525
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4912527
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4912529
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4932179
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4932181
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4932183
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4932185
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4951835
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4951837
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4951839
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4951841
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4971491
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4971493
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4971495
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4971497
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4991147
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4991149
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4991151
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    4991153
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5010803
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5010805
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5010807
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5010809
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5030459
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5030461
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5030463
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5030465
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5050115
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5050117
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5050119
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5050121
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5069771
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5069773
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5069775
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5069777
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5089427
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5089429
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5089431
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5089433
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5109083
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5109085
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5109087
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5109089
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5128739
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5128741
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5128743
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5128745
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5148395
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5148397
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5148399
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5148401
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5168051
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5168053
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5168055
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5168057
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5187707
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5187709
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5187711
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5187713
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5207363
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5207365
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5207367
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5207369
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5227019
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5227021
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5227023
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5227025
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5246675
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5246677
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5246679
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5246681
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5266331
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5266333
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5266335
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5266337
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5285987
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5285989
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5285991
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5285993
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5305643
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5305645
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5305647
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5305649
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5325299
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5325301
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5325303
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5325305
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5344955
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5344957
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5344959
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5344961
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5364611
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5364613
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5364615
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5364617
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5384267
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5384269
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5384271
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5384273
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5403923
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5403925
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5403927
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5403929
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5423579
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5423581
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5423583
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5423585
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5443235
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5443237
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5443239
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5443241
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5462891
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5462893
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5462895
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5462897
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5482547
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5482549
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5482551
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 ..-..I.C    5482553
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d011)  249/$0f9,  30/$1e
+.C:11b0  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    5499741
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  252/$0fc,  12/$0c
+.C:120a  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5499912
+
+Monitor: #6 (Stop on store 3fff)  252/$0fc,  57/$39
+.C:1223  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5499957
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  253/$0fd,  13/$0d
+.C:122f  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5499976
+
+Monitor: #6 (Stop on store 3fff)  253/$0fd,  57/$39
+.C:1246  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500020
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  254/$0fe,  14/$0e
+.C:1251  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500040
+
+Monitor: #6 (Stop on store 3fff)  254/$0fe,  57/$39
+.C:1269  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500083
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  255/$0ff,  15/$0f
+.C:1276  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500104
+
+Monitor: #6 (Stop on store 3fff)  255/$0ff,  57/$39
+.C:128c  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500146
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  256/$100,  16/$10
+.C:1298  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500168
+
+Monitor: #6 (Stop on store 3fff)  256/$100,  57/$39
+.C:12af  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500209
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  257/$101,  17/$11
+.C:12bd  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500232
+
+Monitor: #6 (Stop on store 3fff)  257/$101,  57/$39
+.C:12d2  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500272
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  258/$102,  18/$12
+.C:12df  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500296
+
+Monitor: #6 (Stop on store 3fff)  258/$102,  57/$39
+.C:12f5  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500335
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  259/$103,  19/$13
+.C:1304  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500360
+
+Monitor: #6 (Stop on store 3fff)  259/$103,  57/$39
+.C:1318  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500398
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  260/$104,  20/$14
+.C:1326  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500424
+
+Monitor: #6 (Stop on store 3fff)  260/$104,  57/$39
+.C:133b  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500461
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  261/$105,  21/$15
+.C:134b  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500488
+
+Monitor: #6 (Stop on store 3fff)  261/$105,  57/$39
+.C:135e  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500524
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  262/$106,  22/$16
+.C:136d  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500552
+
+Monitor: #6 (Stop on store 3fff)  262/$106,  57/$39
+.C:1381  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500587
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  263/$107,  23/$17
+.C:1392  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500616
+
+Monitor: #6 (Stop on store 3fff)  263/$107,  57/$39
+.C:13a4  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500650
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  264/$108,  24/$18
+.C:13b4  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500680
+
+Monitor: #6 (Stop on store 3fff)  264/$108,  57/$39
+.C:13c7  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500713
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  265/$109,  25/$19
+.C:13d9  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500744
+
+Monitor: #6 (Stop on store 3fff)  265/$109,  57/$39
+.C:13ea  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500776
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  266/$10a,  26/$1a
+.C:13fb  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500808
+
+Monitor: #6 (Stop on store 3fff)  266/$10a,  57/$39
+.C:140d  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500839
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  267/$10b,  27/$1b
+.C:1420  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500872
+
+Monitor: #6 (Stop on store 3fff)  267/$10b,  57/$39
+.C:1430  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500902
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  268/$10c,  28/$1c
+.C:1442  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500936
+
+Monitor: #6 (Stop on store 3fff)  268/$10c,  57/$39
+.C:1453  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5500965
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  269/$10d,  29/$1d
+.C:1467  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501000
+
+Monitor: #6 (Stop on store 3fff)  269/$10d,  57/$39
+.C:1476  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501028
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  270/$10e,  30/$1e
+.C:1489  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501064
+
+Monitor: #6 (Stop on store 3fff)  270/$10e,  57/$39
+.C:1499  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501091
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  271/$10f,  31/$1f
+.C:14ae  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501128
+
+Monitor: #6 (Stop on store 3fff)  271/$10f,  57/$39
+.C:14bc  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501154
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  272/$110,  32/$20
+.C:14d0  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501192
+
+Monitor: #6 (Stop on store 3fff)  272/$110,  57/$39
+.C:14df  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501217
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  273/$111,  33/$21
+.C:14f5  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501256
+
+Monitor: #6 (Stop on store 3fff)  273/$111,  57/$39
+.C:1502  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501280
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  274/$112,  34/$22
+.C:1517  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501320
+
+Monitor: #6 (Stop on store 3fff)  274/$112,  57/$39
+.C:1525  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501343
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  275/$113,  35/$23
+.C:153c  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501384
+
+Monitor: #6 (Stop on store 3fff)  275/$113,  57/$39
+.C:1548  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501406
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  276/$114,  36/$24
+.C:155e  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501448
+
+Monitor: #6 (Stop on store 3fff)  276/$114,  57/$39
+.C:156b  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501469
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  277/$115,  37/$25
+.C:1583  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501512
+
+Monitor: #6 (Stop on store 3fff)  277/$115,  57/$39
+.C:158e  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501532
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  278/$116,  38/$26
+.C:15a5  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501576
+
+Monitor: #6 (Stop on store 3fff)  278/$116,  57/$39
+.C:15b1  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501595
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  279/$117,  39/$27
+.C:15ca  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501640
+
+Monitor: #6 (Stop on store 3fff)  279/$117,  57/$39
+.C:15d4  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501658
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  280/$118,  40/$28
+.C:15ec  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501704
+
+Monitor: #6 (Stop on store 3fff)  280/$118,  57/$39
+.C:15f7  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501721
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  281/$119,  41/$29
+.C:1611  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501768
+
+Monitor: #6 (Stop on store 3fff)  281/$119,  57/$39
+.C:161a  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501784
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  282/$11a,  42/$2a
+.C:1633  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501832
+
+Monitor: #6 (Stop on store 3fff)  282/$11a,  57/$39
+.C:163d  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501847
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  283/$11b,  43/$2b
+.C:1658  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501896
+
+Monitor: #6 (Stop on store 3fff)  283/$11b,  57/$39
+.C:1660  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501910
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  284/$11c,  44/$2c
+.C:167a  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501960
+
+Monitor: #6 (Stop on store 3fff)  284/$11c,  57/$39
+.C:1683  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5501973
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  285/$11d,  45/$2d
+.C:169f  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5502024
+
+Monitor: #6 (Stop on store 3fff)  285/$11d,  57/$39
+.C:16a6  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5502036
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  286/$11e,  46/$2e
+.C:16c1  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5502088
+
+Monitor: #6 (Stop on store 3fff)  286/$11e,  57/$39
+.C:16c9  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5502099
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  287/$11f,  47/$2f
+.C:16e6  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5502152
+
+Monitor: #6 (Stop on store 3fff)  287/$11f,  57/$39
+.C:16ec  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5502162
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d011)  288/$120,  30/$1e
+.C:1700  8D 11 D0    STA $D011      - A:1B X:FE Y:00 SP:f3 ..-..I.C    5502198
+
+Monitor: #1 (Stop on  exec 1705)  288/$120,  35/$23
+.C:1705  EA          NOP            - A:1B X:FE Y:00 SP:f3 N.-..I.C    5502203
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 1706)  288/$120,  37/$25
+.C:1706  EA          NOP            - A:1B X:FE Y:00 SP:f3 N.-..I.C    5502205
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 1707)  288/$120,  39/$27
+.C:1707  EA          NOP            - A:1B X:FE Y:00 SP:f3 N.-..I.C    5502207
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1708)  288/$120,  41/$29
+.C:1708  EA          NOP            - A:1B X:FE Y:00 SP:f3 N.-..I.C    5502209
+Executing: save "/home/user/vic2/repo/ch37/shots/ghost_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/ghost_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d011)  249/$0f9,  30/$1e
+.C:11b0  8D 11 D0    STA $D011      - A:13 X:00 Y:00 SP:f3 ..-..I.C    5519397
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  252/$0fc,  12/$0c
+.C:120a  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5519568
+
+Monitor: #6 (Stop on store 3fff)  252/$0fc,  57/$39
+.C:1223  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5519613
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  253/$0fd,  13/$0d
+.C:122f  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5519632
+
+Monitor: #6 (Stop on store 3fff)  253/$0fd,  57/$39
+.C:1246  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5519676
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  254/$0fe,  14/$0e
+.C:1251  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5519696
+
+Monitor: #6 (Stop on store 3fff)  254/$0fe,  57/$39
+.C:1269  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5519739
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  255/$0ff,  15/$0f
+.C:1276  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5519760
+
+Monitor: #6 (Stop on store 3fff)  255/$0ff,  57/$39
+.C:128c  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5519802
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  256/$100,  16/$10
+.C:1298  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5519824
+
+Monitor: #6 (Stop on store 3fff)  256/$100,  57/$39
+.C:12af  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5519865
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  257/$101,  17/$11
+.C:12bd  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5519888
+
+Monitor: #6 (Stop on store 3fff)  257/$101,  57/$39
+.C:12d2  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5519928
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  258/$102,  18/$12
+.C:12df  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5519952
+
+Monitor: #6 (Stop on store 3fff)  258/$102,  57/$39
+.C:12f5  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5519991
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  259/$103,  19/$13
+.C:1304  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520016
+
+Monitor: #6 (Stop on store 3fff)  259/$103,  57/$39
+.C:1318  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520054
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  260/$104,  20/$14
+.C:1326  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520080
+
+Monitor: #6 (Stop on store 3fff)  260/$104,  57/$39
+.C:133b  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520117
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  261/$105,  21/$15
+.C:134b  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520144
+
+Monitor: #6 (Stop on store 3fff)  261/$105,  57/$39
+.C:135e  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520180
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  262/$106,  22/$16
+.C:136d  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520208
+
+Monitor: #6 (Stop on store 3fff)  262/$106,  57/$39
+.C:1381  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520243
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  263/$107,  23/$17
+.C:1392  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520272
+
+Monitor: #6 (Stop on store 3fff)  263/$107,  57/$39
+.C:13a4  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520306
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  264/$108,  24/$18
+.C:13b4  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520336
+
+Monitor: #6 (Stop on store 3fff)  264/$108,  57/$39
+.C:13c7  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520369
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  265/$109,  25/$19
+.C:13d9  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520400
+
+Monitor: #6 (Stop on store 3fff)  265/$109,  57/$39
+.C:13ea  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520432
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  266/$10a,  26/$1a
+.C:13fb  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520464
+
+Monitor: #6 (Stop on store 3fff)  266/$10a,  57/$39
+.C:140d  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520495
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  267/$10b,  27/$1b
+.C:1420  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520528
+
+Monitor: #6 (Stop on store 3fff)  267/$10b,  57/$39
+.C:1430  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520558
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  268/$10c,  28/$1c
+.C:1442  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520592
+
+Monitor: #6 (Stop on store 3fff)  268/$10c,  57/$39
+.C:1453  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520621
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  269/$10d,  29/$1d
+.C:1467  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520656
+
+Monitor: #6 (Stop on store 3fff)  269/$10d,  57/$39
+.C:1476  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520684
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  270/$10e,  30/$1e
+.C:1489  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520720
+
+Monitor: #6 (Stop on store 3fff)  270/$10e,  57/$39
+.C:1499  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520747
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  271/$10f,  31/$1f
+.C:14ae  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520784
+
+Monitor: #6 (Stop on store 3fff)  271/$10f,  57/$39
+.C:14bc  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520810
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  272/$110,  32/$20
+.C:14d0  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520848
+
+Monitor: #6 (Stop on store 3fff)  272/$110,  57/$39
+.C:14df  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520873
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  273/$111,  33/$21
+.C:14f5  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520912
+
+Monitor: #6 (Stop on store 3fff)  273/$111,  57/$39
+.C:1502  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520936
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  274/$112,  34/$22
+.C:1517  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520976
+
+Monitor: #6 (Stop on store 3fff)  274/$112,  57/$39
+.C:1525  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5520999
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  275/$113,  35/$23
+.C:153c  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521040
+
+Monitor: #6 (Stop on store 3fff)  275/$113,  57/$39
+.C:1548  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521062
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  276/$114,  36/$24
+.C:155e  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521104
+
+Monitor: #6 (Stop on store 3fff)  276/$114,  57/$39
+.C:156b  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521125
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  277/$115,  37/$25
+.C:1583  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521168
+
+Monitor: #6 (Stop on store 3fff)  277/$115,  57/$39
+.C:158e  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521188
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  278/$116,  38/$26
+.C:15a5  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521232
+
+Monitor: #6 (Stop on store 3fff)  278/$116,  57/$39
+.C:15b1  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521251
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  279/$117,  39/$27
+.C:15ca  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521296
+
+Monitor: #6 (Stop on store 3fff)  279/$117,  57/$39
+.C:15d4  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521314
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  280/$118,  40/$28
+.C:15ec  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521360
+
+Monitor: #6 (Stop on store 3fff)  280/$118,  57/$39
+.C:15f7  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521377
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  281/$119,  41/$29
+.C:1611  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521424
+
+Monitor: #6 (Stop on store 3fff)  281/$119,  57/$39
+.C:161a  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521440
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  282/$11a,  42/$2a
+.C:1633  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521488
+
+Monitor: #6 (Stop on store 3fff)  282/$11a,  57/$39
+.C:163d  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521503
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  283/$11b,  43/$2b
+.C:1658  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521552
+
+Monitor: #6 (Stop on store 3fff)  283/$11b,  57/$39
+.C:1660  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521566
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  284/$11c,  44/$2c
+.C:167a  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521616
+
+Monitor: #6 (Stop on store 3fff)  284/$11c,  57/$39
+.C:1683  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521629
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  285/$11d,  45/$2d
+.C:169f  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521680
+
+Monitor: #6 (Stop on store 3fff)  285/$11d,  57/$39
+.C:16a6  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521692
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  286/$11e,  46/$2e
+.C:16c1  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521744
+
+Monitor: #6 (Stop on store 3fff)  286/$11e,  57/$39
+.C:16c9  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521755
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  287/$11f,  47/$2f
+.C:16e6  8E FF 3F    STX $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521808
+
+Monitor: #6 (Stop on store 3fff)  287/$11f,  57/$39
+.C:16ec  8D FF 3F    STA $3FFF      - A:00 X:FE Y:00 SP:f3 ..-..IZC    5521818
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d011)  288/$120,  30/$1e
+.C:1700  8D 11 D0    STA $D011      - A:1B X:FE Y:00 SP:f3 ..-..I.C    5521854
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 02345. Emulation of memory corruption is disabled.

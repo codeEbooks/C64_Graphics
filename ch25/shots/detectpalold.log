@@ -1,0 +1,199 @@
+Main CPU: Initializing chip model "MOS6569R1" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmpu086it_u/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /opt/vice-3.10/bin/x64sc -default -seed 1 -model c64old +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 4717440 -exitscreenshot /home/user/vic2/repo/ch25/shots/detectpalold.png -moncommands /tmp/tmpu086it_u/mon.txt -autostart /home/user/vic2/repo/ch25/detect.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-aklfvryx/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-02.bin'.
+C64MEM: Kernal rev #0 ($00) Sum: 50955 ($C70B) SHA1: 0e2e4ee3f2d41f00bed72f9ab588b83e306fdb13.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R1" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-aklfvryx/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch25/detect.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch25/detect.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch25/detect.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch25/detect.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch25/detect.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch25/detect.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 0810
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$0810
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store 0be5
+Monitor: WATCH: 
+Monitor: 2  C:$0be5
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store 0be6
+Monitor: WATCH: 
+Monitor: 3  C:$0be6
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store 0be7
+Monitor: WATCH: 
+Monitor: 4  C:$0be7
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store 0be8
+Monitor: WATCH: 
+Monitor: 5  C:$0be8
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store 0be9
+Monitor: WATCH: 
+Monitor: 6  C:$0be9
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store 0bea
+Monitor: WATCH: 
+Monitor: 7  C:$0bea
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+VSync: Sync reset
+Unit 8: RESET.
+Closed monitor command playback file: /tmp/tmpu086it_u/mon.txt
+Monitor: #2 (Stop on store 0be5)  129/$081,  43/$2b
+.C:fd73  91 C1       STA ($C1),Y    - A:55 X:FF Y:E5 SP:fd ..-..I.C     106450
+#2 (Stop on store 0be5)  129/$081,  58/$3a
+.C:fd7a  91 C1       STA ($C1),Y    - A:AB X:FF Y:E5 SP:fd N.-..I..     106465
+
+VSync: Sync reset
+Monitor: #2 (Stop on store 0be5)  130/$082,  10/$0a
+.C:fd81  91 C1       STA ($C1),Y    - A:FF X:FF Y:E5 SP:fd N.-..I.C     106480
+
+Monitor: #3 (Stop on store 0be6)  130/$082,  30/$1e
+.C:fd73  91 C1       STA ($C1),Y    - A:55 X:00 Y:E6 SP:fd ..-..I.C     106500
+
+Monitor: #3 (Stop on store 0be6)  130/$082,  45/$2d
+.C:fd7a  91 C1       STA ($C1),Y    - A:AB X:00 Y:E6 SP:fd N.-..I..     106515
+
+Monitor: #3 (Stop on store 0be6)  130/$082,  60/$3c
+.C:fd81  91 C1       STA ($C1),Y    - A:00 X:00 Y:E6 SP:fd ..-..IZC     106530
+
+VSync: Sync reset
+Monitor: #4 (Stop on store 0be7)  131/$083,  17/$11
+.C:fd73  91 C1       STA ($C1),Y    - A:55 X:00 Y:E7 SP:fd ..-..I.C     106550
+
+Monitor: #4 (Stop on store 0be7)  131/$083,  32/$20
+.C:fd7a  91 C1       STA ($C1),Y    - A:AB X:00 Y:E7 SP:fd N.-..I..     106565
+
+Monitor: #4 (Stop on store 0be7)  131/$083,  47/$2f
+.C:fd81  91 C1       STA ($C1),Y    - A:00 X:00 Y:E7 SP:fd ..-..IZC     106580
+
+VSync: Sync reset
+Monitor: #5 (Stop on store 0be8)  132/$084,   4/$04
+.C:fd73  91 C1       STA ($C1),Y    - A:55 X:00 Y:E8 SP:fd ..-..I.C     106600
+
+Monitor: #5 (Stop on store 0be8)  132/$084,  19/$13
+.C:fd7a  91 C1       STA ($C1),Y    - A:AB X:00 Y:E8 SP:fd N.-..I..     106615
+
+Monitor: #5 (Stop on store 0be8)  132/$084,  34/$22
+.C:fd81  91 C1       STA ($C1),Y    - A:00 X:00 Y:E8 SP:fd ..-..IZC     106630
+
+Monitor: #6 (Stop on store 0be9)  132/$084,  54/$36
+.C:fd73  91 C1       STA ($C1),Y    - A:55 X:00 Y:E9 SP:fd ..-..I.C     106650
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 0be9)  133/$085,   6/$06
+.C:fd7a  91 C1       STA ($C1),Y    - A:AB X:00 Y:E9 SP:fd N.-..I..     106665
+
+Monitor: #6 (Stop on store 0be9)  133/$085,  21/$15
+.C:fd81  91 C1       STA ($C1),Y    - A:00 X:00 Y:E9 SP:fd ..-..IZC     106680
+
+Monitor: #7 (Stop on store 0bea)  133/$085,  41/$29
+.C:fd73  91 C1       STA ($C1),Y    - A:55 X:FF Y:EA SP:fd ..-..I.C     106700
+
+Monitor: #7 (Stop on store 0bea)  133/$085,  56/$38
+.C:fd7a  91 C1       STA ($C1),Y    - A:AB X:FF Y:EA SP:fd N.-..I..     106715
+
+VSync: Sync reset
+Monitor: #7 (Stop on store 0bea)  134/$086,   8/$08
+.C:fd81  91 C1       STA ($C1),Y    - A:FF X:FF Y:EA SP:fd N.-..I.C     106730
+
+VSync: Sync reset
+AUTOSTART: Injecting program data at $0801 (size $03ea)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Monitor: #1 (Stop on  exec 0810)   37/$025,  53/$35
+.C:0810  78          SEI            - A:00 X:00 Y:00 SP:f6 ..-.....    2970440
+
+VSync: Sync reset
+Monitor: #2 (Stop on store 0be5)    0/$000,  33/$21
+.C:0b3f  8D E5 0B    STA $0BE5      - A:38 X:00 Y:00 SP:f4 ..-..I..    2987745
+
+Monitor: #3 (Stop on store 0be6)    0/$000,  41/$29
+.C:0b46  8D E6 0B    STA $0BE6      - A:01 X:00 Y:00 SP:f4 ..-..I..    2987753
+
+VSync: Sync reset
+Monitor: #4 (Stop on store 0be7)  200/$0c8,  20/$14
+.C:0b82  8D E7 0B    STA $0BE7      - A:99 X:01 Y:00 SP:f4 N.-..I.C    3000332
+
+Monitor: #5 (Stop on store 0be8)  200/$0c8,  30/$1e
+.C:0b8a  8D E8 0B    STA $0BE8      - A:18 X:01 Y:00 SP:f4 ..-..I.C    3000342
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 0be9)  202/$0ca,   4/$04
+.C:0ba4  8D E9 0B    STA $0BE9      - A:3F X:01 Y:00 SP:f4 ..-..I.C    3000442
+
+VSync: Sync reset
+Monitor: #7 (Stop on store 0bea)  204/$0cc,   8/$08
+.C:0bc7  8D EA 0B    STA $0BEA      - A:00 X:00 Y:00 SP:f4 ..-..IZC    3000572
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 01246. Emulation of memory corruption is disabled.

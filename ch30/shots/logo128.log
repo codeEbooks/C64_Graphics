@@ -1,0 +1,2660 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmpqs3wi_h_/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /opt/vice-3.10/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 5523336 -exitscreenshot /home/user/vic2/repo/ch30/shots/logo128.png -moncommands /tmp/tmpqs3wi_h_/mon.txt -autostart /home/user/vic2/repo/ch30/logo.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-vt7hrh8a/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-vt7hrh8a/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch30/logo.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch30/logo.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch30/logo.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch30/logo.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch30/logo.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch30/logo.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 408e if @ram:$02 < $81
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$408e
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 1 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 1 "bank ram"
+Monitor: Setting checkpoint 1 command to: bank ram
+
+Monitor playback command: break exec 408f if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 2  C:$408f
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 2 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 2 "save \"/home/user/vic2/repo/ch30/shots/logo128_ram.bin\" 0 0000 3fff"
+Monitor: Setting checkpoint 2 command to: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+
+Monitor playback command: break exec 4090 if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 3  C:$4090
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 3 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 3 "bank io"
+Monitor: Setting checkpoint 3 command to: bank io
+
+Monitor playback command: break exec 4091 if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 4  C:$4091
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 4 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 4 "save \"/home/user/vic2/repo/ch30/shots/logo128_io.bin\" 0 d000 dbff"
+Monitor: Setting checkpoint 4 command to: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+
+Monitor playback command: watch store 0400 07ff if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 5  C:$0400
+Monitor: -$07ff
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 5 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: watch store d800 dbe7 if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 6  C:$d800
+Monitor: -$dbe7
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 6 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: watch store d000 d02e if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 7  C:$d000
+Monitor: -$d02e
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 7 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: watch store d400 d418 if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 8  C:$d400
+Monitor: -$d418
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 8 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 4085 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 9  C:$4085
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 9 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 4000 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 10  C:$4000
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 10 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+Closed monitor command playback file: /tmp/tmpqs3wi_h_/mon.txt
+VSync: Sync reset
+Monitor: #7 (Stop on store d016)    0/$000,  46/$2e
+.C:fcef  8E 16 D0    STX $D016      - A:30 X:05 Y:00 SP:ff ..-..I.C         46
+#8 (Stop on store d418)    1/$001,  35/$23
+.C:fdc4  8E 18 D4    STX $D418      - A:08 X:00 Y:00 SP:fd ..-..IZC         98
+
+Unit 8: RESET.
+VSync: Sync reset
+AUTOSTART: Injecting program data at $0801 (size $406c)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3003536
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3003538
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3003540
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3003542
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3023193
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3023195
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3023197
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3023199
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3042850
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3042852
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3042854
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3042856
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3062507
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3062509
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3062511
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3062513
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3082157
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3082159
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3082161
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3082163
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3101814
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3101816
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3101818
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3101820
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3121471
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3121473
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3121475
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3121477
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3141128
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3141130
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3141132
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3141134
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3160785
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3160787
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3160789
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3160791
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3180442
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3180444
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3180446
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3180448
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3200099
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3200101
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3200103
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3200105
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3219749
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3219751
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3219753
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3219755
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3239406
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3239408
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3239410
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3239412
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3259063
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3259065
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3259067
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3259069
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3278720
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3278722
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3278724
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3278726
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3298377
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3298379
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3298381
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3298383
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3318034
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3318036
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3318038
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3318040
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3337691
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3337693
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3337695
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3337697
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3357341
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3357343
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3357345
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3357347
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3376998
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3377000
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3377002
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3377004
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3396655
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3396657
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3396659
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3396661
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3416312
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3416314
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3416316
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3416318
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3435969
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3435971
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3435973
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3435975
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3455626
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3455628
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3455630
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3455632
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3475283
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3475285
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3475287
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3475289
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3494933
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3494935
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3494937
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3494939
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3514590
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3514592
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3514594
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3514596
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3534247
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3534249
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3534251
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3534253
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3553904
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3553906
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3553908
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3553910
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3573561
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3573563
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3573565
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3573567
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3593218
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3593220
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3593222
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3593224
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3612875
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3612877
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3612879
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3612881
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3632525
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3632527
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3632529
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3632531
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3652182
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3652184
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3652186
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3652188
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3671839
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3671841
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3671843
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3671845
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3691496
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3691498
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3691500
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3691502
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3711153
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3711155
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3711157
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3711159
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3730810
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3730812
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3730814
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3730816
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3750467
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3750469
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3750471
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3750473
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3770117
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3770119
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3770121
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3770123
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3789774
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3789776
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3789778
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3789780
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3809431
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3809433
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3809435
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3809437
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3829088
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3829090
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3829092
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3829094
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3848745
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3848747
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3848749
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3848751
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3868402
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3868404
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3868406
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3868408
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3888059
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3888061
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3888063
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3888065
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3907709
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3907711
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3907713
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3907715
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3927366
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3927368
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3927370
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3927372
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3947023
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3947025
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3947027
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3947029
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3966680
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3966682
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3966684
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3966686
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3986337
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3986339
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3986341
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    3986343
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4005994
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4005996
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4005998
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4006000
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4025651
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4025653
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4025655
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4025657
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4045301
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4045303
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4045305
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4045307
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4064958
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4064960
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4064962
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4064964
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4084615
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4084617
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4084619
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4084621
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4104272
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4104274
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4104276
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4104278
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4123929
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4123931
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4123933
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4123935
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4143586
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4143588
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4143590
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4143592
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4163243
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4163245
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4163247
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4163249
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4182893
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4182895
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4182897
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4182899
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4202550
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4202552
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4202554
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4202556
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4222207
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4222209
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4222211
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4222213
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4241864
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4241866
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4241868
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4241870
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4261521
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4261523
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4261525
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4261527
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4281178
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4281180
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4281182
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4281184
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4300835
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4300837
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4300839
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4300841
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4320485
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4320487
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4320489
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4320491
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4340142
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4340144
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4340146
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4340148
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4359799
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4359801
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4359803
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4359805
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4379456
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4379458
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4379460
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4379462
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4399113
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4399115
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4399117
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4399119
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4418770
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4418772
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4418774
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4418776
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4438427
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4438429
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4438431
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4438433
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4458077
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4458079
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4458081
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4458083
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4477734
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4477736
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4477738
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4477740
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4497391
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4497393
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4497395
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4497397
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4517048
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4517050
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4517052
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4517054
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4536705
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4536707
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4536709
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4536711
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4556362
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4556364
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4556366
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4556368
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4576019
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4576021
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4576023
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4576025
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4595669
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4595671
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4595673
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4595675
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4615326
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4615328
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4615330
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4615332
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4634983
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4634985
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4634987
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4634989
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4654640
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4654642
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4654644
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4654646
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4674297
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4674299
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4674301
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4674303
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4693954
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4693956
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4693958
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4693960
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4713611
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4713613
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4713615
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4713617
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4733261
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4733263
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4733265
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4733267
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4752918
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4752920
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4752922
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4752924
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4772575
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4772577
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4772579
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4772581
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4792232
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4792234
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4792236
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4792238
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4811889
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4811891
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4811893
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4811895
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4831546
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4831548
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4831550
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4831552
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4851203
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4851205
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4851207
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4851209
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4870853
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4870855
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4870857
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4870859
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4890510
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4890512
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4890514
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4890516
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4910167
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4910169
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4910171
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4910173
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4929824
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4929826
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4929828
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4929830
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4949481
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4949483
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4949485
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4949487
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4969138
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4969140
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4969142
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4969144
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4988795
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4988797
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4988799
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    4988801
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5008445
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5008447
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5008449
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5008451
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5028102
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5028104
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5028106
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5028108
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5047759
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5047761
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5047763
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5047765
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5067416
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5067418
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5067420
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5067422
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5087073
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5087075
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5087077
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5087079
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5106730
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5106732
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5106734
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5106736
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5126387
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5126389
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5126391
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5126393
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5146037
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5146039
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5146041
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5146043
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5165694
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5165696
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5165698
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5165700
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5185351
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5185353
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5185355
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5185357
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5205008
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5205010
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5205012
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5205014
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5224665
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5224667
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5224669
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5224671
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5244322
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5244324
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5244326
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5244328
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5263979
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5263981
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5263983
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5263985
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5283629
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5283631
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5283633
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5283635
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5303286
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5303288
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5303290
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5303292
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5322943
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5322945
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5322947
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5322949
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5342600
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5342602
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5342604
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5342606
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5362257
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5362259
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5362261
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5362263
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  13/$0d
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5381914
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  15/$0f
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5381916
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  17/$11
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5381918
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  19/$13
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5381920
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  14/$0e
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5401571
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  16/$10
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5401573
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  18/$12
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5401575
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  20/$14
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5401577
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   8/$08
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5421221
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  10/$0a
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5421223
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  12/$0c
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5421225
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  14/$0e
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5421227
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,   9/$09
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5440878
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  11/$0b
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5440880
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  13/$0d
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5440882
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  15/$0f
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5440884
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  10/$0a
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5460535
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  12/$0c
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5460537
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  14/$0e
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5460539
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  16/$10
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5460541
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  11/$0b
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5480192
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  13/$0d
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5480194
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  15/$0f
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5480196
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  17/$11
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 ..-..I.C    5480198
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 408e)  251/$0fb,  12/$0c
+.C:408e  EA          NOP            - A:FB X:00 Y:00 SP:f6 N.-..I.C    5499849
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 408f)  251/$0fb,  14/$0e
+.C:408f  EA          NOP            - A:FB X:00 Y:00 SP:f6 N.-..I.C    5499851
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 4090)  251/$0fb,  16/$10
+.C:4090  EA          NOP            - A:FB X:00 Y:00 SP:f6 N.-..I.C    5499853
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 4091)  251/$0fb,  18/$12
+.C:4091  EA          NOP            - A:FB X:00 Y:00 SP:f6 N.-..I.C    5499855
+Executing: save "/home/user/vic2/repo/ch30/shots/logo128_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch30/shots/logo128_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #9 (Stop on  exec 4085)  252/$0fc,  10/$0a
+.C:4085  A9 FB       LDA #$FB       - A:FB X:00 Y:00 SP:f6 N.-..I..    5499910
+
+VSync: Sync reset
+Monitor: #9 (Stop on  exec 4085)  252/$0fc,  11/$0b
+.C:4085  A9 FB       LDA #$FB       - A:FB X:00 Y:00 SP:f6 N.-..I..    5519567
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 02345. Emulation of memory corruption is disabled.

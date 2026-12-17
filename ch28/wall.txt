@@ -1,0 +1,36 @@
+; wall.txt -- chapter 28: the glyphs of charpar.asm, codes $70-$72: the far
+; wall, a window and a vent eight pixels apart, which the program turns a
+; pixel to the right every other frame; and the two halves of a pillar, hatched
+; so that it stands apart from the wall and from the border.
+; tools/glyphs.py turns it into wall.bin:
+;     python3 ../tools/glyphs.py wall.txt -o wall.bin
+
+glyph $70 wall
+........
+.####...
+.#..#...
+.####...
+........
+.....##.
+.....##.
+........
+
+glyph $71 pillar, left
+#.#.#.#.
+##.#.#.#
+#.#.#.#.
+##.#.#.#
+#.#.#.#.
+##.#.#.#
+#.#.#.#.
+##.#.#.#
+
+glyph $72 pillar, right
+#.#.#.##
+.#.#.#.#
+#.#.#.##
+.#.#.#.#
+#.#.#.##
+.#.#.#.#
+#.#.#.##
+.#.#.#.#

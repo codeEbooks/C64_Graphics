@@ -1,0 +1,597 @@
+{
+ "versions": {
+  "acme": "This is ACME, release 0.97 (\"Zem\"), 31 Jan 2021",
+  "vice": "3.10"
+ },
+ "glyph": {
+  "glyphs": [
+   {
+    "code": 1,
+    "what": "the letter a",
+    "address": 53256,
+    "bytes": [
+     24,
+     60,
+     102,
+     126,
+     102,
+     102,
+     102,
+     0
+    ],
+    "rows": [
+     "00011000",
+     "00111100",
+     "01100110",
+     "01111110",
+     "01100110",
+     "01100110",
+     "01100110",
+     "00000000"
+    ]
+   },
+   {
+    "code": 129,
+    "what": "a, reversed",
+    "address": 54280,
+    "bytes": [
+     231,
+     195,
+     153,
+     129,
+     153,
+     153,
+     153,
+     255
+    ],
+    "rows": [
+     "11100111",
+     "11000011",
+     "10011001",
+     "10000001",
+     "10011001",
+     "10011001",
+     "10011001",
+     "11111111"
+    ]
+   },
+   {
+    "code": 83,
+    "what": "a heart",
+    "address": 53912,
+    "bytes": [
+     54,
+     127,
+     127,
+     127,
+     62,
+     28,
+     8,
+     0
+    ],
+    "rows": [
+     "00110110",
+     "01111111",
+     "01111111",
+     "01111111",
+     "00111110",
+     "00011100",
+     "00001000",
+     "00000000"
+    ]
+   }
+  ],
+  "reverse_is_inverse": true,
+  "wrong": 0
+ },
+ "copy": {
+  "same_3000": true,
+  "same_3800": true,
+  "copy1": {
+   "cycles": 34736,
+   "stolen": 1804,
+   "frames": 1.7671957671957672,
+   "lines": 551.3650793650794,
+   "bytes": 40
+  },
+  "copy2": {
+   "cycles": 21208,
+   "stolen": 1201,
+   "frames": 1.078958078958079,
+   "lines": 336.63492063492066,
+   "bytes": 67
+  },
+  "simulated": true,
+  "wrong": 0,
+  "same_as_ch08_codes": true,
+  "pixels_differ_from_ch08": 0
+ },
+ "errors": [
+  {
+   "mistake": "a row of seven",
+   "message": "tiles.txt:1: glyph $40 has 7 rows, not 8\ntiles.txt:2: a row of 7 characters, not 8"
+  },
+  {
+   "mistake": "a stray character",
+   "message": "tiles.txt:1: glyph $40 has 7 rows, not 8\ntiles.txt:5: 'o' is neither # nor ."
+  },
+  {
+   "mistake": "a glyph of seven rows",
+   "message": "tiles.txt:1: glyph $40 has 7 rows, not 8"
+  },
+  {
+   "mistake": "a gap in the codes",
+   "message": "tiles.txt:10: glyph $42 follows $40: the codes must follow one another"
+  },
+  {
+   "mistake": "a row before any glyph",
+   "message": "tiles.txt:1: a row before the first glyph line"
+  },
+  {
+   "mistake": "a code too large",
+   "message": "tiles.txt:1: $140 is not a code: the codes go from $00 to $ff"
+  },
+  {
+   "mistake": "a picture 70 pixels wide",
+   "message": "tiles.png: 70 x 16 pixels: not multiples of 8"
+  },
+  {
+   "mistake": "a picture of three colours",
+   "message": "tiles.png: 3 colours: a glyph has two"
+  }
+ ],
+ "round_trip": {
+  "digits": {
+   "first": 48,
+   "glyphs": 10,
+   "bytes": 80,
+   "text_again": true,
+   "png_again": true,
+   "command": true
+  },
+  "tiles": {
+   "first": 64,
+   "glyphs": 24,
+   "bytes": 192,
+   "text_again": true,
+   "png_again": true,
+   "command": true
+  }
+ },
+ "partial": {
+  "set_right": true,
+  "ours": 34,
+  "rom_kept": 222,
+  "cycles": 5768,
+  "bytes": 272,
+  "wrong": 0,
+  "tool_against_photo_wrong": 0
+ },
+ "ours": {
+  "glyphs": 8,
+  "rows_wrong": 0,
+  "wrong": 0
+ },
+ "char_bases": [
+  {
+   "d018": 16,
+   "base": 0,
+   "what": "zero page, stack, the screen at $0400"
+  },
+  {
+   "d018": 18,
+   "base": 2048,
+   "what": "the BASIC program"
+  },
+  {
+   "d018": 20,
+   "base": 4096,
+   "what": "the ROM's set 1 (an image, chapter 6)"
+  },
+  {
+   "d018": 22,
+   "base": 6144,
+   "what": "the ROM's set 2 (an image, chapter 6)"
+  },
+  {
+   "d018": 24,
+   "base": 8192,
+   "what": "free RAM"
+  },
+  {
+   "d018": 26,
+   "base": 10240,
+   "what": "free RAM"
+  },
+  {
+   "d018": 28,
+   "base": 12288,
+   "what": "free RAM"
+  },
+  {
+   "d018": 30,
+   "base": 14336,
+   "what": "free RAM"
+  }
+ ],
+ "rooms": {
+  "room": {
+   "cycles": 50882,
+   "frames": 2.5886243386243386,
+   "stolen": 2660,
+   "wrong": 0,
+   "draw_bytes": 49
+  },
+  "tile_bytes": 71,
+  "hall": {
+   "cycles": 49741,
+   "frames": 2.5305759055759056,
+   "stolen": 2574,
+   "wrong": 0,
+   "draw_bytes": 40
+  },
+  "block_bytes": 63,
+  "same_screen": true,
+  "same_photo": true,
+  "tiles": 13,
+  "blocks": 11,
+  "glyphs_used": 20,
+  "glyphs_ours": 19,
+  "glyph_cells": [
+   {
+    "code": 32,
+    "name": "space",
+    "cells": 468,
+    "tiles": [
+     "sky",
+     "stars",
+     "girder"
+    ]
+   },
+   {
+    "code": 64,
+    "name": "brick",
+    "cells": 192,
+    "tiles": [
+     "wall"
+    ]
+   },
+   {
+    "code": 65,
+    "name": "grass",
+    "cells": 20,
+    "tiles": [
+     "ground"
+    ]
+   },
+   {
+    "code": 66,
+    "name": "earth",
+    "cells": 60,
+    "tiles": [
+     "ground",
+     "earth"
+    ]
+   },
+   {
+    "code": 67,
+    "name": "surf",
+    "cells": 12,
+    "tiles": [
+     "water"
+    ]
+   },
+   {
+    "code": 68,
+    "name": "deep water",
+    "cells": 36,
+    "tiles": [
+     "water",
+     "deep"
+    ]
+   },
+   {
+    "code": 69,
+    "name": "fall",
+    "cells": 64,
+    "tiles": [
+     "fall"
+    ]
+   },
+   {
+    "code": 70,
+    "name": "belt",
+    "cells": 8,
+    "tiles": [
+     "belt"
+    ]
+   },
+   {
+    "code": 71,
+    "name": "rollers",
+    "cells": 8,
+    "tiles": [
+     "belt"
+    ]
+   },
+   {
+    "code": 72,
+    "name": "fire",
+    "cells": 8,
+    "tiles": [
+     "fire"
+    ]
+   },
+   {
+    "code": 73,
+    "name": "coals",
+    "cells": 8,
+    "tiles": [
+     "fire"
+    ]
+   },
+   {
+    "code": 74,
+    "name": "ladder, left",
+    "cells": 12,
+    "tiles": [
+     "ladder"
+    ]
+   },
+   {
+    "code": 75,
+    "name": "ladder, right",
+    "cells": 12,
+    "tiles": [
+     "ladder"
+    ]
+   },
+   {
+    "code": 76,
+    "name": "girder",
+    "cells": 28,
+    "tiles": [
+     "girder"
+    ]
+   },
+   {
+    "code": 77,
+    "name": "gem, top left",
+    "cells": 2,
+    "tiles": [
+     "gem"
+    ]
+   },
+   {
+    "code": 78,
+    "name": "gem, top right",
+    "cells": 2,
+    "tiles": [
+     "gem"
+    ]
+   },
+   {
+    "code": 79,
+    "name": "gem, bottom left",
+    "cells": 2,
+    "tiles": [
+     "gem"
+    ]
+   },
+   {
+    "code": 80,
+    "name": "gem, bottom right",
+    "cells": 2,
+    "tiles": [
+     "gem"
+    ]
+   },
+   {
+    "code": 81,
+    "name": "star",
+    "cells": 8,
+    "tiles": [
+     "stars"
+    ]
+   },
+   {
+    "code": 82,
+    "name": "twinkle",
+    "cells": 8,
+    "tiles": [
+     "stars"
+    ]
+   }
+  ],
+  "memory": {
+   "cells": {
+    "map": 1920,
+    "tables": 0,
+    "total": 1920
+   },
+   "tiles": {
+    "map": 240,
+    "tables": 104,
+    "total": 344
+   },
+   "blocks_of_tiles": {
+    "map": 60,
+    "tables": 148,
+    "total": 208
+   },
+   "blocks_of_cells": {
+    "map": 60,
+    "tables": 352,
+    "total": 412
+   }
+  }
+ },
+ "anim": {
+  "simulated_frames": 4,
+  "water": {
+   "min": 156,
+   "max": 159,
+   "runs": 36
+  },
+  "belt": {
+   "min": 145,
+   "max": 145,
+   "runs": 72
+  },
+  "fall": {
+   "min": 107,
+   "max": 107,
+   "runs": 144
+  },
+  "fire": {
+   "min": 154,
+   "max": 154,
+   "runs": 36
+  },
+  "step": {
+   "min": 150,
+   "max": 452,
+   "runs": 144,
+   "lines_max": 7.174603174603175
+  },
+  "cells": {
+   "water": 12,
+   "belt": 8,
+   "fall": 64,
+   "fire": 8
+  },
+  "cells_moving": 92,
+  "photos": {
+   "anim": {
+    "frame": 299,
+    "steps": 143,
+    "wrong": 0,
+    "border_pixels": 40448
+   },
+   "anim_later": {
+    "frame": 311,
+    "steps": 155,
+    "wrong": 0,
+    "border_pixels": 40448
+   },
+   "anim_debug": {
+    "frame": 299,
+    "steps": 143,
+    "wrong": 0,
+    "border_pixels": 93248
+   }
+  }
+ },
+ "mover": {
+  "simulated_frames": 4,
+  "pre": 7292,
+  "table_bytes": 128,
+  "a": {
+   "min": 482,
+   "max": 1306,
+   "runs": 146
+  },
+  "b": {
+   "min": 333,
+   "max": 376,
+   "runs": 146
+  },
+  "c": {
+   "min": 336,
+   "max": 462,
+   "runs": 146
+  },
+  "a_by_shift": {
+   "0": [
+    482,
+    525
+   ],
+   "1": [
+    586
+   ],
+   "2": [
+    706
+   ],
+   "3": [
+    826
+   ],
+   "4": [
+    946
+   ],
+   "5": [
+    1066
+   ],
+   "6": [
+    1186
+   ],
+   "7": [
+    1306
+   ]
+  },
+  "code_bytes": {
+   "a": 98,
+   "b": 63,
+   "c": 84
+  },
+  "photos": {
+   "mover": {
+    "frame": 299,
+    "steps": 145,
+    "wrong": 0,
+    "border_pixels": 40448,
+    "a_cell": 20,
+    "a_pixel": 0,
+    "c_row": 20,
+    "c_pixel": 0
+   },
+   "mover_later": {
+    "frame": 311,
+    "steps": 157,
+    "wrong": 0,
+    "border_pixels": 40448,
+    "a_cell": 21,
+    "a_pixel": 4,
+    "c_row": 2,
+    "c_pixel": 4
+   },
+   "mover_debug": {
+    "frame": 299,
+    "steps": 145,
+    "wrong": 0,
+    "border_pixels": 93248,
+    "a_cell": 20,
+    "a_pixel": 0,
+    "c_row": 20,
+    "c_pixel": 0
+   }
+  }
+ },
+ "broken": {
+  "copy": 3008476,
+  "first_irq": 3012898,
+  "cycles_to_irq": 4422,
+  "irq_started_after": 3012891,
+  "pc_interrupted": 2274,
+  "bytes_copied": 259,
+  "glyphs_whole": 32,
+  "glyphs_drawn": 32,
+  "glyphs_with_ink": 254,
+  "stops_at_ff48": 555,
+  "handler_min": 2232,
+  "handler_max": 2461,
+  "normal_min": 16400,
+  "normal_max": 16438,
+  "normal_runs": 58,
+  "a_x_y": [
+   0,
+   7,
+   3
+  ],
+  "same_registers_every_time": true,
+  "done_reached": false,
+  "photos_same": true,
+  "minute_frames": 3000,
+  "irqs_in_last_frame": 8,
+  "wrong": 0
+ }
+}

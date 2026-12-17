@@ -1,0 +1,3434 @@
+Opening monitor command playback file: /tmp/tmpvrp2l6xo/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /usr/local/bin/x64sc -default -seed 1 -model c64c +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 5621616 -exitscreenshot /home/user/vic2/repo/ch37/shots/lightpen8565.png -moncommands /tmp/tmpvrp2l6xo/mon.txt -autostart /home/user/vic2/repo/ch37/lightpen.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-4d8gaqhb/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS8565" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-4d8gaqhb/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch37/lightpen.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch37/lightpen.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch37/lightpen.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch37/lightpen.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch37/lightpen.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch37/lightpen.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 11a9 if @ram:$02 < $81
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$11a9
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 1 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 1 "bank ram"
+Monitor: Setting checkpoint 1 command to: bank ram
+
+Monitor playback command: break exec 11aa if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 2  C:$11aa
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 2 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 2 "save \"/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin\" 0 0000 bfff"
+Monitor: Setting checkpoint 2 command to: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+
+Monitor playback command: break exec 11ab if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 3  C:$11ab
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 3 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 3 "bank io"
+Monitor: Setting checkpoint 3 command to: bank io
+
+Monitor playback command: break exec 11ac if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 4  C:$11ac
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 4 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 4 "save \"/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin\" 0 d000 dbff"
+Monitor: Setting checkpoint 4 command to: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+
+Monitor playback command: watch store dc01 dc01 if @ram:$02 >= $40
+Monitor: WATCH: 
+Monitor: 5  C:$dc01
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 5 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $40
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+VSync: Sync reset
+Unit 8: RESET.
+AUTOSTART: Injecting program data at $0801 (size $0f2f)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Closed monitor command playback file: /tmp/tmpvrp2l6xo/mon.txt
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  38/$26
+.C:11a9  EA          NOP            - A:FF X:00 Y:65 SP:f3 ..-..I.C    3092456
+Executing: bank ram
+#2 (Stop on  exec 11aa)  102/$066,  40/$28
+.C:11aa  EA          NOP            - A:FF X:00 Y:65 SP:f3 ..-..I.C    3092458
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  42/$2a
+.C:11ab  EA          NOP            - A:FF X:00 Y:65 SP:f3 ..-..I.C    3092460
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  44/$2c
+.C:11ac  EA          NOP            - A:FF X:00 Y:65 SP:f3 ..-..I.C    3092462
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  39/$27
+.C:11a9  EA          NOP            - A:FF X:01 Y:65 SP:f3 ..-..I.C    3112113
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  41/$29
+.C:11aa  EA          NOP            - A:FF X:01 Y:65 SP:f3 ..-..I.C    3112115
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  43/$2b
+.C:11ab  EA          NOP            - A:FF X:01 Y:65 SP:f3 ..-..I.C    3112117
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  45/$2d
+.C:11ac  EA          NOP            - A:FF X:01 Y:65 SP:f3 ..-..I.C    3112119
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  40/$28
+.C:11a9  EA          NOP            - A:FF X:02 Y:65 SP:f3 ..-..I.C    3131770
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  42/$2a
+.C:11aa  EA          NOP            - A:FF X:02 Y:65 SP:f3 ..-..I.C    3131772
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  44/$2c
+.C:11ab  EA          NOP            - A:FF X:02 Y:65 SP:f3 ..-..I.C    3131774
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  46/$2e
+.C:11ac  EA          NOP            - A:FF X:02 Y:65 SP:f3 ..-..I.C    3131776
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  41/$29
+.C:11a9  EA          NOP            - A:FF X:03 Y:65 SP:f3 ..-..I.C    3151427
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  43/$2b
+.C:11aa  EA          NOP            - A:FF X:03 Y:65 SP:f3 ..-..I.C    3151429
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  45/$2d
+.C:11ab  EA          NOP            - A:FF X:03 Y:65 SP:f3 ..-..I.C    3151431
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  47/$2f
+.C:11ac  EA          NOP            - A:FF X:03 Y:65 SP:f3 ..-..I.C    3151433
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  42/$2a
+.C:11a9  EA          NOP            - A:FF X:04 Y:65 SP:f3 ..-..I.C    3171084
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  44/$2c
+.C:11aa  EA          NOP            - A:FF X:04 Y:65 SP:f3 ..-..I.C    3171086
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  46/$2e
+.C:11ab  EA          NOP            - A:FF X:04 Y:65 SP:f3 ..-..I.C    3171088
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  48/$30
+.C:11ac  EA          NOP            - A:FF X:04 Y:65 SP:f3 ..-..I.C    3171090
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  43/$2b
+.C:11a9  EA          NOP            - A:FF X:05 Y:65 SP:f3 ..-..I.C    3190741
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  45/$2d
+.C:11aa  EA          NOP            - A:FF X:05 Y:65 SP:f3 ..-..I.C    3190743
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  47/$2f
+.C:11ab  EA          NOP            - A:FF X:05 Y:65 SP:f3 ..-..I.C    3190745
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  49/$31
+.C:11ac  EA          NOP            - A:FF X:05 Y:65 SP:f3 ..-..I.C    3190747
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  44/$2c
+.C:11a9  EA          NOP            - A:FF X:06 Y:65 SP:f3 ..-..I.C    3210398
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  46/$2e
+.C:11aa  EA          NOP            - A:FF X:06 Y:65 SP:f3 ..-..I.C    3210400
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  48/$30
+.C:11ab  EA          NOP            - A:FF X:06 Y:65 SP:f3 ..-..I.C    3210402
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  50/$32
+.C:11ac  EA          NOP            - A:FF X:06 Y:65 SP:f3 ..-..I.C    3210404
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  45/$2d
+.C:11a9  EA          NOP            - A:FF X:07 Y:65 SP:f3 ..-..I.C    3230055
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  47/$2f
+.C:11aa  EA          NOP            - A:FF X:07 Y:65 SP:f3 ..-..I.C    3230057
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  49/$31
+.C:11ab  EA          NOP            - A:FF X:07 Y:65 SP:f3 ..-..I.C    3230059
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  51/$33
+.C:11ac  EA          NOP            - A:FF X:07 Y:65 SP:f3 ..-..I.C    3230061
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  46/$2e
+.C:11a9  EA          NOP            - A:FF X:08 Y:65 SP:f3 ..-..I.C    3249712
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  48/$30
+.C:11aa  EA          NOP            - A:FF X:08 Y:65 SP:f3 ..-..I.C    3249714
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  50/$32
+.C:11ab  EA          NOP            - A:FF X:08 Y:65 SP:f3 ..-..I.C    3249716
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  52/$34
+.C:11ac  EA          NOP            - A:FF X:08 Y:65 SP:f3 ..-..I.C    3249718
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  47/$2f
+.C:11a9  EA          NOP            - A:FF X:09 Y:65 SP:f3 ..-..I.C    3269369
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  49/$31
+.C:11aa  EA          NOP            - A:FF X:09 Y:65 SP:f3 ..-..I.C    3269371
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  51/$33
+.C:11ab  EA          NOP            - A:FF X:09 Y:65 SP:f3 ..-..I.C    3269373
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  53/$35
+.C:11ac  EA          NOP            - A:FF X:09 Y:65 SP:f3 ..-..I.C    3269375
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  48/$30
+.C:11a9  EA          NOP            - A:FF X:0A Y:65 SP:f3 ..-..I.C    3289026
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  50/$32
+.C:11aa  EA          NOP            - A:FF X:0A Y:65 SP:f3 ..-..I.C    3289028
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  52/$34
+.C:11ab  EA          NOP            - A:FF X:0A Y:65 SP:f3 ..-..I.C    3289030
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  54/$36
+.C:11ac  EA          NOP            - A:FF X:0A Y:65 SP:f3 ..-..I.C    3289032
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  49/$31
+.C:11a9  EA          NOP            - A:FF X:0B Y:65 SP:f3 ..-..I.C    3308683
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  51/$33
+.C:11aa  EA          NOP            - A:FF X:0B Y:65 SP:f3 ..-..I.C    3308685
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  53/$35
+.C:11ab  EA          NOP            - A:FF X:0B Y:65 SP:f3 ..-..I.C    3308687
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  55/$37
+.C:11ac  EA          NOP            - A:FF X:0B Y:65 SP:f3 ..-..I.C    3308689
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  50/$32
+.C:11a9  EA          NOP            - A:FF X:0C Y:65 SP:f3 ..-..I.C    3328340
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  52/$34
+.C:11aa  EA          NOP            - A:FF X:0C Y:65 SP:f3 ..-..I.C    3328342
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  54/$36
+.C:11ab  EA          NOP            - A:FF X:0C Y:65 SP:f3 ..-..I.C    3328344
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  56/$38
+.C:11ac  EA          NOP            - A:FF X:0C Y:65 SP:f3 ..-..I.C    3328346
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  51/$33
+.C:11a9  EA          NOP            - A:FF X:0D Y:65 SP:f3 ..-..I.C    3347997
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  53/$35
+.C:11aa  EA          NOP            - A:FF X:0D Y:65 SP:f3 ..-..I.C    3347999
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  55/$37
+.C:11ab  EA          NOP            - A:FF X:0D Y:65 SP:f3 ..-..I.C    3348001
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  57/$39
+.C:11ac  EA          NOP            - A:FF X:0D Y:65 SP:f3 ..-..I.C    3348003
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  52/$34
+.C:11a9  EA          NOP            - A:FF X:0E Y:65 SP:f3 ..-..I.C    3367654
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  54/$36
+.C:11aa  EA          NOP            - A:FF X:0E Y:65 SP:f3 ..-..I.C    3367656
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  56/$38
+.C:11ab  EA          NOP            - A:FF X:0E Y:65 SP:f3 ..-..I.C    3367658
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  58/$3a
+.C:11ac  EA          NOP            - A:FF X:0E Y:65 SP:f3 ..-..I.C    3367660
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  53/$35
+.C:11a9  EA          NOP            - A:FF X:0F Y:65 SP:f3 ..-..I.C    3387311
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  55/$37
+.C:11aa  EA          NOP            - A:FF X:0F Y:65 SP:f3 ..-..I.C    3387313
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  57/$39
+.C:11ab  EA          NOP            - A:FF X:0F Y:65 SP:f3 ..-..I.C    3387315
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  59/$3b
+.C:11ac  EA          NOP            - A:FF X:0F Y:65 SP:f3 ..-..I.C    3387317
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  54/$36
+.C:11a9  EA          NOP            - A:FF X:10 Y:65 SP:f3 ..-..I.C    3406968
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  56/$38
+.C:11aa  EA          NOP            - A:FF X:10 Y:65 SP:f3 ..-..I.C    3406970
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  58/$3a
+.C:11ab  EA          NOP            - A:FF X:10 Y:65 SP:f3 ..-..I.C    3406972
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  60/$3c
+.C:11ac  EA          NOP            - A:FF X:10 Y:65 SP:f3 ..-..I.C    3406974
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  55/$37
+.C:11a9  EA          NOP            - A:FF X:11 Y:65 SP:f3 ..-..I.C    3426625
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  57/$39
+.C:11aa  EA          NOP            - A:FF X:11 Y:65 SP:f3 ..-..I.C    3426627
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  59/$3b
+.C:11ab  EA          NOP            - A:FF X:11 Y:65 SP:f3 ..-..I.C    3426629
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  61/$3d
+.C:11ac  EA          NOP            - A:FF X:11 Y:65 SP:f3 ..-..I.C    3426631
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  56/$38
+.C:11a9  EA          NOP            - A:FF X:12 Y:65 SP:f3 ..-..I.C    3446282
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  58/$3a
+.C:11aa  EA          NOP            - A:FF X:12 Y:65 SP:f3 ..-..I.C    3446284
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  60/$3c
+.C:11ab  EA          NOP            - A:FF X:12 Y:65 SP:f3 ..-..I.C    3446286
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  62/$3e
+.C:11ac  EA          NOP            - A:FF X:12 Y:65 SP:f3 ..-..I.C    3446288
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  57/$39
+.C:11a9  EA          NOP            - A:FF X:13 Y:65 SP:f3 ..-..I.C    3465939
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  59/$3b
+.C:11aa  EA          NOP            - A:FF X:13 Y:65 SP:f3 ..-..I.C    3465941
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  61/$3d
+.C:11ab  EA          NOP            - A:FF X:13 Y:65 SP:f3 ..-..I.C    3465943
+Executing: bank io
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   0/$00
+.C:11ac  EA          NOP            - A:FF X:13 Y:65 SP:f3 ..-..I.C    3465945
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  58/$3a
+.C:11a9  EA          NOP            - A:FF X:14 Y:65 SP:f3 ..-..I.C    3485596
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  60/$3c
+.C:11aa  EA          NOP            - A:FF X:14 Y:65 SP:f3 ..-..I.C    3485598
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  62/$3e
+.C:11ab  EA          NOP            - A:FF X:14 Y:65 SP:f3 ..-..I.C    3485600
+Executing: bank io
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   1/$01
+.C:11ac  EA          NOP            - A:FF X:14 Y:65 SP:f3 ..-..I.C    3485602
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  59/$3b
+.C:11a9  EA          NOP            - A:FF X:15 Y:65 SP:f3 ..-..I.C    3505253
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  61/$3d
+.C:11aa  EA          NOP            - A:FF X:15 Y:65 SP:f3 ..-..I.C    3505255
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   0/$00
+.C:11ab  EA          NOP            - A:FF X:15 Y:65 SP:f3 ..-..I.C    3505257
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   2/$02
+.C:11ac  EA          NOP            - A:FF X:15 Y:65 SP:f3 ..-..I.C    3505259
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  60/$3c
+.C:11a9  EA          NOP            - A:FF X:16 Y:65 SP:f3 ..-..I.C    3524910
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  62/$3e
+.C:11aa  EA          NOP            - A:FF X:16 Y:65 SP:f3 ..-..I.C    3524912
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   1/$01
+.C:11ab  EA          NOP            - A:FF X:16 Y:65 SP:f3 ..-..I.C    3524914
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   3/$03
+.C:11ac  EA          NOP            - A:FF X:16 Y:65 SP:f3 ..-..I.C    3524916
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  61/$3d
+.C:11a9  EA          NOP            - A:FF X:17 Y:65 SP:f3 ..-..I.C    3544567
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   0/$00
+.C:11aa  EA          NOP            - A:FF X:17 Y:65 SP:f3 ..-..I.C    3544569
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   2/$02
+.C:11ab  EA          NOP            - A:FF X:17 Y:65 SP:f3 ..-..I.C    3544571
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   4/$04
+.C:11ac  EA          NOP            - A:FF X:17 Y:65 SP:f3 ..-..I.C    3544573
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  62/$3e
+.C:11a9  EA          NOP            - A:FF X:18 Y:65 SP:f3 ..-..I.C    3564224
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   1/$01
+.C:11aa  EA          NOP            - A:FF X:18 Y:65 SP:f3 ..-..I.C    3564226
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   3/$03
+.C:11ab  EA          NOP            - A:FF X:18 Y:65 SP:f3 ..-..I.C    3564228
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   5/$05
+.C:11ac  EA          NOP            - A:FF X:18 Y:65 SP:f3 ..-..I.C    3564230
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   0/$00
+.C:11a9  EA          NOP            - A:FF X:19 Y:65 SP:f3 ..-..I.C    3583881
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   2/$02
+.C:11aa  EA          NOP            - A:FF X:19 Y:65 SP:f3 ..-..I.C    3583883
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   4/$04
+.C:11ab  EA          NOP            - A:FF X:19 Y:65 SP:f3 ..-..I.C    3583885
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   6/$06
+.C:11ac  EA          NOP            - A:FF X:19 Y:65 SP:f3 ..-..I.C    3583887
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   1/$01
+.C:11a9  EA          NOP            - A:FF X:1A Y:65 SP:f3 ..-..I.C    3603538
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   3/$03
+.C:11aa  EA          NOP            - A:FF X:1A Y:65 SP:f3 ..-..I.C    3603540
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   5/$05
+.C:11ab  EA          NOP            - A:FF X:1A Y:65 SP:f3 ..-..I.C    3603542
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   7/$07
+.C:11ac  EA          NOP            - A:FF X:1A Y:65 SP:f3 ..-..I.C    3603544
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   2/$02
+.C:11a9  EA          NOP            - A:FF X:1B Y:65 SP:f3 ..-..I.C    3623195
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   4/$04
+.C:11aa  EA          NOP            - A:FF X:1B Y:65 SP:f3 ..-..I.C    3623197
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   6/$06
+.C:11ab  EA          NOP            - A:FF X:1B Y:65 SP:f3 ..-..I.C    3623199
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   8/$08
+.C:11ac  EA          NOP            - A:FF X:1B Y:65 SP:f3 ..-..I.C    3623201
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   3/$03
+.C:11a9  EA          NOP            - A:FF X:1C Y:65 SP:f3 ..-..I.C    3642852
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   5/$05
+.C:11aa  EA          NOP            - A:FF X:1C Y:65 SP:f3 ..-..I.C    3642854
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   7/$07
+.C:11ab  EA          NOP            - A:FF X:1C Y:65 SP:f3 ..-..I.C    3642856
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   9/$09
+.C:11ac  EA          NOP            - A:FF X:1C Y:65 SP:f3 ..-..I.C    3642858
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   4/$04
+.C:11a9  EA          NOP            - A:FF X:1D Y:65 SP:f3 ..-..I.C    3662509
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   6/$06
+.C:11aa  EA          NOP            - A:FF X:1D Y:65 SP:f3 ..-..I.C    3662511
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   8/$08
+.C:11ab  EA          NOP            - A:FF X:1D Y:65 SP:f3 ..-..I.C    3662513
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  10/$0a
+.C:11ac  EA          NOP            - A:FF X:1D Y:65 SP:f3 ..-..I.C    3662515
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   5/$05
+.C:11a9  EA          NOP            - A:FF X:1E Y:65 SP:f3 ..-..I.C    3682166
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   7/$07
+.C:11aa  EA          NOP            - A:FF X:1E Y:65 SP:f3 ..-..I.C    3682168
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   9/$09
+.C:11ab  EA          NOP            - A:FF X:1E Y:65 SP:f3 ..-..I.C    3682170
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  11/$0b
+.C:11ac  EA          NOP            - A:FF X:1E Y:65 SP:f3 ..-..I.C    3682172
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   6/$06
+.C:11a9  EA          NOP            - A:FF X:1F Y:66 SP:f3 ..-..I.C    3701823
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   8/$08
+.C:11aa  EA          NOP            - A:FF X:1F Y:66 SP:f3 ..-..I.C    3701825
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  10/$0a
+.C:11ab  EA          NOP            - A:FF X:1F Y:66 SP:f3 ..-..I.C    3701827
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  12/$0c
+.C:11ac  EA          NOP            - A:FF X:1F Y:66 SP:f3 ..-..I.C    3701829
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   7/$07
+.C:11a9  EA          NOP            - A:FF X:20 Y:66 SP:f3 ..-..I.C    3721480
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   9/$09
+.C:11aa  EA          NOP            - A:FF X:20 Y:66 SP:f3 ..-..I.C    3721482
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  11/$0b
+.C:11ab  EA          NOP            - A:FF X:20 Y:66 SP:f3 ..-..I.C    3721484
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  13/$0d
+.C:11ac  EA          NOP            - A:FF X:20 Y:66 SP:f3 ..-..I.C    3721486
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   8/$08
+.C:11a9  EA          NOP            - A:FF X:21 Y:66 SP:f3 ..-..I.C    3741137
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  10/$0a
+.C:11aa  EA          NOP            - A:FF X:21 Y:66 SP:f3 ..-..I.C    3741139
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  12/$0c
+.C:11ab  EA          NOP            - A:FF X:21 Y:66 SP:f3 ..-..I.C    3741141
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  14/$0e
+.C:11ac  EA          NOP            - A:FF X:21 Y:66 SP:f3 ..-..I.C    3741143
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   9/$09
+.C:11a9  EA          NOP            - A:FF X:22 Y:66 SP:f3 ..-..I.C    3760794
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  11/$0b
+.C:11aa  EA          NOP            - A:FF X:22 Y:66 SP:f3 ..-..I.C    3760796
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  13/$0d
+.C:11ab  EA          NOP            - A:FF X:22 Y:66 SP:f3 ..-..I.C    3760798
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  15/$0f
+.C:11ac  EA          NOP            - A:FF X:22 Y:66 SP:f3 ..-..I.C    3760800
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  10/$0a
+.C:11a9  EA          NOP            - A:FF X:23 Y:66 SP:f3 ..-..I.C    3780451
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  12/$0c
+.C:11aa  EA          NOP            - A:FF X:23 Y:66 SP:f3 ..-..I.C    3780453
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  14/$0e
+.C:11ab  EA          NOP            - A:FF X:23 Y:66 SP:f3 ..-..I.C    3780455
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  16/$10
+.C:11ac  EA          NOP            - A:FF X:23 Y:66 SP:f3 ..-..I.C    3780457
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  11/$0b
+.C:11a9  EA          NOP            - A:FF X:24 Y:66 SP:f3 ..-..I.C    3800108
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  13/$0d
+.C:11aa  EA          NOP            - A:FF X:24 Y:66 SP:f3 ..-..I.C    3800110
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  15/$0f
+.C:11ab  EA          NOP            - A:FF X:24 Y:66 SP:f3 ..-..I.C    3800112
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  17/$11
+.C:11ac  EA          NOP            - A:FF X:24 Y:66 SP:f3 ..-..I.C    3800114
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  12/$0c
+.C:11a9  EA          NOP            - A:FF X:25 Y:66 SP:f3 ..-..I.C    3819765
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  14/$0e
+.C:11aa  EA          NOP            - A:FF X:25 Y:66 SP:f3 ..-..I.C    3819767
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  16/$10
+.C:11ab  EA          NOP            - A:FF X:25 Y:66 SP:f3 ..-..I.C    3819769
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  18/$12
+.C:11ac  EA          NOP            - A:FF X:25 Y:66 SP:f3 ..-..I.C    3819771
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  13/$0d
+.C:11a9  EA          NOP            - A:FF X:26 Y:66 SP:f3 ..-..I.C    3839422
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  15/$0f
+.C:11aa  EA          NOP            - A:FF X:26 Y:66 SP:f3 ..-..I.C    3839424
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  17/$11
+.C:11ab  EA          NOP            - A:FF X:26 Y:66 SP:f3 ..-..I.C    3839426
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  19/$13
+.C:11ac  EA          NOP            - A:FF X:26 Y:66 SP:f3 ..-..I.C    3839428
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  14/$0e
+.C:11a9  EA          NOP            - A:FF X:27 Y:66 SP:f3 ..-..I.C    3859079
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  16/$10
+.C:11aa  EA          NOP            - A:FF X:27 Y:66 SP:f3 ..-..I.C    3859081
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  18/$12
+.C:11ab  EA          NOP            - A:FF X:27 Y:66 SP:f3 ..-..I.C    3859083
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  20/$14
+.C:11ac  EA          NOP            - A:FF X:27 Y:66 SP:f3 ..-..I.C    3859085
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  15/$0f
+.C:11a9  EA          NOP            - A:FF X:28 Y:66 SP:f3 ..-..I.C    3878736
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  17/$11
+.C:11aa  EA          NOP            - A:FF X:28 Y:66 SP:f3 ..-..I.C    3878738
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  19/$13
+.C:11ab  EA          NOP            - A:FF X:28 Y:66 SP:f3 ..-..I.C    3878740
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  21/$15
+.C:11ac  EA          NOP            - A:FF X:28 Y:66 SP:f3 ..-..I.C    3878742
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  16/$10
+.C:11a9  EA          NOP            - A:FF X:29 Y:66 SP:f3 ..-..I.C    3898393
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  18/$12
+.C:11aa  EA          NOP            - A:FF X:29 Y:66 SP:f3 ..-..I.C    3898395
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  20/$14
+.C:11ab  EA          NOP            - A:FF X:29 Y:66 SP:f3 ..-..I.C    3898397
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  22/$16
+.C:11ac  EA          NOP            - A:FF X:29 Y:66 SP:f3 ..-..I.C    3898399
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  17/$11
+.C:11a9  EA          NOP            - A:FF X:2A Y:66 SP:f3 ..-..I.C    3918050
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  19/$13
+.C:11aa  EA          NOP            - A:FF X:2A Y:66 SP:f3 ..-..I.C    3918052
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  21/$15
+.C:11ab  EA          NOP            - A:FF X:2A Y:66 SP:f3 ..-..I.C    3918054
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  23/$17
+.C:11ac  EA          NOP            - A:FF X:2A Y:66 SP:f3 ..-..I.C    3918056
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  18/$12
+.C:11a9  EA          NOP            - A:FF X:2B Y:66 SP:f3 ..-..I.C    3937707
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  20/$14
+.C:11aa  EA          NOP            - A:FF X:2B Y:66 SP:f3 ..-..I.C    3937709
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  22/$16
+.C:11ab  EA          NOP            - A:FF X:2B Y:66 SP:f3 ..-..I.C    3937711
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  24/$18
+.C:11ac  EA          NOP            - A:FF X:2B Y:66 SP:f3 ..-..I.C    3937713
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  19/$13
+.C:11a9  EA          NOP            - A:FF X:2C Y:66 SP:f3 ..-..I.C    3957364
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  21/$15
+.C:11aa  EA          NOP            - A:FF X:2C Y:66 SP:f3 ..-..I.C    3957366
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  23/$17
+.C:11ab  EA          NOP            - A:FF X:2C Y:66 SP:f3 ..-..I.C    3957368
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  25/$19
+.C:11ac  EA          NOP            - A:FF X:2C Y:66 SP:f3 ..-..I.C    3957370
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  20/$14
+.C:11a9  EA          NOP            - A:FF X:2D Y:66 SP:f3 ..-..I.C    3977021
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  22/$16
+.C:11aa  EA          NOP            - A:FF X:2D Y:66 SP:f3 ..-..I.C    3977023
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  24/$18
+.C:11ab  EA          NOP            - A:FF X:2D Y:66 SP:f3 ..-..I.C    3977025
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  26/$1a
+.C:11ac  EA          NOP            - A:FF X:2D Y:66 SP:f3 ..-..I.C    3977027
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  21/$15
+.C:11a9  EA          NOP            - A:FF X:2E Y:66 SP:f3 ..-..I.C    3996678
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  23/$17
+.C:11aa  EA          NOP            - A:FF X:2E Y:66 SP:f3 ..-..I.C    3996680
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  25/$19
+.C:11ab  EA          NOP            - A:FF X:2E Y:66 SP:f3 ..-..I.C    3996682
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  27/$1b
+.C:11ac  EA          NOP            - A:FF X:2E Y:66 SP:f3 ..-..I.C    3996684
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  22/$16
+.C:11a9  EA          NOP            - A:FF X:2F Y:66 SP:f3 ..-..I.C    4016335
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  24/$18
+.C:11aa  EA          NOP            - A:FF X:2F Y:66 SP:f3 ..-..I.C    4016337
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  26/$1a
+.C:11ab  EA          NOP            - A:FF X:2F Y:66 SP:f3 ..-..I.C    4016339
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  28/$1c
+.C:11ac  EA          NOP            - A:FF X:2F Y:66 SP:f3 ..-..I.C    4016341
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  23/$17
+.C:11a9  EA          NOP            - A:FF X:30 Y:66 SP:f3 ..-..I.C    4035992
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  25/$19
+.C:11aa  EA          NOP            - A:FF X:30 Y:66 SP:f3 ..-..I.C    4035994
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  27/$1b
+.C:11ab  EA          NOP            - A:FF X:30 Y:66 SP:f3 ..-..I.C    4035996
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  29/$1d
+.C:11ac  EA          NOP            - A:FF X:30 Y:66 SP:f3 ..-..I.C    4035998
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  24/$18
+.C:11a9  EA          NOP            - A:FF X:31 Y:66 SP:f3 ..-..I.C    4055649
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  26/$1a
+.C:11aa  EA          NOP            - A:FF X:31 Y:66 SP:f3 ..-..I.C    4055651
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  28/$1c
+.C:11ab  EA          NOP            - A:FF X:31 Y:66 SP:f3 ..-..I.C    4055653
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  30/$1e
+.C:11ac  EA          NOP            - A:FF X:31 Y:66 SP:f3 ..-..I.C    4055655
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  25/$19
+.C:11a9  EA          NOP            - A:FF X:32 Y:66 SP:f3 ..-..I.C    4075306
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  27/$1b
+.C:11aa  EA          NOP            - A:FF X:32 Y:66 SP:f3 ..-..I.C    4075308
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  29/$1d
+.C:11ab  EA          NOP            - A:FF X:32 Y:66 SP:f3 ..-..I.C    4075310
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  31/$1f
+.C:11ac  EA          NOP            - A:FF X:32 Y:66 SP:f3 ..-..I.C    4075312
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  26/$1a
+.C:11a9  EA          NOP            - A:FF X:33 Y:66 SP:f3 ..-..I.C    4094963
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  28/$1c
+.C:11aa  EA          NOP            - A:FF X:33 Y:66 SP:f3 ..-..I.C    4094965
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  30/$1e
+.C:11ab  EA          NOP            - A:FF X:33 Y:66 SP:f3 ..-..I.C    4094967
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  32/$20
+.C:11ac  EA          NOP            - A:FF X:33 Y:66 SP:f3 ..-..I.C    4094969
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  27/$1b
+.C:11a9  EA          NOP            - A:FF X:34 Y:66 SP:f3 ..-..I.C    4114620
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  29/$1d
+.C:11aa  EA          NOP            - A:FF X:34 Y:66 SP:f3 ..-..I.C    4114622
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  31/$1f
+.C:11ab  EA          NOP            - A:FF X:34 Y:66 SP:f3 ..-..I.C    4114624
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  33/$21
+.C:11ac  EA          NOP            - A:FF X:34 Y:66 SP:f3 ..-..I.C    4114626
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  28/$1c
+.C:11a9  EA          NOP            - A:FF X:35 Y:66 SP:f3 ..-..I.C    4134277
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  30/$1e
+.C:11aa  EA          NOP            - A:FF X:35 Y:66 SP:f3 ..-..I.C    4134279
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  32/$20
+.C:11ab  EA          NOP            - A:FF X:35 Y:66 SP:f3 ..-..I.C    4134281
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  34/$22
+.C:11ac  EA          NOP            - A:FF X:35 Y:66 SP:f3 ..-..I.C    4134283
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  29/$1d
+.C:11a9  EA          NOP            - A:FF X:36 Y:66 SP:f3 ..-..I.C    4153934
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  31/$1f
+.C:11aa  EA          NOP            - A:FF X:36 Y:66 SP:f3 ..-..I.C    4153936
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  33/$21
+.C:11ab  EA          NOP            - A:FF X:36 Y:66 SP:f3 ..-..I.C    4153938
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  35/$23
+.C:11ac  EA          NOP            - A:FF X:36 Y:66 SP:f3 ..-..I.C    4153940
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  30/$1e
+.C:11a9  EA          NOP            - A:FF X:37 Y:66 SP:f3 ..-..I.C    4173591
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  32/$20
+.C:11aa  EA          NOP            - A:FF X:37 Y:66 SP:f3 ..-..I.C    4173593
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  34/$22
+.C:11ab  EA          NOP            - A:FF X:37 Y:66 SP:f3 ..-..I.C    4173595
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  36/$24
+.C:11ac  EA          NOP            - A:FF X:37 Y:66 SP:f3 ..-..I.C    4173597
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  31/$1f
+.C:11a9  EA          NOP            - A:FF X:38 Y:66 SP:f3 ..-..I.C    4193248
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  33/$21
+.C:11aa  EA          NOP            - A:FF X:38 Y:66 SP:f3 ..-..I.C    4193250
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  35/$23
+.C:11ab  EA          NOP            - A:FF X:38 Y:66 SP:f3 ..-..I.C    4193252
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  37/$25
+.C:11ac  EA          NOP            - A:FF X:38 Y:66 SP:f3 ..-..I.C    4193254
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  32/$20
+.C:11a9  EA          NOP            - A:FF X:39 Y:66 SP:f3 ..-..I.C    4212905
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  34/$22
+.C:11aa  EA          NOP            - A:FF X:39 Y:66 SP:f3 ..-..I.C    4212907
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  36/$24
+.C:11ab  EA          NOP            - A:FF X:39 Y:66 SP:f3 ..-..I.C    4212909
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  38/$26
+.C:11ac  EA          NOP            - A:FF X:39 Y:66 SP:f3 ..-..I.C    4212911
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  33/$21
+.C:11a9  EA          NOP            - A:FF X:3A Y:66 SP:f3 ..-..I.C    4232562
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  35/$23
+.C:11aa  EA          NOP            - A:FF X:3A Y:66 SP:f3 ..-..I.C    4232564
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  37/$25
+.C:11ab  EA          NOP            - A:FF X:3A Y:66 SP:f3 ..-..I.C    4232566
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  39/$27
+.C:11ac  EA          NOP            - A:FF X:3A Y:66 SP:f3 ..-..I.C    4232568
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  34/$22
+.C:11a9  EA          NOP            - A:FF X:3B Y:66 SP:f3 ..-..I.C    4252219
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  36/$24
+.C:11aa  EA          NOP            - A:FF X:3B Y:66 SP:f3 ..-..I.C    4252221
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  38/$26
+.C:11ab  EA          NOP            - A:FF X:3B Y:66 SP:f3 ..-..I.C    4252223
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  40/$28
+.C:11ac  EA          NOP            - A:FF X:3B Y:66 SP:f3 ..-..I.C    4252225
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  35/$23
+.C:11a9  EA          NOP            - A:FF X:3C Y:66 SP:f3 ..-..I.C    4271876
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  37/$25
+.C:11aa  EA          NOP            - A:FF X:3C Y:66 SP:f3 ..-..I.C    4271878
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  39/$27
+.C:11ab  EA          NOP            - A:FF X:3C Y:66 SP:f3 ..-..I.C    4271880
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  41/$29
+.C:11ac  EA          NOP            - A:FF X:3C Y:66 SP:f3 ..-..I.C    4271882
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  36/$24
+.C:11a9  EA          NOP            - A:FF X:3D Y:66 SP:f3 ..-..I.C    4291533
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  38/$26
+.C:11aa  EA          NOP            - A:FF X:3D Y:66 SP:f3 ..-..I.C    4291535
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  40/$28
+.C:11ab  EA          NOP            - A:FF X:3D Y:66 SP:f3 ..-..I.C    4291537
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  42/$2a
+.C:11ac  EA          NOP            - A:FF X:3D Y:66 SP:f3 ..-..I.C    4291539
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  37/$25
+.C:11a9  EA          NOP            - A:FF X:3E Y:66 SP:f3 ..-..I.C    4311190
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  39/$27
+.C:11aa  EA          NOP            - A:FF X:3E Y:66 SP:f3 ..-..I.C    4311192
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  41/$29
+.C:11ab  EA          NOP            - A:FF X:3E Y:66 SP:f3 ..-..I.C    4311194
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  43/$2b
+.C:11ac  EA          NOP            - A:FF X:3E Y:66 SP:f3 ..-..I.C    4311196
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  38/$26
+.C:11a9  EA          NOP            - A:FF X:3F Y:66 SP:f3 ..-..I.C    4330847
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  40/$28
+.C:11aa  EA          NOP            - A:FF X:3F Y:66 SP:f3 ..-..I.C    4330849
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  42/$2a
+.C:11ab  EA          NOP            - A:FF X:3F Y:66 SP:f3 ..-..I.C    4330851
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  44/$2c
+.C:11ac  EA          NOP            - A:FF X:3F Y:66 SP:f3 ..-..I.C    4330853
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  32/$20
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:40 Y:00 SP:f3 ..-..I.C    4350371
+
+Monitor: #5 (Stop on store dc01)  101/$065,  49/$31
+.C:1186  8E 01 DC    STX $DC01      - A:4D X:FF Y:65 SP:f3 N.-..I.C    4350388
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  18/$12
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:00 Y:65 SP:f3 N.-..I.C    4350420
+
+Monitor: #5 (Stop on store dc01)  102/$066,  33/$21
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:00 Y:65 SP:f3 N.-..I.C    4350435
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  38/$26
+.C:11a9  EA          NOP            - A:FF X:00 Y:65 SP:f3 ..-..I.C    4350440
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  40/$28
+.C:11aa  EA          NOP            - A:FF X:00 Y:65 SP:f3 ..-..I.C    4350442
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  42/$2a
+.C:11ab  EA          NOP            - A:FF X:00 Y:65 SP:f3 ..-..I.C    4350444
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  44/$2c
+.C:11ac  EA          NOP            - A:FF X:00 Y:65 SP:f3 ..-..I.C    4350446
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  33/$21
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:41 Y:00 SP:f3 ..-..I.C    4370028
+
+Monitor: #5 (Stop on store dc01)  101/$065,  50/$32
+.C:1186  8E 01 DC    STX $DC01      - A:51 X:FF Y:65 SP:f3 N.-..I.C    4370045
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  19/$13
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:01 Y:65 SP:f3 N.-..I.C    4370077
+
+Monitor: #5 (Stop on store dc01)  102/$066,  34/$22
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:01 Y:65 SP:f3 N.-..I.C    4370092
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  39/$27
+.C:11a9  EA          NOP            - A:FF X:01 Y:65 SP:f3 ..-..I.C    4370097
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  41/$29
+.C:11aa  EA          NOP            - A:FF X:01 Y:65 SP:f3 ..-..I.C    4370099
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  43/$2b
+.C:11ab  EA          NOP            - A:FF X:01 Y:65 SP:f3 ..-..I.C    4370101
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  45/$2d
+.C:11ac  EA          NOP            - A:FF X:01 Y:65 SP:f3 ..-..I.C    4370103
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  34/$22
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:42 Y:73 SP:ef ..-..I.C    4389685
+
+Monitor: #5 (Stop on store dc01)  101/$065,  51/$33
+.C:1186  8E 01 DC    STX $DC01      - A:55 X:FF Y:65 SP:ef N.-..I.C    4389702
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  20/$14
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:02 Y:65 SP:ef N.-..I.C    4389734
+
+Monitor: #5 (Stop on store dc01)  102/$066,  35/$23
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:02 Y:65 SP:ef N.-..I.C    4389749
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  40/$28
+.C:11a9  EA          NOP            - A:FF X:02 Y:65 SP:ef ..-..I.C    4389754
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  42/$2a
+.C:11aa  EA          NOP            - A:FF X:02 Y:65 SP:ef ..-..I.C    4389756
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  44/$2c
+.C:11ab  EA          NOP            - A:FF X:02 Y:65 SP:ef ..-..I.C    4389758
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  46/$2e
+.C:11ac  EA          NOP            - A:FF X:02 Y:65 SP:ef ..-..I.C    4389760
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  35/$23
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:43 Y:83 SP:ef ..-..I.C    4409342
+
+Monitor: #5 (Stop on store dc01)  101/$065,  52/$34
+.C:1186  8E 01 DC    STX $DC01      - A:59 X:FF Y:65 SP:ef N.-..I.C    4409359
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  21/$15
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:03 Y:65 SP:ef N.-..I.C    4409391
+
+Monitor: #5 (Stop on store dc01)  102/$066,  36/$24
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:03 Y:65 SP:ef N.-..I.C    4409406
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  41/$29
+.C:11a9  EA          NOP            - A:FF X:03 Y:65 SP:ef ..-..I.C    4409411
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  43/$2b
+.C:11aa  EA          NOP            - A:FF X:03 Y:65 SP:ef ..-..I.C    4409413
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  45/$2d
+.C:11ab  EA          NOP            - A:FF X:03 Y:65 SP:ef ..-..I.C    4409415
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  47/$2f
+.C:11ac  EA          NOP            - A:FF X:03 Y:65 SP:ef ..-..I.C    4409417
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  36/$24
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:44 Y:7A SP:ef ..-..I.C    4428999
+
+Monitor: #5 (Stop on store dc01)  101/$065,  53/$35
+.C:1186  8E 01 DC    STX $DC01      - A:5D X:FF Y:65 SP:ef N.-..I.C    4429016
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  22/$16
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:04 Y:65 SP:ef N.-..I.C    4429048
+
+Monitor: #5 (Stop on store dc01)  102/$066,  37/$25
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:04 Y:65 SP:ef N.-..I.C    4429063
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  42/$2a
+.C:11a9  EA          NOP            - A:FF X:04 Y:65 SP:ef ..-..I.C    4429068
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  44/$2c
+.C:11aa  EA          NOP            - A:FF X:04 Y:65 SP:ef ..-..I.C    4429070
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  46/$2e
+.C:11ab  EA          NOP            - A:FF X:04 Y:65 SP:ef ..-..I.C    4429072
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  48/$30
+.C:11ac  EA          NOP            - A:FF X:04 Y:65 SP:ef ..-..I.C    4429074
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  37/$25
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:45 Y:BA SP:ef ..-..I.C    4448656
+
+Monitor: #5 (Stop on store dc01)  101/$065,  54/$36
+.C:1186  8E 01 DC    STX $DC01      - A:61 X:FF Y:65 SP:ef N.-..I.C    4448673
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  23/$17
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:05 Y:65 SP:ef N.-..I.C    4448705
+
+Monitor: #5 (Stop on store dc01)  102/$066,  38/$26
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:05 Y:65 SP:ef N.-..I.C    4448720
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  43/$2b
+.C:11a9  EA          NOP            - A:FF X:05 Y:65 SP:ef ..-..I.C    4448725
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  45/$2d
+.C:11aa  EA          NOP            - A:FF X:05 Y:65 SP:ef ..-..I.C    4448727
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  47/$2f
+.C:11ab  EA          NOP            - A:FF X:05 Y:65 SP:ef ..-..I.C    4448729
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  49/$31
+.C:11ac  EA          NOP            - A:FF X:05 Y:65 SP:ef ..-..I.C    4448731
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  38/$26
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:46 Y:00 SP:ef ..-..I.C    4468313
+
+Monitor: #5 (Stop on store dc01)  101/$065,  55/$37
+.C:1186  8E 01 DC    STX $DC01      - A:65 X:FF Y:65 SP:ef N.-..I.C    4468330
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  24/$18
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:06 Y:65 SP:ef N.-..I.C    4468362
+
+Monitor: #5 (Stop on store dc01)  102/$066,  39/$27
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:06 Y:65 SP:ef N.-..I.C    4468377
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  44/$2c
+.C:11a9  EA          NOP            - A:FF X:06 Y:65 SP:ef ..-..I.C    4468382
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  46/$2e
+.C:11aa  EA          NOP            - A:FF X:06 Y:65 SP:ef ..-..I.C    4468384
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  48/$30
+.C:11ab  EA          NOP            - A:FF X:06 Y:65 SP:ef ..-..I.C    4468386
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  50/$32
+.C:11ac  EA          NOP            - A:FF X:06 Y:65 SP:ef ..-..I.C    4468388
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  39/$27
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:47 Y:5D SP:ef ..-..I.C    4487970
+
+Monitor: #5 (Stop on store dc01)  101/$065,  56/$38
+.C:1186  8E 01 DC    STX $DC01      - A:69 X:FF Y:65 SP:ef N.-..I.C    4487987
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  25/$19
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:07 Y:65 SP:ef N.-..I.C    4488019
+
+Monitor: #5 (Stop on store dc01)  102/$066,  40/$28
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:07 Y:65 SP:ef N.-..I.C    4488034
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  45/$2d
+.C:11a9  EA          NOP            - A:FF X:07 Y:65 SP:ef ..-..I.C    4488039
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  47/$2f
+.C:11aa  EA          NOP            - A:FF X:07 Y:65 SP:ef ..-..I.C    4488041
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  49/$31
+.C:11ab  EA          NOP            - A:FF X:07 Y:65 SP:ef ..-..I.C    4488043
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  51/$33
+.C:11ac  EA          NOP            - A:FF X:07 Y:65 SP:ef ..-..I.C    4488045
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  40/$28
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:48 Y:5E SP:ef ..-..I.C    4507627
+
+Monitor: #5 (Stop on store dc01)  101/$065,  57/$39
+.C:1186  8E 01 DC    STX $DC01      - A:6D X:FF Y:65 SP:ef N.-..I.C    4507644
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  26/$1a
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:08 Y:65 SP:ef N.-..I.C    4507676
+
+Monitor: #5 (Stop on store dc01)  102/$066,  41/$29
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:08 Y:65 SP:ef N.-..I.C    4507691
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  46/$2e
+.C:11a9  EA          NOP            - A:FF X:08 Y:65 SP:ef ..-..I.C    4507696
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  48/$30
+.C:11aa  EA          NOP            - A:FF X:08 Y:65 SP:ef ..-..I.C    4507698
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  50/$32
+.C:11ab  EA          NOP            - A:FF X:08 Y:65 SP:ef ..-..I.C    4507700
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  52/$34
+.C:11ac  EA          NOP            - A:FF X:08 Y:65 SP:ef ..-..I.C    4507702
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  41/$29
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:49 Y:71 SP:ef ..-..I.C    4527284
+
+Monitor: #5 (Stop on store dc01)  101/$065,  58/$3a
+.C:1186  8E 01 DC    STX $DC01      - A:71 X:FF Y:65 SP:ef N.-..I.C    4527301
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  27/$1b
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:09 Y:65 SP:ef N.-..I.C    4527333
+
+Monitor: #5 (Stop on store dc01)  102/$066,  42/$2a
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:09 Y:65 SP:ef N.-..I.C    4527348
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  47/$2f
+.C:11a9  EA          NOP            - A:FF X:09 Y:65 SP:ef ..-..I.C    4527353
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  49/$31
+.C:11aa  EA          NOP            - A:FF X:09 Y:65 SP:ef ..-..I.C    4527355
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  51/$33
+.C:11ab  EA          NOP            - A:FF X:09 Y:65 SP:ef ..-..I.C    4527357
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  53/$35
+.C:11ac  EA          NOP            - A:FF X:09 Y:65 SP:ef ..-..I.C    4527359
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  42/$2a
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:4A Y:37 SP:ef ..-..I.C    4546941
+
+Monitor: #5 (Stop on store dc01)  101/$065,  59/$3b
+.C:1186  8E 01 DC    STX $DC01      - A:75 X:FF Y:65 SP:ef N.-..I.C    4546958
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  28/$1c
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:0A Y:65 SP:ef N.-..I.C    4546990
+
+Monitor: #5 (Stop on store dc01)  102/$066,  43/$2b
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:0A Y:65 SP:ef N.-..I.C    4547005
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  48/$30
+.C:11a9  EA          NOP            - A:FF X:0A Y:65 SP:ef ..-..I.C    4547010
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  50/$32
+.C:11aa  EA          NOP            - A:FF X:0A Y:65 SP:ef ..-..I.C    4547012
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  52/$34
+.C:11ab  EA          NOP            - A:FF X:0A Y:65 SP:ef ..-..I.C    4547014
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  54/$36
+.C:11ac  EA          NOP            - A:FF X:0A Y:65 SP:ef ..-..I.C    4547016
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  43/$2b
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:4B Y:B2 SP:ef ..-..I.C    4566598
+
+Monitor: #5 (Stop on store dc01)  101/$065,  60/$3c
+.C:1186  8E 01 DC    STX $DC01      - A:79 X:FF Y:65 SP:ef N.-..I.C    4566615
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  29/$1d
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:0B Y:65 SP:ef N.-..I.C    4566647
+
+Monitor: #5 (Stop on store dc01)  102/$066,  44/$2c
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:0B Y:65 SP:ef N.-..I.C    4566662
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  49/$31
+.C:11a9  EA          NOP            - A:FF X:0B Y:65 SP:ef ..-..I.C    4566667
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  51/$33
+.C:11aa  EA          NOP            - A:FF X:0B Y:65 SP:ef ..-..I.C    4566669
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  53/$35
+.C:11ab  EA          NOP            - A:FF X:0B Y:65 SP:ef ..-..I.C    4566671
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  55/$37
+.C:11ac  EA          NOP            - A:FF X:0B Y:65 SP:ef ..-..I.C    4566673
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  44/$2c
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:4C Y:83 SP:ef ..-..I.C    4586255
+
+Monitor: #5 (Stop on store dc01)  101/$065,  61/$3d
+.C:1186  8E 01 DC    STX $DC01      - A:7D X:FF Y:65 SP:ef N.-..I.C    4586272
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  30/$1e
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:0C Y:65 SP:ef N.-..I.C    4586304
+
+Monitor: #5 (Stop on store dc01)  102/$066,  45/$2d
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:0C Y:65 SP:ef N.-..I.C    4586319
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  50/$32
+.C:11a9  EA          NOP            - A:FF X:0C Y:65 SP:ef ..-..I.C    4586324
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  52/$34
+.C:11aa  EA          NOP            - A:FF X:0C Y:65 SP:ef ..-..I.C    4586326
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  54/$36
+.C:11ab  EA          NOP            - A:FF X:0C Y:65 SP:ef ..-..I.C    4586328
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  56/$38
+.C:11ac  EA          NOP            - A:FF X:0C Y:65 SP:ef ..-..I.C    4586330
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  45/$2d
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:4D Y:75 SP:ef ..-..I.C    4605912
+
+Monitor: #5 (Stop on store dc01)  101/$065,  62/$3e
+.C:1186  8E 01 DC    STX $DC01      - A:81 X:FF Y:65 SP:ef N.-..I.C    4605929
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  31/$1f
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:0D Y:65 SP:ef N.-..I.C    4605961
+
+Monitor: #5 (Stop on store dc01)  102/$066,  46/$2e
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:0D Y:65 SP:ef N.-..I.C    4605976
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  51/$33
+.C:11a9  EA          NOP            - A:FF X:0D Y:65 SP:ef ..-..I.C    4605981
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  53/$35
+.C:11aa  EA          NOP            - A:FF X:0D Y:65 SP:ef ..-..I.C    4605983
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  55/$37
+.C:11ab  EA          NOP            - A:FF X:0D Y:65 SP:ef ..-..I.C    4605985
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  57/$39
+.C:11ac  EA          NOP            - A:FF X:0D Y:65 SP:ef ..-..I.C    4605987
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  46/$2e
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:4E Y:00 SP:ef ..-..I.C    4625569
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   0/$00
+.C:1186  8E 01 DC    STX $DC01      - A:85 X:FF Y:65 SP:ef N.-..I.C    4625586
+
+Monitor: #5 (Stop on store dc01)  102/$066,  32/$20
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:0E Y:65 SP:ef N.-..I.C    4625618
+
+Monitor: #5 (Stop on store dc01)  102/$066,  47/$2f
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:0E Y:65 SP:ef N.-..I.C    4625633
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  52/$34
+.C:11a9  EA          NOP            - A:FF X:0E Y:65 SP:ef ..-..I.C    4625638
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  54/$36
+.C:11aa  EA          NOP            - A:FF X:0E Y:65 SP:ef ..-..I.C    4625640
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  56/$38
+.C:11ab  EA          NOP            - A:FF X:0E Y:65 SP:ef ..-..I.C    4625642
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  58/$3a
+.C:11ac  EA          NOP            - A:FF X:0E Y:65 SP:ef ..-..I.C    4625644
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  47/$2f
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:4F Y:00 SP:ef ..-..I.C    4645226
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   1/$01
+.C:1186  8E 01 DC    STX $DC01      - A:89 X:FF Y:65 SP:ef N.-..I.C    4645243
+
+Monitor: #5 (Stop on store dc01)  102/$066,  33/$21
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:0F Y:65 SP:ef N.-..I.C    4645275
+
+Monitor: #5 (Stop on store dc01)  102/$066,  48/$30
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:0F Y:65 SP:ef N.-..I.C    4645290
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  53/$35
+.C:11a9  EA          NOP            - A:FF X:0F Y:65 SP:ef ..-..I.C    4645295
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  55/$37
+.C:11aa  EA          NOP            - A:FF X:0F Y:65 SP:ef ..-..I.C    4645297
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  57/$39
+.C:11ab  EA          NOP            - A:FF X:0F Y:65 SP:ef ..-..I.C    4645299
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  59/$3b
+.C:11ac  EA          NOP            - A:FF X:0F Y:65 SP:ef ..-..I.C    4645301
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  48/$30
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:50 Y:B6 SP:ef ..-..I.C    4664883
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   2/$02
+.C:1186  8E 01 DC    STX $DC01      - A:8D X:FF Y:65 SP:ef N.-..I.C    4664900
+
+Monitor: #5 (Stop on store dc01)  102/$066,  34/$22
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:10 Y:65 SP:ef N.-..I.C    4664932
+
+Monitor: #5 (Stop on store dc01)  102/$066,  49/$31
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:10 Y:65 SP:ef N.-..I.C    4664947
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  54/$36
+.C:11a9  EA          NOP            - A:FF X:10 Y:65 SP:ef ..-..I.C    4664952
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  56/$38
+.C:11aa  EA          NOP            - A:FF X:10 Y:65 SP:ef ..-..I.C    4664954
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  58/$3a
+.C:11ab  EA          NOP            - A:FF X:10 Y:65 SP:ef ..-..I.C    4664956
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  60/$3c
+.C:11ac  EA          NOP            - A:FF X:10 Y:65 SP:ef ..-..I.C    4664958
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  49/$31
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:51 Y:00 SP:ef ..-..I.C    4684540
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   3/$03
+.C:1186  8E 01 DC    STX $DC01      - A:91 X:FF Y:65 SP:ef N.-..I.C    4684557
+
+Monitor: #5 (Stop on store dc01)  102/$066,  35/$23
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:11 Y:65 SP:ef N.-..I.C    4684589
+
+Monitor: #5 (Stop on store dc01)  102/$066,  50/$32
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:11 Y:65 SP:ef N.-..I.C    4684604
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  55/$37
+.C:11a9  EA          NOP            - A:FF X:11 Y:65 SP:ef ..-..I.C    4684609
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  57/$39
+.C:11aa  EA          NOP            - A:FF X:11 Y:65 SP:ef ..-..I.C    4684611
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  59/$3b
+.C:11ab  EA          NOP            - A:FF X:11 Y:65 SP:ef ..-..I.C    4684613
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  61/$3d
+.C:11ac  EA          NOP            - A:FF X:11 Y:65 SP:ef ..-..I.C    4684615
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  50/$32
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:52 Y:B9 SP:ef ..-..I.C    4704197
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   4/$04
+.C:1186  8E 01 DC    STX $DC01      - A:95 X:FF Y:65 SP:ef N.-..I.C    4704214
+
+Monitor: #5 (Stop on store dc01)  102/$066,  36/$24
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:12 Y:65 SP:ef N.-..I.C    4704246
+
+Monitor: #5 (Stop on store dc01)  102/$066,  51/$33
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:12 Y:65 SP:ef N.-..I.C    4704261
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  56/$38
+.C:11a9  EA          NOP            - A:FF X:12 Y:65 SP:ef ..-..I.C    4704266
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  58/$3a
+.C:11aa  EA          NOP            - A:FF X:12 Y:65 SP:ef ..-..I.C    4704268
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  60/$3c
+.C:11ab  EA          NOP            - A:FF X:12 Y:65 SP:ef ..-..I.C    4704270
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  102/$066,  62/$3e
+.C:11ac  EA          NOP            - A:FF X:12 Y:65 SP:ef ..-..I.C    4704272
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  51/$33
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:53 Y:A6 SP:f3 ..-..I.C    4723854
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   5/$05
+.C:1186  8E 01 DC    STX $DC01      - A:99 X:FF Y:65 SP:f3 N.-..I.C    4723871
+
+Monitor: #5 (Stop on store dc01)  102/$066,  37/$25
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:13 Y:65 SP:f3 N.-..I.C    4723903
+
+Monitor: #5 (Stop on store dc01)  102/$066,  52/$34
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:13 Y:65 SP:f3 N.-..I.C    4723918
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  57/$39
+.C:11a9  EA          NOP            - A:FF X:13 Y:65 SP:f3 ..-..I.C    4723923
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  59/$3b
+.C:11aa  EA          NOP            - A:FF X:13 Y:65 SP:f3 ..-..I.C    4723925
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  61/$3d
+.C:11ab  EA          NOP            - A:FF X:13 Y:65 SP:f3 ..-..I.C    4723927
+Executing: bank io
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   0/$00
+.C:11ac  EA          NOP            - A:FF X:13 Y:65 SP:f3 ..-..I.C    4723929
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  52/$34
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:54 Y:A6 SP:f3 ..-..I.C    4743511
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   6/$06
+.C:1186  8E 01 DC    STX $DC01      - A:9D X:FF Y:65 SP:f3 N.-..I.C    4743528
+
+Monitor: #5 (Stop on store dc01)  102/$066,  38/$26
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:14 Y:65 SP:f3 N.-..I.C    4743560
+
+Monitor: #5 (Stop on store dc01)  102/$066,  53/$35
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:14 Y:65 SP:f3 N.-..I.C    4743575
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  58/$3a
+.C:11a9  EA          NOP            - A:FF X:14 Y:65 SP:f3 ..-..I.C    4743580
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  60/$3c
+.C:11aa  EA          NOP            - A:FF X:14 Y:65 SP:f3 ..-..I.C    4743582
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  102/$066,  62/$3e
+.C:11ab  EA          NOP            - A:FF X:14 Y:65 SP:f3 ..-..I.C    4743584
+Executing: bank io
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   1/$01
+.C:11ac  EA          NOP            - A:FF X:14 Y:65 SP:f3 ..-..I.C    4743586
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  53/$35
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:55 Y:A6 SP:f3 ..-..I.C    4763168
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   7/$07
+.C:1186  8E 01 DC    STX $DC01      - A:A1 X:FF Y:65 SP:f3 N.-..I.C    4763185
+
+Monitor: #5 (Stop on store dc01)  102/$066,  39/$27
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:15 Y:65 SP:f3 N.-..I.C    4763217
+
+Monitor: #5 (Stop on store dc01)  102/$066,  54/$36
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:15 Y:65 SP:f3 N.-..I.C    4763232
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  59/$3b
+.C:11a9  EA          NOP            - A:FF X:15 Y:65 SP:f3 ..-..I.C    4763237
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  61/$3d
+.C:11aa  EA          NOP            - A:FF X:15 Y:65 SP:f3 ..-..I.C    4763239
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   0/$00
+.C:11ab  EA          NOP            - A:FF X:15 Y:65 SP:f3 ..-..I.C    4763241
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   2/$02
+.C:11ac  EA          NOP            - A:FF X:15 Y:65 SP:f3 ..-..I.C    4763243
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  54/$36
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:56 Y:A6 SP:f3 ..-..I.C    4782825
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   8/$08
+.C:1186  8E 01 DC    STX $DC01      - A:A5 X:FF Y:65 SP:f3 N.-..I.C    4782842
+
+Monitor: #5 (Stop on store dc01)  102/$066,  40/$28
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:16 Y:65 SP:f3 N.-..I.C    4782874
+
+Monitor: #5 (Stop on store dc01)  102/$066,  55/$37
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:16 Y:65 SP:f3 N.-..I.C    4782889
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  60/$3c
+.C:11a9  EA          NOP            - A:FF X:16 Y:65 SP:f3 ..-..I.C    4782894
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  102/$066,  62/$3e
+.C:11aa  EA          NOP            - A:FF X:16 Y:65 SP:f3 ..-..I.C    4782896
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   1/$01
+.C:11ab  EA          NOP            - A:FF X:16 Y:65 SP:f3 ..-..I.C    4782898
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   3/$03
+.C:11ac  EA          NOP            - A:FF X:16 Y:65 SP:f3 ..-..I.C    4782900
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  55/$37
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:57 Y:A6 SP:f3 ..-..I.C    4802482
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   9/$09
+.C:1186  8E 01 DC    STX $DC01      - A:A9 X:FF Y:65 SP:f3 N.-..I.C    4802499
+
+Monitor: #5 (Stop on store dc01)  102/$066,  41/$29
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:17 Y:65 SP:f3 N.-..I.C    4802531
+
+Monitor: #5 (Stop on store dc01)  102/$066,  56/$38
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:17 Y:65 SP:f3 N.-..I.C    4802546
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  61/$3d
+.C:11a9  EA          NOP            - A:FF X:17 Y:65 SP:f3 ..-..I.C    4802551
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   0/$00
+.C:11aa  EA          NOP            - A:FF X:17 Y:65 SP:f3 ..-..I.C    4802553
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   2/$02
+.C:11ab  EA          NOP            - A:FF X:17 Y:65 SP:f3 ..-..I.C    4802555
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   4/$04
+.C:11ac  EA          NOP            - A:FF X:17 Y:65 SP:f3 ..-..I.C    4802557
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  56/$38
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:58 Y:A6 SP:f3 ..-..I.C    4822139
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  10/$0a
+.C:1186  8E 01 DC    STX $DC01      - A:AD X:FF Y:65 SP:f3 N.-..I.C    4822156
+
+Monitor: #5 (Stop on store dc01)  102/$066,  42/$2a
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:18 Y:65 SP:f3 N.-..I.C    4822188
+
+Monitor: #5 (Stop on store dc01)  102/$066,  57/$39
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:18 Y:65 SP:f3 N.-..I.C    4822203
+
+Monitor: #1 (Stop on  exec 11a9)  102/$066,  62/$3e
+.C:11a9  EA          NOP            - A:FF X:18 Y:65 SP:f3 ..-..I.C    4822208
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   1/$01
+.C:11aa  EA          NOP            - A:FF X:18 Y:65 SP:f3 ..-..I.C    4822210
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   3/$03
+.C:11ab  EA          NOP            - A:FF X:18 Y:65 SP:f3 ..-..I.C    4822212
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   5/$05
+.C:11ac  EA          NOP            - A:FF X:18 Y:65 SP:f3 ..-..I.C    4822214
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  57/$39
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:59 Y:A6 SP:f3 ..-..I.C    4841796
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  11/$0b
+.C:1186  8E 01 DC    STX $DC01      - A:B1 X:FF Y:65 SP:f3 N.-..I.C    4841813
+
+Monitor: #5 (Stop on store dc01)  102/$066,  43/$2b
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:19 Y:65 SP:f3 N.-..I.C    4841845
+
+Monitor: #5 (Stop on store dc01)  102/$066,  58/$3a
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:19 Y:65 SP:f3 N.-..I.C    4841860
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   0/$00
+.C:11a9  EA          NOP            - A:FF X:19 Y:65 SP:f3 ..-..I.C    4841865
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   2/$02
+.C:11aa  EA          NOP            - A:FF X:19 Y:65 SP:f3 ..-..I.C    4841867
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   4/$04
+.C:11ab  EA          NOP            - A:FF X:19 Y:65 SP:f3 ..-..I.C    4841869
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   6/$06
+.C:11ac  EA          NOP            - A:FF X:19 Y:65 SP:f3 ..-..I.C    4841871
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  58/$3a
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:5A Y:A6 SP:f3 ..-..I.C    4861453
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  12/$0c
+.C:1186  8E 01 DC    STX $DC01      - A:B5 X:FF Y:65 SP:f3 N.-..I.C    4861470
+
+Monitor: #5 (Stop on store dc01)  102/$066,  44/$2c
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:1A Y:65 SP:f3 N.-..I.C    4861502
+
+Monitor: #5 (Stop on store dc01)  102/$066,  59/$3b
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:1A Y:65 SP:f3 N.-..I.C    4861517
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   1/$01
+.C:11a9  EA          NOP            - A:FF X:1A Y:65 SP:f3 ..-..I.C    4861522
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   3/$03
+.C:11aa  EA          NOP            - A:FF X:1A Y:65 SP:f3 ..-..I.C    4861524
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   5/$05
+.C:11ab  EA          NOP            - A:FF X:1A Y:65 SP:f3 ..-..I.C    4861526
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   7/$07
+.C:11ac  EA          NOP            - A:FF X:1A Y:65 SP:f3 ..-..I.C    4861528
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  59/$3b
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:5B Y:A6 SP:f3 ..-..I.C    4881110
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  13/$0d
+.C:1186  8E 01 DC    STX $DC01      - A:B9 X:FF Y:65 SP:f3 N.-..I.C    4881127
+
+Monitor: #5 (Stop on store dc01)  102/$066,  45/$2d
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:1B Y:65 SP:f3 N.-..I.C    4881159
+
+Monitor: #5 (Stop on store dc01)  102/$066,  60/$3c
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:1B Y:65 SP:f3 N.-..I.C    4881174
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   2/$02
+.C:11a9  EA          NOP            - A:FF X:1B Y:65 SP:f3 ..-..I.C    4881179
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   4/$04
+.C:11aa  EA          NOP            - A:FF X:1B Y:65 SP:f3 ..-..I.C    4881181
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   6/$06
+.C:11ab  EA          NOP            - A:FF X:1B Y:65 SP:f3 ..-..I.C    4881183
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   8/$08
+.C:11ac  EA          NOP            - A:FF X:1B Y:65 SP:f3 ..-..I.C    4881185
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  60/$3c
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:5C Y:A6 SP:f3 ..-..I.C    4900767
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  14/$0e
+.C:1186  8E 01 DC    STX $DC01      - A:BD X:FF Y:65 SP:f3 N.-..I.C    4900784
+
+Monitor: #5 (Stop on store dc01)  102/$066,  46/$2e
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:1C Y:65 SP:f3 N.-..I.C    4900816
+
+Monitor: #5 (Stop on store dc01)  102/$066,  61/$3d
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:1C Y:65 SP:f3 N.-..I.C    4900831
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   3/$03
+.C:11a9  EA          NOP            - A:FF X:1C Y:65 SP:f3 ..-..I.C    4900836
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   5/$05
+.C:11aa  EA          NOP            - A:FF X:1C Y:65 SP:f3 ..-..I.C    4900838
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   7/$07
+.C:11ab  EA          NOP            - A:FF X:1C Y:65 SP:f3 ..-..I.C    4900840
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,   9/$09
+.C:11ac  EA          NOP            - A:FF X:1C Y:65 SP:f3 ..-..I.C    4900842
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  61/$3d
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:5D Y:A6 SP:f3 ..-..I.C    4920424
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  15/$0f
+.C:1186  8E 01 DC    STX $DC01      - A:C1 X:FF Y:65 SP:f3 N.-..I.C    4920441
+
+Monitor: #5 (Stop on store dc01)  102/$066,  47/$2f
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:1D Y:65 SP:f3 N.-..I.C    4920473
+
+Monitor: #5 (Stop on store dc01)  102/$066,  62/$3e
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:1D Y:65 SP:f3 N.-..I.C    4920488
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   4/$04
+.C:11a9  EA          NOP            - A:FF X:1D Y:65 SP:f3 ..-..I.C    4920493
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   6/$06
+.C:11aa  EA          NOP            - A:FF X:1D Y:65 SP:f3 ..-..I.C    4920495
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   8/$08
+.C:11ab  EA          NOP            - A:FF X:1D Y:65 SP:f3 ..-..I.C    4920497
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  10/$0a
+.C:11ac  EA          NOP            - A:FF X:1D Y:65 SP:f3 ..-..I.C    4920499
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  62/$3e
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:5E Y:A6 SP:f3 ..-..I.C    4940081
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  16/$10
+.C:1186  8E 01 DC    STX $DC01      - A:C5 X:FF Y:65 SP:f3 N.-..I.C    4940098
+
+Monitor: #5 (Stop on store dc01)  102/$066,  48/$30
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:1E Y:65 SP:f3 N.-..I.C    4940130
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   0/$00
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:1E Y:65 SP:f3 N.-..I.C    4940145
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   5/$05
+.C:11a9  EA          NOP            - A:FF X:1E Y:65 SP:f3 ..-..I.C    4940150
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   7/$07
+.C:11aa  EA          NOP            - A:FF X:1E Y:65 SP:f3 ..-..I.C    4940152
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,   9/$09
+.C:11ab  EA          NOP            - A:FF X:1E Y:65 SP:f3 ..-..I.C    4940154
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  11/$0b
+.C:11ac  EA          NOP            - A:FF X:1E Y:65 SP:f3 ..-..I.C    4940156
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   0/$00
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:5F Y:A6 SP:f3 ..-..I.C    4959738
+
+Monitor: #5 (Stop on store dc01)  102/$066,  17/$11
+.C:1186  8E 01 DC    STX $DC01      - A:C9 X:FF Y:66 SP:f3 N.-..I.C    4959755
+
+Monitor: #5 (Stop on store dc01)  102/$066,  49/$31
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:1F Y:66 SP:f3 N.-..I.C    4959787
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   1/$01
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:1F Y:66 SP:f3 N.-..I.C    4959802
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   6/$06
+.C:11a9  EA          NOP            - A:FF X:1F Y:66 SP:f3 ..-..I.C    4959807
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   8/$08
+.C:11aa  EA          NOP            - A:FF X:1F Y:66 SP:f3 ..-..I.C    4959809
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  10/$0a
+.C:11ab  EA          NOP            - A:FF X:1F Y:66 SP:f3 ..-..I.C    4959811
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  12/$0c
+.C:11ac  EA          NOP            - A:FF X:1F Y:66 SP:f3 ..-..I.C    4959813
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   1/$01
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:60 Y:A6 SP:f3 ..-..I.C    4979395
+
+Monitor: #5 (Stop on store dc01)  102/$066,  18/$12
+.C:1186  8E 01 DC    STX $DC01      - A:CD X:FF Y:66 SP:f3 N.-..I.C    4979412
+
+Monitor: #5 (Stop on store dc01)  102/$066,  50/$32
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:20 Y:66 SP:f3 N.-..I.C    4979444
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   2/$02
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:20 Y:66 SP:f3 N.-..I.C    4979459
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   7/$07
+.C:11a9  EA          NOP            - A:FF X:20 Y:66 SP:f3 ..-..I.C    4979464
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,   9/$09
+.C:11aa  EA          NOP            - A:FF X:20 Y:66 SP:f3 ..-..I.C    4979466
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  11/$0b
+.C:11ab  EA          NOP            - A:FF X:20 Y:66 SP:f3 ..-..I.C    4979468
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  13/$0d
+.C:11ac  EA          NOP            - A:FF X:20 Y:66 SP:f3 ..-..I.C    4979470
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   2/$02
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:61 Y:A6 SP:f3 ..-..I.C    4999052
+
+Monitor: #5 (Stop on store dc01)  102/$066,  19/$13
+.C:1186  8E 01 DC    STX $DC01      - A:D1 X:FF Y:66 SP:f3 N.-..I.C    4999069
+
+Monitor: #5 (Stop on store dc01)  102/$066,  51/$33
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:21 Y:66 SP:f3 N.-..I.C    4999101
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   3/$03
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:21 Y:66 SP:f3 N.-..I.C    4999116
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   8/$08
+.C:11a9  EA          NOP            - A:FF X:21 Y:66 SP:f3 ..-..I.C    4999121
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  10/$0a
+.C:11aa  EA          NOP            - A:FF X:21 Y:66 SP:f3 ..-..I.C    4999123
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  12/$0c
+.C:11ab  EA          NOP            - A:FF X:21 Y:66 SP:f3 ..-..I.C    4999125
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  14/$0e
+.C:11ac  EA          NOP            - A:FF X:21 Y:66 SP:f3 ..-..I.C    4999127
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   3/$03
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:62 Y:A6 SP:f3 ..-..I.C    5018709
+
+Monitor: #5 (Stop on store dc01)  102/$066,  20/$14
+.C:1186  8E 01 DC    STX $DC01      - A:D5 X:FF Y:66 SP:f3 N.-..I.C    5018726
+
+Monitor: #5 (Stop on store dc01)  102/$066,  52/$34
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:22 Y:66 SP:f3 N.-..I.C    5018758
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   4/$04
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:22 Y:66 SP:f3 N.-..I.C    5018773
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,   9/$09
+.C:11a9  EA          NOP            - A:FF X:22 Y:66 SP:f3 ..-..I.C    5018778
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  11/$0b
+.C:11aa  EA          NOP            - A:FF X:22 Y:66 SP:f3 ..-..I.C    5018780
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  13/$0d
+.C:11ab  EA          NOP            - A:FF X:22 Y:66 SP:f3 ..-..I.C    5018782
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  15/$0f
+.C:11ac  EA          NOP            - A:FF X:22 Y:66 SP:f3 ..-..I.C    5018784
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   4/$04
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:63 Y:A6 SP:f3 ..-..I.C    5038366
+
+Monitor: #5 (Stop on store dc01)  102/$066,  21/$15
+.C:1186  8E 01 DC    STX $DC01      - A:D9 X:FF Y:66 SP:f3 N.-..I.C    5038383
+
+Monitor: #5 (Stop on store dc01)  102/$066,  53/$35
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:23 Y:66 SP:f3 N.-..I.C    5038415
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   5/$05
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:23 Y:66 SP:f3 N.-..I.C    5038430
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  10/$0a
+.C:11a9  EA          NOP            - A:FF X:23 Y:66 SP:f3 ..-..I.C    5038435
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  12/$0c
+.C:11aa  EA          NOP            - A:FF X:23 Y:66 SP:f3 ..-..I.C    5038437
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  14/$0e
+.C:11ab  EA          NOP            - A:FF X:23 Y:66 SP:f3 ..-..I.C    5038439
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  16/$10
+.C:11ac  EA          NOP            - A:FF X:23 Y:66 SP:f3 ..-..I.C    5038441
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   5/$05
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:64 Y:A6 SP:f3 ..-..I.C    5058023
+
+Monitor: #5 (Stop on store dc01)  102/$066,  22/$16
+.C:1186  8E 01 DC    STX $DC01      - A:DD X:FF Y:66 SP:f3 N.-..I.C    5058040
+
+Monitor: #5 (Stop on store dc01)  102/$066,  54/$36
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:24 Y:66 SP:f3 N.-..I.C    5058072
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   6/$06
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:24 Y:66 SP:f3 N.-..I.C    5058087
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  11/$0b
+.C:11a9  EA          NOP            - A:FF X:24 Y:66 SP:f3 ..-..I.C    5058092
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  13/$0d
+.C:11aa  EA          NOP            - A:FF X:24 Y:66 SP:f3 ..-..I.C    5058094
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  15/$0f
+.C:11ab  EA          NOP            - A:FF X:24 Y:66 SP:f3 ..-..I.C    5058096
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  17/$11
+.C:11ac  EA          NOP            - A:FF X:24 Y:66 SP:f3 ..-..I.C    5058098
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   6/$06
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:65 Y:A6 SP:f3 ..-..I.C    5077680
+
+Monitor: #5 (Stop on store dc01)  102/$066,  23/$17
+.C:1186  8E 01 DC    STX $DC01      - A:E1 X:FF Y:66 SP:f3 N.-..I.C    5077697
+
+Monitor: #5 (Stop on store dc01)  102/$066,  55/$37
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:25 Y:66 SP:f3 N.-..I.C    5077729
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   7/$07
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:25 Y:66 SP:f3 N.-..I.C    5077744
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  12/$0c
+.C:11a9  EA          NOP            - A:FF X:25 Y:66 SP:f3 ..-..I.C    5077749
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  14/$0e
+.C:11aa  EA          NOP            - A:FF X:25 Y:66 SP:f3 ..-..I.C    5077751
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  16/$10
+.C:11ab  EA          NOP            - A:FF X:25 Y:66 SP:f3 ..-..I.C    5077753
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  18/$12
+.C:11ac  EA          NOP            - A:FF X:25 Y:66 SP:f3 ..-..I.C    5077755
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   7/$07
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:66 Y:A6 SP:f3 ..-..I.C    5097337
+
+Monitor: #5 (Stop on store dc01)  102/$066,  24/$18
+.C:1186  8E 01 DC    STX $DC01      - A:E5 X:FF Y:66 SP:f3 N.-..I.C    5097354
+
+Monitor: #5 (Stop on store dc01)  102/$066,  56/$38
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:26 Y:66 SP:f3 N.-..I.C    5097386
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   8/$08
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:26 Y:66 SP:f3 N.-..I.C    5097401
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  13/$0d
+.C:11a9  EA          NOP            - A:FF X:26 Y:66 SP:f3 ..-..I.C    5097406
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  15/$0f
+.C:11aa  EA          NOP            - A:FF X:26 Y:66 SP:f3 ..-..I.C    5097408
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  17/$11
+.C:11ab  EA          NOP            - A:FF X:26 Y:66 SP:f3 ..-..I.C    5097410
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  19/$13
+.C:11ac  EA          NOP            - A:FF X:26 Y:66 SP:f3 ..-..I.C    5097412
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   8/$08
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:67 Y:A6 SP:f3 ..-..I.C    5116994
+
+Monitor: #5 (Stop on store dc01)  102/$066,  25/$19
+.C:1186  8E 01 DC    STX $DC01      - A:E9 X:FF Y:66 SP:f3 N.-..I.C    5117011
+
+Monitor: #5 (Stop on store dc01)  102/$066,  57/$39
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:27 Y:66 SP:f3 N.-..I.C    5117043
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   9/$09
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:27 Y:66 SP:f3 N.-..I.C    5117058
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  14/$0e
+.C:11a9  EA          NOP            - A:FF X:27 Y:66 SP:f3 ..-..I.C    5117063
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  16/$10
+.C:11aa  EA          NOP            - A:FF X:27 Y:66 SP:f3 ..-..I.C    5117065
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  18/$12
+.C:11ab  EA          NOP            - A:FF X:27 Y:66 SP:f3 ..-..I.C    5117067
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  20/$14
+.C:11ac  EA          NOP            - A:FF X:27 Y:66 SP:f3 ..-..I.C    5117069
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,   9/$09
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:68 Y:A6 SP:f3 ..-..I.C    5136651
+
+Monitor: #5 (Stop on store dc01)  102/$066,  26/$1a
+.C:1186  8E 01 DC    STX $DC01      - A:ED X:FF Y:66 SP:f3 N.-..I.C    5136668
+
+Monitor: #5 (Stop on store dc01)  102/$066,  58/$3a
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:28 Y:66 SP:f3 N.-..I.C    5136700
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,  10/$0a
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:28 Y:66 SP:f3 N.-..I.C    5136715
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  15/$0f
+.C:11a9  EA          NOP            - A:FF X:28 Y:66 SP:f3 ..-..I.C    5136720
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  17/$11
+.C:11aa  EA          NOP            - A:FF X:28 Y:66 SP:f3 ..-..I.C    5136722
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  19/$13
+.C:11ab  EA          NOP            - A:FF X:28 Y:66 SP:f3 ..-..I.C    5136724
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  21/$15
+.C:11ac  EA          NOP            - A:FF X:28 Y:66 SP:f3 ..-..I.C    5136726
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  10/$0a
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:69 Y:A6 SP:f3 ..-..I.C    5156308
+
+Monitor: #5 (Stop on store dc01)  102/$066,  27/$1b
+.C:1186  8E 01 DC    STX $DC01      - A:F1 X:FF Y:66 SP:f3 N.-..I.C    5156325
+
+Monitor: #5 (Stop on store dc01)  102/$066,  59/$3b
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:29 Y:66 SP:f3 N.-..I.C    5156357
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,  11/$0b
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:29 Y:66 SP:f3 N.-..I.C    5156372
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  16/$10
+.C:11a9  EA          NOP            - A:FF X:29 Y:66 SP:f3 ..-..I.C    5156377
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  18/$12
+.C:11aa  EA          NOP            - A:FF X:29 Y:66 SP:f3 ..-..I.C    5156379
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  20/$14
+.C:11ab  EA          NOP            - A:FF X:29 Y:66 SP:f3 ..-..I.C    5156381
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  22/$16
+.C:11ac  EA          NOP            - A:FF X:29 Y:66 SP:f3 ..-..I.C    5156383
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  11/$0b
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:6A Y:A6 SP:f3 ..-..I.C    5175965
+
+Monitor: #5 (Stop on store dc01)  102/$066,  28/$1c
+.C:1186  8E 01 DC    STX $DC01      - A:F5 X:FF Y:66 SP:f3 N.-..I.C    5175982
+
+Monitor: #5 (Stop on store dc01)  102/$066,  60/$3c
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:2A Y:66 SP:f3 N.-..I.C    5176014
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,  12/$0c
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:2A Y:66 SP:f3 N.-..I.C    5176029
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  17/$11
+.C:11a9  EA          NOP            - A:FF X:2A Y:66 SP:f3 ..-..I.C    5176034
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  19/$13
+.C:11aa  EA          NOP            - A:FF X:2A Y:66 SP:f3 ..-..I.C    5176036
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  21/$15
+.C:11ab  EA          NOP            - A:FF X:2A Y:66 SP:f3 ..-..I.C    5176038
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  23/$17
+.C:11ac  EA          NOP            - A:FF X:2A Y:66 SP:f3 ..-..I.C    5176040
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  12/$0c
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:6B Y:A6 SP:f3 ..-..I.C    5195622
+
+Monitor: #5 (Stop on store dc01)  102/$066,  29/$1d
+.C:1186  8E 01 DC    STX $DC01      - A:F9 X:FF Y:66 SP:f3 N.-..I.C    5195639
+
+Monitor: #5 (Stop on store dc01)  102/$066,  61/$3d
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:2B Y:66 SP:f3 N.-..I.C    5195671
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,  13/$0d
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:2B Y:66 SP:f3 N.-..I.C    5195686
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  18/$12
+.C:11a9  EA          NOP            - A:FF X:2B Y:66 SP:f3 ..-..I.C    5195691
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  20/$14
+.C:11aa  EA          NOP            - A:FF X:2B Y:66 SP:f3 ..-..I.C    5195693
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  22/$16
+.C:11ab  EA          NOP            - A:FF X:2B Y:66 SP:f3 ..-..I.C    5195695
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  24/$18
+.C:11ac  EA          NOP            - A:FF X:2B Y:66 SP:f3 ..-..I.C    5195697
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  13/$0d
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:6C Y:A6 SP:f3 ..-..I.C    5215279
+
+Monitor: #5 (Stop on store dc01)  102/$066,  30/$1e
+.C:1186  8E 01 DC    STX $DC01      - A:01 X:FF Y:66 SP:f3 N.-..I.C    5215296
+
+Monitor: #5 (Stop on store dc01)  102/$066,  62/$3e
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:2C Y:66 SP:f3 N.-..I.C    5215328
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,  14/$0e
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:2C Y:66 SP:f3 N.-..I.C    5215343
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  19/$13
+.C:11a9  EA          NOP            - A:FF X:2C Y:66 SP:f3 ..-..I.C    5215348
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  21/$15
+.C:11aa  EA          NOP            - A:FF X:2C Y:66 SP:f3 ..-..I.C    5215350
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  23/$17
+.C:11ab  EA          NOP            - A:FF X:2C Y:66 SP:f3 ..-..I.C    5215352
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  25/$19
+.C:11ac  EA          NOP            - A:FF X:2C Y:66 SP:f3 ..-..I.C    5215354
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  14/$0e
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:6D Y:A6 SP:f3 ..-..I.C    5234936
+
+Monitor: #5 (Stop on store dc01)  102/$066,  31/$1f
+.C:1186  8E 01 DC    STX $DC01      - A:05 X:FF Y:66 SP:f3 N.-..I.C    5234953
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   0/$00
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:2D Y:66 SP:f3 N.-..I.C    5234985
+
+Monitor: #5 (Stop on store dc01)  103/$067,  15/$0f
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:2D Y:66 SP:f3 N.-..I.C    5235000
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  20/$14
+.C:11a9  EA          NOP            - A:FF X:2D Y:66 SP:f3 ..-..I.C    5235005
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  22/$16
+.C:11aa  EA          NOP            - A:FF X:2D Y:66 SP:f3 ..-..I.C    5235007
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  24/$18
+.C:11ab  EA          NOP            - A:FF X:2D Y:66 SP:f3 ..-..I.C    5235009
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  26/$1a
+.C:11ac  EA          NOP            - A:FF X:2D Y:66 SP:f3 ..-..I.C    5235011
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  15/$0f
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:6E Y:A6 SP:f3 ..-..I.C    5254593
+
+Monitor: #5 (Stop on store dc01)  102/$066,  32/$20
+.C:1186  8E 01 DC    STX $DC01      - A:09 X:FF Y:66 SP:f3 N.-..I.C    5254610
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   1/$01
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:2E Y:66 SP:f3 N.-..I.C    5254642
+
+Monitor: #5 (Stop on store dc01)  103/$067,  16/$10
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:2E Y:66 SP:f3 N.-..I.C    5254657
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  21/$15
+.C:11a9  EA          NOP            - A:FF X:2E Y:66 SP:f3 ..-..I.C    5254662
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  23/$17
+.C:11aa  EA          NOP            - A:FF X:2E Y:66 SP:f3 ..-..I.C    5254664
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  25/$19
+.C:11ab  EA          NOP            - A:FF X:2E Y:66 SP:f3 ..-..I.C    5254666
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  27/$1b
+.C:11ac  EA          NOP            - A:FF X:2E Y:66 SP:f3 ..-..I.C    5254668
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  16/$10
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:6F Y:A6 SP:f3 ..-..I.C    5274250
+
+Monitor: #5 (Stop on store dc01)  102/$066,  33/$21
+.C:1186  8E 01 DC    STX $DC01      - A:0D X:FF Y:66 SP:f3 N.-..I.C    5274267
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   2/$02
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:2F Y:66 SP:f3 N.-..I.C    5274299
+
+Monitor: #5 (Stop on store dc01)  103/$067,  17/$11
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:2F Y:66 SP:f3 N.-..I.C    5274314
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  22/$16
+.C:11a9  EA          NOP            - A:FF X:2F Y:66 SP:f3 ..-..I.C    5274319
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  24/$18
+.C:11aa  EA          NOP            - A:FF X:2F Y:66 SP:f3 ..-..I.C    5274321
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  26/$1a
+.C:11ab  EA          NOP            - A:FF X:2F Y:66 SP:f3 ..-..I.C    5274323
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  28/$1c
+.C:11ac  EA          NOP            - A:FF X:2F Y:66 SP:f3 ..-..I.C    5274325
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  17/$11
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:70 Y:A6 SP:f3 ..-..I.C    5293907
+
+Monitor: #5 (Stop on store dc01)  102/$066,  34/$22
+.C:1186  8E 01 DC    STX $DC01      - A:11 X:FF Y:66 SP:f3 N.-..I.C    5293924
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   3/$03
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:30 Y:66 SP:f3 N.-..I.C    5293956
+
+Monitor: #5 (Stop on store dc01)  103/$067,  18/$12
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:30 Y:66 SP:f3 N.-..I.C    5293971
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  23/$17
+.C:11a9  EA          NOP            - A:FF X:30 Y:66 SP:f3 ..-..I.C    5293976
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  25/$19
+.C:11aa  EA          NOP            - A:FF X:30 Y:66 SP:f3 ..-..I.C    5293978
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  27/$1b
+.C:11ab  EA          NOP            - A:FF X:30 Y:66 SP:f3 ..-..I.C    5293980
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  29/$1d
+.C:11ac  EA          NOP            - A:FF X:30 Y:66 SP:f3 ..-..I.C    5293982
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  18/$12
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:71 Y:A6 SP:f3 ..-..I.C    5313564
+
+Monitor: #5 (Stop on store dc01)  102/$066,  35/$23
+.C:1186  8E 01 DC    STX $DC01      - A:15 X:FF Y:66 SP:f3 N.-..I.C    5313581
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   4/$04
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:31 Y:66 SP:f3 N.-..I.C    5313613
+
+Monitor: #5 (Stop on store dc01)  103/$067,  19/$13
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:31 Y:66 SP:f3 N.-..I.C    5313628
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  24/$18
+.C:11a9  EA          NOP            - A:FF X:31 Y:66 SP:f3 ..-..I.C    5313633
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  26/$1a
+.C:11aa  EA          NOP            - A:FF X:31 Y:66 SP:f3 ..-..I.C    5313635
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  28/$1c
+.C:11ab  EA          NOP            - A:FF X:31 Y:66 SP:f3 ..-..I.C    5313637
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  30/$1e
+.C:11ac  EA          NOP            - A:FF X:31 Y:66 SP:f3 ..-..I.C    5313639
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  19/$13
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:72 Y:A6 SP:f3 ..-..I.C    5333221
+
+Monitor: #5 (Stop on store dc01)  102/$066,  36/$24
+.C:1186  8E 01 DC    STX $DC01      - A:19 X:FF Y:66 SP:f3 N.-..I.C    5333238
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   5/$05
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:32 Y:66 SP:f3 N.-..I.C    5333270
+
+Monitor: #5 (Stop on store dc01)  103/$067,  20/$14
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:32 Y:66 SP:f3 N.-..I.C    5333285
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  25/$19
+.C:11a9  EA          NOP            - A:FF X:32 Y:66 SP:f3 ..-..I.C    5333290
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  27/$1b
+.C:11aa  EA          NOP            - A:FF X:32 Y:66 SP:f3 ..-..I.C    5333292
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  29/$1d
+.C:11ab  EA          NOP            - A:FF X:32 Y:66 SP:f3 ..-..I.C    5333294
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  31/$1f
+.C:11ac  EA          NOP            - A:FF X:32 Y:66 SP:f3 ..-..I.C    5333296
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  20/$14
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:73 Y:A6 SP:f3 ..-..I.C    5352878
+
+Monitor: #5 (Stop on store dc01)  102/$066,  37/$25
+.C:1186  8E 01 DC    STX $DC01      - A:1D X:FF Y:66 SP:f3 N.-..I.C    5352895
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   6/$06
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:33 Y:66 SP:f3 N.-..I.C    5352927
+
+Monitor: #5 (Stop on store dc01)  103/$067,  21/$15
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:33 Y:66 SP:f3 N.-..I.C    5352942
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  26/$1a
+.C:11a9  EA          NOP            - A:FF X:33 Y:66 SP:f3 ..-..I.C    5352947
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  28/$1c
+.C:11aa  EA          NOP            - A:FF X:33 Y:66 SP:f3 ..-..I.C    5352949
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  30/$1e
+.C:11ab  EA          NOP            - A:FF X:33 Y:66 SP:f3 ..-..I.C    5352951
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  32/$20
+.C:11ac  EA          NOP            - A:FF X:33 Y:66 SP:f3 ..-..I.C    5352953
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  21/$15
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:74 Y:A6 SP:f3 ..-..I.C    5372535
+
+Monitor: #5 (Stop on store dc01)  102/$066,  38/$26
+.C:1186  8E 01 DC    STX $DC01      - A:21 X:FF Y:66 SP:f3 N.-..I.C    5372552
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   7/$07
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:34 Y:66 SP:f3 N.-..I.C    5372584
+
+Monitor: #5 (Stop on store dc01)  103/$067,  22/$16
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:34 Y:66 SP:f3 N.-..I.C    5372599
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  27/$1b
+.C:11a9  EA          NOP            - A:FF X:34 Y:66 SP:f3 ..-..I.C    5372604
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  29/$1d
+.C:11aa  EA          NOP            - A:FF X:34 Y:66 SP:f3 ..-..I.C    5372606
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  31/$1f
+.C:11ab  EA          NOP            - A:FF X:34 Y:66 SP:f3 ..-..I.C    5372608
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  33/$21
+.C:11ac  EA          NOP            - A:FF X:34 Y:66 SP:f3 ..-..I.C    5372610
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  22/$16
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:75 Y:A6 SP:f3 ..-..I.C    5392192
+
+Monitor: #5 (Stop on store dc01)  102/$066,  39/$27
+.C:1186  8E 01 DC    STX $DC01      - A:25 X:FF Y:66 SP:f3 N.-..I.C    5392209
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   8/$08
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:35 Y:66 SP:f3 N.-..I.C    5392241
+
+Monitor: #5 (Stop on store dc01)  103/$067,  23/$17
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:35 Y:66 SP:f3 N.-..I.C    5392256
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  28/$1c
+.C:11a9  EA          NOP            - A:FF X:35 Y:66 SP:f3 ..-..I.C    5392261
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  30/$1e
+.C:11aa  EA          NOP            - A:FF X:35 Y:66 SP:f3 ..-..I.C    5392263
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  32/$20
+.C:11ab  EA          NOP            - A:FF X:35 Y:66 SP:f3 ..-..I.C    5392265
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  34/$22
+.C:11ac  EA          NOP            - A:FF X:35 Y:66 SP:f3 ..-..I.C    5392267
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  23/$17
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:76 Y:A6 SP:f3 ..-..I.C    5411849
+
+Monitor: #5 (Stop on store dc01)  102/$066,  40/$28
+.C:1186  8E 01 DC    STX $DC01      - A:29 X:FF Y:66 SP:f3 N.-..I.C    5411866
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,   9/$09
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:36 Y:66 SP:f3 N.-..I.C    5411898
+
+Monitor: #5 (Stop on store dc01)  103/$067,  24/$18
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:36 Y:66 SP:f3 N.-..I.C    5411913
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  29/$1d
+.C:11a9  EA          NOP            - A:FF X:36 Y:66 SP:f3 ..-..I.C    5411918
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  31/$1f
+.C:11aa  EA          NOP            - A:FF X:36 Y:66 SP:f3 ..-..I.C    5411920
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  33/$21
+.C:11ab  EA          NOP            - A:FF X:36 Y:66 SP:f3 ..-..I.C    5411922
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  35/$23
+.C:11ac  EA          NOP            - A:FF X:36 Y:66 SP:f3 ..-..I.C    5411924
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  24/$18
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:77 Y:A6 SP:f3 ..-..I.C    5431506
+
+Monitor: #5 (Stop on store dc01)  102/$066,  41/$29
+.C:1186  8E 01 DC    STX $DC01      - A:2D X:FF Y:66 SP:f3 N.-..I.C    5431523
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,  10/$0a
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:37 Y:66 SP:f3 N.-..I.C    5431555
+
+Monitor: #5 (Stop on store dc01)  103/$067,  25/$19
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:37 Y:66 SP:f3 N.-..I.C    5431570
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  30/$1e
+.C:11a9  EA          NOP            - A:FF X:37 Y:66 SP:f3 ..-..I.C    5431575
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  32/$20
+.C:11aa  EA          NOP            - A:FF X:37 Y:66 SP:f3 ..-..I.C    5431577
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  34/$22
+.C:11ab  EA          NOP            - A:FF X:37 Y:66 SP:f3 ..-..I.C    5431579
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  36/$24
+.C:11ac  EA          NOP            - A:FF X:37 Y:66 SP:f3 ..-..I.C    5431581
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  25/$19
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:78 Y:A6 SP:f3 ..-..I.C    5451163
+
+Monitor: #5 (Stop on store dc01)  102/$066,  42/$2a
+.C:1186  8E 01 DC    STX $DC01      - A:31 X:FF Y:66 SP:f3 N.-..I.C    5451180
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,  11/$0b
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:38 Y:66 SP:f3 N.-..I.C    5451212
+
+Monitor: #5 (Stop on store dc01)  103/$067,  26/$1a
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:38 Y:66 SP:f3 N.-..I.C    5451227
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  31/$1f
+.C:11a9  EA          NOP            - A:FF X:38 Y:66 SP:f3 ..-..I.C    5451232
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  33/$21
+.C:11aa  EA          NOP            - A:FF X:38 Y:66 SP:f3 ..-..I.C    5451234
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  35/$23
+.C:11ab  EA          NOP            - A:FF X:38 Y:66 SP:f3 ..-..I.C    5451236
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  37/$25
+.C:11ac  EA          NOP            - A:FF X:38 Y:66 SP:f3 ..-..I.C    5451238
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  26/$1a
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:79 Y:A6 SP:f3 ..-..I.C    5470820
+
+Monitor: #5 (Stop on store dc01)  102/$066,  43/$2b
+.C:1186  8E 01 DC    STX $DC01      - A:35 X:FF Y:66 SP:f3 N.-..I.C    5470837
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,  12/$0c
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:39 Y:66 SP:f3 N.-..I.C    5470869
+
+Monitor: #5 (Stop on store dc01)  103/$067,  27/$1b
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:39 Y:66 SP:f3 N.-..I.C    5470884
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  32/$20
+.C:11a9  EA          NOP            - A:FF X:39 Y:66 SP:f3 ..-..I.C    5470889
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  34/$22
+.C:11aa  EA          NOP            - A:FF X:39 Y:66 SP:f3 ..-..I.C    5470891
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  36/$24
+.C:11ab  EA          NOP            - A:FF X:39 Y:66 SP:f3 ..-..I.C    5470893
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  38/$26
+.C:11ac  EA          NOP            - A:FF X:39 Y:66 SP:f3 ..-..I.C    5470895
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  27/$1b
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:7A Y:A6 SP:f3 ..-..I.C    5490477
+
+Monitor: #5 (Stop on store dc01)  102/$066,  44/$2c
+.C:1186  8E 01 DC    STX $DC01      - A:39 X:FF Y:66 SP:f3 N.-..I.C    5490494
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,  13/$0d
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:3A Y:66 SP:f3 N.-..I.C    5490526
+
+Monitor: #5 (Stop on store dc01)  103/$067,  28/$1c
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:3A Y:66 SP:f3 N.-..I.C    5490541
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  33/$21
+.C:11a9  EA          NOP            - A:FF X:3A Y:66 SP:f3 ..-..I.C    5490546
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  35/$23
+.C:11aa  EA          NOP            - A:FF X:3A Y:66 SP:f3 ..-..I.C    5490548
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  37/$25
+.C:11ab  EA          NOP            - A:FF X:3A Y:66 SP:f3 ..-..I.C    5490550
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  39/$27
+.C:11ac  EA          NOP            - A:FF X:3A Y:66 SP:f3 ..-..I.C    5490552
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  28/$1c
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:7B Y:A6 SP:f3 ..-..I.C    5510134
+
+Monitor: #5 (Stop on store dc01)  102/$066,  45/$2d
+.C:1186  8E 01 DC    STX $DC01      - A:3D X:FF Y:66 SP:f3 N.-..I.C    5510151
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,  14/$0e
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:3B Y:66 SP:f3 N.-..I.C    5510183
+
+Monitor: #5 (Stop on store dc01)  103/$067,  29/$1d
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:3B Y:66 SP:f3 N.-..I.C    5510198
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  34/$22
+.C:11a9  EA          NOP            - A:FF X:3B Y:66 SP:f3 ..-..I.C    5510203
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  36/$24
+.C:11aa  EA          NOP            - A:FF X:3B Y:66 SP:f3 ..-..I.C    5510205
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  38/$26
+.C:11ab  EA          NOP            - A:FF X:3B Y:66 SP:f3 ..-..I.C    5510207
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  40/$28
+.C:11ac  EA          NOP            - A:FF X:3B Y:66 SP:f3 ..-..I.C    5510209
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  29/$1d
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:7C Y:A6 SP:f3 ..-..I.C    5529791
+
+Monitor: #5 (Stop on store dc01)  102/$066,  46/$2e
+.C:1186  8E 01 DC    STX $DC01      - A:41 X:FF Y:66 SP:f3 N.-..I.C    5529808
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,  15/$0f
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:3C Y:66 SP:f3 N.-..I.C    5529840
+
+Monitor: #5 (Stop on store dc01)  103/$067,  30/$1e
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:3C Y:66 SP:f3 N.-..I.C    5529855
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  35/$23
+.C:11a9  EA          NOP            - A:FF X:3C Y:66 SP:f3 ..-..I.C    5529860
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  37/$25
+.C:11aa  EA          NOP            - A:FF X:3C Y:66 SP:f3 ..-..I.C    5529862
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  39/$27
+.C:11ab  EA          NOP            - A:FF X:3C Y:66 SP:f3 ..-..I.C    5529864
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  41/$29
+.C:11ac  EA          NOP            - A:FF X:3C Y:66 SP:f3 ..-..I.C    5529866
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  30/$1e
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:7D Y:A6 SP:f3 ..-..I.C    5549448
+
+Monitor: #5 (Stop on store dc01)  102/$066,  47/$2f
+.C:1186  8E 01 DC    STX $DC01      - A:45 X:FF Y:66 SP:f3 N.-..I.C    5549465
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,  16/$10
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:3D Y:66 SP:f3 N.-..I.C    5549497
+
+Monitor: #5 (Stop on store dc01)  103/$067,  31/$1f
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:3D Y:66 SP:f3 N.-..I.C    5549512
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  36/$24
+.C:11a9  EA          NOP            - A:FF X:3D Y:66 SP:f3 ..-..I.C    5549517
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  38/$26
+.C:11aa  EA          NOP            - A:FF X:3D Y:66 SP:f3 ..-..I.C    5549519
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  40/$28
+.C:11ab  EA          NOP            - A:FF X:3D Y:66 SP:f3 ..-..I.C    5549521
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  42/$2a
+.C:11ac  EA          NOP            - A:FF X:3D Y:66 SP:f3 ..-..I.C    5549523
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  31/$1f
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:7E Y:A6 SP:f3 ..-..I.C    5569105
+
+Monitor: #5 (Stop on store dc01)  102/$066,  48/$30
+.C:1186  8E 01 DC    STX $DC01      - A:49 X:FF Y:66 SP:f3 N.-..I.C    5569122
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,  17/$11
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:3E Y:66 SP:f3 N.-..I.C    5569154
+
+Monitor: #5 (Stop on store dc01)  103/$067,  32/$20
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:3E Y:66 SP:f3 N.-..I.C    5569169
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  37/$25
+.C:11a9  EA          NOP            - A:FF X:3E Y:66 SP:f3 ..-..I.C    5569174
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  39/$27
+.C:11aa  EA          NOP            - A:FF X:3E Y:66 SP:f3 ..-..I.C    5569176
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  41/$29
+.C:11ab  EA          NOP            - A:FF X:3E Y:66 SP:f3 ..-..I.C    5569178
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  43/$2b
+.C:11ac  EA          NOP            - A:FF X:3E Y:66 SP:f3 ..-..I.C    5569180
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  32/$20
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:7F Y:A6 SP:f3 ..-..I.C    5588762
+
+Monitor: #5 (Stop on store dc01)  102/$066,  49/$31
+.C:1186  8E 01 DC    STX $DC01      - A:4D X:FF Y:66 SP:f3 N.-..I.C    5588779
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  103/$067,  18/$12
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:3F Y:66 SP:f3 N.-..I.C    5588811
+
+Monitor: #5 (Stop on store dc01)  103/$067,  33/$21
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:3F Y:66 SP:f3 N.-..I.C    5588826
+
+Monitor: #1 (Stop on  exec 11a9)  103/$067,  38/$26
+.C:11a9  EA          NOP            - A:FF X:3F Y:66 SP:f3 N.-..I.C    5588831
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11aa)  103/$067,  40/$28
+.C:11aa  EA          NOP            - A:FF X:3F Y:66 SP:f3 N.-..I.C    5588833
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11ab)  103/$067,  42/$2a
+.C:11ab  EA          NOP            - A:FF X:3F Y:66 SP:f3 N.-..I.C    5588835
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11ac)  103/$067,  44/$2c
+.C:11ac  EA          NOP            - A:FF X:3F Y:66 SP:f3 N.-..I.C    5588837
+Executing: save "/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch37/shots/lightpen8565_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  101/$065,  32/$20
+.C:1179  8D 01 DC    STA $DC01      - A:EF X:80 Y:A6 SP:f3 ..-..I.C    5608355
+
+Monitor: #5 (Stop on store dc01)  101/$065,  49/$31
+.C:1186  8E 01 DC    STX $DC01      - A:4D X:FF Y:65 SP:f3 N.-..I.C    5608372
+
+VSync: Sync reset
+Monitor: #5 (Stop on store dc01)  102/$066,  18/$12
+.C:1199  8D 01 DC    STA $DC01      - A:EF X:00 Y:65 SP:f3 N.-..I.C    5608404
+
+Monitor: #5 (Stop on store dc01)  102/$066,  33/$21
+.C:11a4  8D 01 DC    STA $DC01      - A:FF X:00 Y:65 SP:f3 N.-..I.C    5608419
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 017. Emulation of memory corruption is disabled.

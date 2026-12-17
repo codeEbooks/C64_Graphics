@@ -1,0 +1,3068 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmpn3qdpzjg/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /usr/local/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 5562648 -exitscreenshot /home/user/vic2/repo/ch35/shots/rows.png -moncommands /tmp/tmpn3qdpzjg/mon.txt -autostart /home/user/vic2/repo/ch35/rows.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-vmli1hlb/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-vmli1hlb/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch35/rows.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch35/rows.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch35/rows.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch35/rows.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch35/rows.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch35/rows.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 11a0 if @ram:$02 < $81
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$11a0
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 1 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 1 "bank ram"
+Monitor: Setting checkpoint 1 command to: bank ram
+
+Monitor playback command: break exec 11a1 if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 2  C:$11a1
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 2 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 2 "save \"/home/user/vic2/repo/ch35/shots/rows_ram.bin\" 0 0000 bfff"
+Monitor: Setting checkpoint 2 command to: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+
+Monitor playback command: break exec 11a2 if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 3  C:$11a2
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 3 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 3 "bank io"
+Monitor: Setting checkpoint 3 command to: bank io
+
+Monitor playback command: break exec 11a3 if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 4  C:$11a3
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 4 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 4 "save \"/home/user/vic2/repo/ch35/shots/rows_io.bin\" 0 d000 dbff"
+Monitor: Setting checkpoint 4 command to: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+
+Monitor playback command: watch store d000 d02e if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 5  C:$d000
+Monitor: -$d02e
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 5 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: watch store d800 dbe7 if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 6  C:$d800
+Monitor: -$dbe7
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 6 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: watch store dd00 dd00 if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 7  C:$dd00
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 7 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 117b if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 8  C:$117b
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 8 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 11bc if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 9  C:$11bc
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 9 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 11bd if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 10  C:$11bd
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 10 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 11ef if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 11  C:$11ef
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 11 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 11f0 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 12  C:$11f0
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 12 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 122e if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 13  C:$122e
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 13 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 122f if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 14  C:$122f
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 14 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 126d if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 15  C:$126d
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 15 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 126e if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 16  C:$126e
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 16 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 128b if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 17  C:$128b
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 17 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+Closed monitor command playback file: /tmp/tmpn3qdpzjg/mon.txt
+VSync: Sync reset
+Monitor: #5 (Stop on store d016)    0/$000,  46/$2e
+.C:fcef  8E 16 D0    STX $D016      - A:30 X:05 Y:00 SP:ff ..-..I.C         46
+#7 (Stop on store dd00)    1/$001,  47/$2f
+.C:fdcd  8D 00 DD    STA $DD00      - A:07 X:FF Y:00 SP:fd ..-..I.C        110
+
+Unit 8: RESET.
+VSync: Sync reset
+Monitor: #7 (Stop on store dd00)    2/$002,  53/$35
+.C:ee93  8D 00 DD    STA $DD00      - A:57 X:FF Y:00 SP:fd ..-..I.C        179
+
+VSync: Sync reset
+AUTOSTART: Injecting program data at $0801 (size $7f10)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  61/$3d
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3042898
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   0/$00
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3042900
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   2/$02
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3042902
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   4/$04
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3042904
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  60/$3c
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3062553
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 11a1)  251/$0fb,  62/$3e
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3062555
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   1/$01
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3062557
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   3/$03
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3062559
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3082211
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3082213
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3082215
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3082217
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3101867
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3101869
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3101871
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3101873
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3121523
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3121525
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3121527
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3121529
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3141179
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3141181
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3141183
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3141185
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3160835
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3160837
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3160839
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3160841
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3180491
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3180493
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3180495
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3180497
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3200147
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3200149
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3200151
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3200153
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3219803
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3219805
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3219807
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3219809
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3239459
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3239461
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3239463
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3239465
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3259115
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3259117
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3259119
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3259121
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3278771
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3278773
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3278775
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3278777
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3298427
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3298429
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3298431
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3298433
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3318083
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3318085
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3318087
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3318089
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3337739
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3337741
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3337743
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3337745
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3357395
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3357397
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3357399
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3357401
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3377051
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3377053
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3377055
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3377057
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3396707
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3396709
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3396711
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3396713
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3416363
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3416365
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3416367
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3416369
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3436019
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3436021
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3436023
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3436025
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3455675
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3455677
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3455679
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3455681
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3475331
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3475333
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3475335
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3475337
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3494987
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3494989
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3494991
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3494993
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3514643
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3514645
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3514647
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3514649
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3534299
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3534301
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3534303
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3534305
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3553955
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3553957
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3553959
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3553961
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3573611
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3573613
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3573615
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3573617
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3593267
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3593269
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3593271
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3593273
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3612923
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3612925
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3612927
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3612929
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3632579
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3632581
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3632583
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3632585
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3652235
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3652237
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3652239
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3652241
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3671891
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3671893
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3671895
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3671897
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3691547
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3691549
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3691551
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3691553
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3711203
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3711205
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3711207
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3711209
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3730859
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3730861
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3730863
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3730865
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3750515
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3750517
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3750519
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3750521
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3770171
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3770173
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3770175
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3770177
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3789827
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3789829
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3789831
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3789833
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3809483
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3809485
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3809487
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3809489
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3829139
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3829141
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3829143
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3829145
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3848795
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3848797
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3848799
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3848801
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3868451
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3868453
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3868455
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3868457
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3888107
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3888109
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3888111
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3888113
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3907763
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3907765
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3907767
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3907769
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3927419
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3927421
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3927423
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3927425
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3947075
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3947077
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3947079
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3947081
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3966731
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3966733
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3966735
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3966737
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3986387
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3986389
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3986391
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    3986393
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4006043
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4006045
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4006047
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4006049
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4025699
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4025701
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4025703
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4025705
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4045355
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4045357
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4045359
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4045361
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4065011
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4065013
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4065015
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4065017
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4084667
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4084669
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4084671
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4084673
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4104323
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4104325
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4104327
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4104329
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4123979
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4123981
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4123983
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4123985
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4143635
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4143637
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4143639
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4143641
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4163291
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4163293
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4163295
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4163297
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4182947
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4182949
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4182951
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4182953
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4202603
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4202605
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4202607
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4202609
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4222259
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4222261
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4222263
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4222265
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4241915
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4241917
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4241919
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4241921
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4261571
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4261573
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4261575
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4261577
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4281227
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4281229
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4281231
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4281233
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4300883
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4300885
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4300887
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4300889
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4320539
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4320541
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4320543
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4320545
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4340195
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4340197
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4340199
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4340201
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4359851
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4359853
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4359855
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4359857
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4379507
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4379509
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4379511
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4379513
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4399163
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4399165
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4399167
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4399169
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4418819
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4418821
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4418823
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4418825
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4438475
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4438477
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4438479
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4438481
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4458131
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4458133
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4458135
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4458137
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4477787
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4477789
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4477791
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4477793
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4497443
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4497445
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4497447
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4497449
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4517099
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4517101
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4517103
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4517105
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4536755
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4536757
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4536759
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4536761
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4556411
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4556413
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4556415
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4556417
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4576067
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4576069
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4576071
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4576073
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4595723
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4595725
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4595727
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4595729
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4615379
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4615381
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4615383
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4615385
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4635035
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4635037
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4635039
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4635041
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4654691
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4654693
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4654695
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4654697
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4674347
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4674349
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4674351
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4674353
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4694003
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4694005
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4694007
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4694009
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4713659
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4713661
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4713663
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4713665
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4733315
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4733317
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4733319
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4733321
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4752971
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4752973
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4752975
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4752977
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4772627
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4772629
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4772631
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4772633
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4792283
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4792285
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4792287
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4792289
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4811939
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4811941
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4811943
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4811945
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4831595
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4831597
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4831599
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4831601
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4851251
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4851253
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4851255
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4851257
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4870907
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4870909
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4870911
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4870913
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4890563
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4890565
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4890567
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4890569
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4910219
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4910221
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4910223
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4910225
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4929875
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4929877
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4929879
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4929881
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4949531
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4949533
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4949535
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4949537
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4969187
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4969189
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4969191
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4969193
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4988843
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4988845
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4988847
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    4988849
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5008499
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5008501
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5008503
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5008505
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5028155
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5028157
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5028159
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5028161
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5047811
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5047813
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5047815
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5047817
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5067467
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5067469
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5067471
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5067473
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5087123
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5087125
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5087127
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5087129
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5106779
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5106781
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5106783
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5106785
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5126435
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5126437
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5126439
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5126441
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5146091
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5146093
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5146095
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5146097
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5165747
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5165749
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5165751
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5165753
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5185403
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5185405
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5185407
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5185409
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5205059
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5205061
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5205063
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5205065
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5224715
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5224717
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5224719
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5224721
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5244371
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5244373
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5244375
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5244377
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5264027
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5264029
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5264031
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5264033
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5283683
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5283685
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5283687
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5283689
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5303339
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5303341
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5303343
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5303345
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5322995
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5322997
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5322999
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5323001
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5342651
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5342653
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5342655
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5342657
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5362307
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5362309
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5362311
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5362313
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5381963
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5381965
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5381967
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5381969
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5401619
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5401621
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5401623
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5401625
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5421275
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5421277
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5421279
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5421281
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5440931
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5440933
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5440935
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5440937
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5460587
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5460589
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5460591
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5460593
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5480243
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5480245
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5480247
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5480249
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5499899
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5499901
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5499903
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5499905
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5519555
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5519557
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5519559
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 ..-..I..    5519561
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 11a0)  251/$0fb,  62/$3e
+.C:11a0  EA          NOP            - A:68 X:FF Y:00 SP:f3 N.-..I..    5539211
+Executing: bank ram
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 11a1)  252/$0fc,   1/$01
+.C:11a1  EA          NOP            - A:68 X:FF Y:00 SP:f3 N.-..I..    5539213
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 11a2)  252/$0fc,   3/$03
+.C:11a2  EA          NOP            - A:68 X:FF Y:00 SP:f3 N.-..I..    5539215
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 11a3)  252/$0fc,   5/$05
+.C:11a3  EA          NOP            - A:68 X:FF Y:00 SP:f3 N.-..I..    5539217
+Executing: save "/home/user/vic2/repo/ch35/shots/rows_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/rows_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on store d012)  252/$0fc,  25/$19
+.C:11b0  8D 12 D0    STA $D012      - A:6A X:FF Y:00 SP:f3 ..-..I..    5539237
+
+Monitor: #5 (Stop on store d019)  252/$0fc,  31/$1f
+.C:11b5  8D 19 D0    STA $D019      - A:01 X:FF Y:00 SP:f3 ..-..I..    5539243
+
+Monitor: #9 (Stop on  exec 11bc)  252/$0fc,  37/$25
+.C:11bc  40          RTI            - A:01 X:FF Y:00 SP:f3 ..-..I..    5539249
+
+VSync: Sync reset
+Monitor: #10 (Stop on  exec 11bd)  106/$06a,  20/$14
+.C:11bd  85 04       STA $04        - A:01 X:FF Y:00 SP:f3 ..-..I..    5549690
+
+Monitor: #5 (Stop on store d001)  106/$06a,  29/$1d
+.C:11c1  8D 01 D0    STA $D001      - A:7D X:FF Y:00 SP:f3 ..-..I..    5549699
+
+Monitor: #5 (Stop on store d003)  106/$06a,  33/$21
+.C:11c4  8D 03 D0    STA $D003      - A:7D X:FF Y:00 SP:f3 ..-..I..    5549703
+
+Monitor: #5 (Stop on store d005)  106/$06a,  37/$25
+.C:11c7  8D 05 D0    STA $D005      - A:7D X:FF Y:00 SP:f3 ..-..I..    5549707
+
+Monitor: #5 (Stop on store d007)  106/$06a,  41/$29
+.C:11ca  8D 07 D0    STA $D007      - A:7D X:FF Y:00 SP:f3 ..-..I..    5549711
+
+Monitor: #5 (Stop on store d009)  106/$06a,  45/$2d
+.C:11cd  8D 09 D0    STA $D009      - A:7D X:FF Y:00 SP:f3 ..-..I..    5549715
+
+Monitor: #5 (Stop on store d00b)  106/$06a,  49/$31
+.C:11d0  8D 0B D0    STA $D00B      - A:7D X:FF Y:00 SP:f3 ..-..I..    5549719
+
+Monitor: #5 (Stop on store d00d)  106/$06a,  53/$35
+.C:11d3  8D 0D D0    STA $D00D      - A:7D X:FF Y:00 SP:f3 ..-..I..    5549723
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d00f)  108/$06c,  12/$0c
+.C:11d6  8D 0F D0    STA $D00F      - A:7D X:FF Y:00 SP:f3 ..-..I..    5549808
+
+Monitor: #5 (Stop on store d012)  108/$06c,  30/$1e
+.C:11e5  8D 12 D0    STA $D012      - A:7D X:FF Y:00 SP:f3 ..-..I..    5549826
+
+Monitor: #5 (Stop on store d019)  108/$06c,  36/$24
+.C:11ea  8D 19 D0    STA $D019      - A:01 X:FF Y:00 SP:f3 ..-..I..    5549832
+
+Monitor: #11 (Stop on  exec 11ef)  108/$06c,  39/$27
+.C:11ef  40          RTI            - A:01 X:FF Y:00 SP:f3 ..-..I..    5549835
+
+VSync: Sync reset
+Monitor: #12 (Stop on  exec 11f0)  125/$07d,  20/$14
+.C:11f0  85 04       STA $04        - A:01 X:FF Y:00 SP:f3 ..-..I..    5550887
+
+Monitor: #5 (Stop on store d018)  125/$07d,  29/$1d
+.C:11f4  8D 18 D0    STA $D018      - A:18 X:FF Y:00 SP:f3 ..-..I..    5550896
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d001)  126/$07e,  26/$1a
+.C:1200  8D 01 D0    STA $D001      - A:92 X:FF Y:00 SP:f3 N.-..I.C    5550956
+
+Monitor: #5 (Stop on store d003)  126/$07e,  30/$1e
+.C:1203  8D 03 D0    STA $D003      - A:92 X:FF Y:00 SP:f3 N.-..I.C    5550960
+
+Monitor: #5 (Stop on store d005)  126/$07e,  34/$22
+.C:1206  8D 05 D0    STA $D005      - A:92 X:FF Y:00 SP:f3 N.-..I.C    5550964
+
+Monitor: #5 (Stop on store d007)  126/$07e,  38/$26
+.C:1209  8D 07 D0    STA $D007      - A:92 X:FF Y:00 SP:f3 N.-..I.C    5550968
+
+Monitor: #5 (Stop on store d009)  126/$07e,  42/$2a
+.C:120c  8D 09 D0    STA $D009      - A:92 X:FF Y:00 SP:f3 N.-..I.C    5550972
+
+Monitor: #5 (Stop on store d00b)  126/$07e,  46/$2e
+.C:120f  8D 0B D0    STA $D00B      - A:92 X:FF Y:00 SP:f3 N.-..I.C    5550976
+
+Monitor: #5 (Stop on store d00d)  126/$07e,  50/$32
+.C:1212  8D 0D D0    STA $D00D      - A:92 X:FF Y:00 SP:f3 N.-..I.C    5550980
+
+Monitor: #5 (Stop on store d00f)  126/$07e,  54/$36
+.C:1215  8D 0F D0    STA $D00F      - A:92 X:FF Y:00 SP:f3 N.-..I.C    5550984
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d012)  127/$07f,  28/$1c
+.C:1224  8D 12 D0    STA $D012      - A:92 X:FF Y:00 SP:f3 N.-..I.C    5551021
+
+Monitor: #5 (Stop on store d019)  127/$07f,  34/$22
+.C:1229  8D 19 D0    STA $D019      - A:01 X:FF Y:00 SP:f3 ..-..I.C    5551027
+
+Monitor: #13 (Stop on  exec 122e)  127/$07f,  37/$25
+.C:122e  40          RTI            - A:01 X:FF Y:00 SP:f3 ..-..I.C    5551030
+
+VSync: Sync reset
+Monitor: #14 (Stop on  exec 122f)  146/$092,  20/$14
+.C:122f  85 04       STA $04        - A:01 X:FF Y:00 SP:f3 ..-..I..    5552210
+
+Monitor: #5 (Stop on store d018)  146/$092,  29/$1d
+.C:1233  8D 18 D0    STA $D018      - A:28 X:FF Y:00 SP:f3 ..-..I..    5552219
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d001)  148/$094,  25/$19
+.C:123f  8D 01 D0    STA $D001      - A:A7 X:FF Y:00 SP:f3 N.-..I.C    5552341
+
+Monitor: #5 (Stop on store d003)  148/$094,  29/$1d
+.C:1242  8D 03 D0    STA $D003      - A:A7 X:FF Y:00 SP:f3 N.-..I.C    5552345
+
+Monitor: #5 (Stop on store d005)  148/$094,  33/$21
+.C:1245  8D 05 D0    STA $D005      - A:A7 X:FF Y:00 SP:f3 N.-..I.C    5552349
+
+Monitor: #5 (Stop on store d007)  148/$094,  37/$25
+.C:1248  8D 07 D0    STA $D007      - A:A7 X:FF Y:00 SP:f3 N.-..I.C    5552353
+
+Monitor: #5 (Stop on store d009)  148/$094,  41/$29
+.C:124b  8D 09 D0    STA $D009      - A:A7 X:FF Y:00 SP:f3 N.-..I.C    5552357
+
+Monitor: #5 (Stop on store d00b)  148/$094,  45/$2d
+.C:124e  8D 0B D0    STA $D00B      - A:A7 X:FF Y:00 SP:f3 N.-..I.C    5552361
+
+Monitor: #5 (Stop on store d00d)  148/$094,  49/$31
+.C:1251  8D 0D D0    STA $D00D      - A:A7 X:FF Y:00 SP:f3 N.-..I.C    5552365
+
+Monitor: #5 (Stop on store d00f)  148/$094,  53/$35
+.C:1254  8D 0F D0    STA $D00F      - A:A7 X:FF Y:00 SP:f3 N.-..I.C    5552369
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d012)  149/$095,  27/$1b
+.C:1263  8D 12 D0    STA $D012      - A:A7 X:FF Y:00 SP:f3 N.-..I.C    5552406
+
+Monitor: #5 (Stop on store d019)  149/$095,  33/$21
+.C:1268  8D 19 D0    STA $D019      - A:01 X:FF Y:00 SP:f3 ..-..I.C    5552412
+
+Monitor: #15 (Stop on  exec 126d)  149/$095,  36/$24
+.C:126d  40          RTI            - A:01 X:FF Y:00 SP:f3 ..-..I.C    5552415
+
+VSync: Sync reset
+Monitor: #16 (Stop on  exec 126e)  167/$0a7,  18/$12
+.C:126e  85 04       STA $04        - A:01 X:FF Y:00 SP:f3 ..-..I..    5553531
+
+Monitor: #5 (Stop on store d018)  167/$0a7,  27/$1b
+.C:1272  8D 18 D0    STA $D018      - A:38 X:FF Y:00 SP:f3 ..-..I..    5553540
+
+Monitor: #5 (Stop on store d012)  167/$0a7,  45/$2d
+.C:1281  8D 12 D0    STA $D012      - A:FB X:FF Y:00 SP:f3 N.-..I..    5553558
+
+Monitor: #5 (Stop on store d019)  167/$0a7,  51/$33
+.C:1286  8D 19 D0    STA $D019      - A:01 X:FF Y:00 SP:f3 ..-..I..    5553564
+
+Monitor: #17 (Stop on  exec 128b)  167/$0a7,  54/$36
+.C:128b  40          RTI            - A:01 X:FF Y:00 SP:f3 ..-..I..    5553567
+
+VSync: Sync reset
+Monitor: #8 (Stop on  exec 117b)  251/$0fb,  11/$0b
+.C:117b  85 04       STA $04        - A:01 X:FF Y:00 SP:f3 ..-..I..    5558816
+
+Monitor: #5 (Stop on store d018)  251/$0fb,  23/$17
+.C:1181  8D 18 D0    STA $D018      - A:08 X:FF Y:00 SP:f3 ..-..I..    5558828
+
+Monitor: #5 (Stop on store d001)  251/$0fb,  29/$1d
+.C:1186  8D 01 D0    STA $D001      - A:68 X:FF Y:00 SP:f3 ..-..I..    5558834
+
+Monitor: #5 (Stop on store d003)  251/$0fb,  33/$21
+.C:1189  8D 03 D0    STA $D003      - A:68 X:FF Y:00 SP:f3 ..-..I..    5558838
+
+Monitor: #5 (Stop on store d005)  251/$0fb,  37/$25
+.C:118c  8D 05 D0    STA $D005      - A:68 X:FF Y:00 SP:f3 ..-..I..    5558842
+
+Monitor: #5 (Stop on store d007)  251/$0fb,  41/$29
+.C:118f  8D 07 D0    STA $D007      - A:68 X:FF Y:00 SP:f3 ..-..I..    5558846
+
+Monitor: #5 (Stop on store d009)  251/$0fb,  45/$2d
+.C:1192  8D 09 D0    STA $D009      - A:68 X:FF Y:00 SP:f3 ..-..I..    5558850
+
+Monitor: #5 (Stop on store d00b)  251/$0fb,  49/$31
+.C:1195  8D 0B D0    STA $D00B      - A:68 X:FF Y:00 SP:f3 ..-..I..    5558854
+
+Monitor: #5 (Stop on store d00d)  251/$0fb,  53/$35
+.C:1198  8D 0D D0    STA $D00D      - A:68 X:FF Y:00 SP:f3 ..-..I..    5558858
+
+Monitor: #5 (Stop on store d00f)  251/$0fb,  57/$39
+.C:119b  8D 0F D0    STA $D00F      - A:68 X:FF Y:00 SP:f3 ..-..I..    5558862
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d012)  252/$0fc,  25/$19
+.C:11b0  8D 12 D0    STA $D012      - A:6A X:FF Y:00 SP:f3 ..-..I..    5558893
+
+Monitor: #5 (Stop on store d019)  252/$0fc,  31/$1f
+.C:11b5  8D 19 D0    STA $D019      - A:01 X:FF Y:00 SP:f3 ..-..I..    5558899
+
+Monitor: #9 (Stop on  exec 11bc)  252/$0fc,  37/$25
+.C:11bc  40          RTI            - A:01 X:FF Y:00 SP:f3 ..-..I..    5558905
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 0567. Emulation of memory corruption is disabled.

@@ -1,0 +1,200 @@
+; chapter 28: the file of ch10, the same glyphs; the play area is drawn with them.
+; mctiles.txt -- chapter 10: the glyphs of chapter 9's tiles, drawn again in
+; multicolour for codes $40-$52, in the same order, so that chapter 9's tiles
+; and maps serve unchanged. A row is four pairs of bits, each two pixels wide:
+; . the background ($D021), a the first shared colour ($D022), b the second
+; ($D023), # the glyph's own colour, from Color RAM, 0-7.
+; The three shared colours, the common palette: black, brown, grey.
+; tools/glyphs.py turns it into mctiles.bin and the colours into mctiles.col:
+;     python3 ../tools/glyphs.py mctiles.txt -o mctiles.bin --colours mctiles.col
+shared 0 9 12
+
+glyph $40 brick colour 2
+##b#
+##b#
+aaba
+bbbb
+b###
+b###
+baaa
+bbbb
+
+glyph $41 grass colour 5
+.#.#
+####
+#a##
+a#a#
+aaaa
+aa.a
+aaaa
+a.aa
+
+glyph $42 earth colour 2
+aaaa
+a#aa
+aaa.
+.aaa
+aa#a
+aaaa
+#aa.
+aaaa
+
+glyph $43 surf colour 6
+....
+.b..
+b#b.
+####
+##b#
+####
+####
+#b##
+
+glyph $44 deep water colour 6
+####
+##.#
+####
+#b##
+####
+.###
+####
+###.
+
+glyph $45 fall colour 3
+#b#b
+#b##
+##b#
+b#b#
+#b##
+##b#
+#b#b
+b###
+
+glyph $46 belt colour 1
+bbbb
+#b#b
+bbbb
+aaaa
+....
+....
+....
+....
+
+glyph $47 rollers colour 1
+.aa.
+a#ba
+abba
+.aa.
+....
+....
+....
+....
+
+glyph $48 fire colour 7
+..#.
+.##.
+.#a.
+##a#
+#aa#
+#a##
+.##.
+....
+
+glyph $49 coals colour 2
+a#a#
+#a#a
+aa#a
+#aaa
+aaaa
+a#a.
+aaaa
+.aa.
+
+glyph $4a ladder, left colour 7
+a...
+a...
+a###
+a...
+a...
+a...
+a###
+a...
+
+glyph $4b ladder, right colour 7
+...a
+...a
+###a
+...a
+...a
+...a
+###a
+...a
+
+glyph $4c girder colour 2
+bbbb
+b#b#
+#b#b
+bbbb
+aaaa
+....
+....
+....
+
+glyph $4d gem, top left colour 5
+....
+....
+...b
+..b#
+.b##
+b###
+####
+####
+
+glyph $4e gem, top right colour 5
+....
+....
+b...
+#b..
+##b.
+###b
+####
+####
+
+glyph $4f gem, bottom left colour 5
+.###
+..##
+...#
+....
+....
+....
+....
+....
+
+glyph $50 gem, bottom right colour 5
+###.
+##..
+#...
+....
+....
+....
+....
+....
+
+glyph $51 star colour 7
+....
+.#..
+###.
+.#..
+....
+...b
+....
+....
+
+glyph $52 twinkle colour 1
+....
+..#.
+....
+....
+b...
+....
+...#
+....

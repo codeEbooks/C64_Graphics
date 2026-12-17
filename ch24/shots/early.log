@@ -1,0 +1,421 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmp4_etfvkj/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /opt/vice-3.10/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 2 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 3341520 -exitscreenshot /home/user/vic2/repo/ch24/shots/early.png -moncommands /tmp/tmp4_etfvkj/mon.txt -autostart /home/user/vic2/repo/ch24/early.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-jx_tgkt6/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-jx_tgkt6/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch24/early.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch24/early.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch24/early.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch24/early.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch24/early.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch24/early.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 0810
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$0810
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: break exec 08a7
+Monitor: BREAK: 
+Monitor: 2  C:$08a7
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: break exec 08bb
+Monitor: BREAK: 
+Monitor: 3  C:$08bb
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store d011
+Monitor: WATCH: 
+Monitor: 4  C:$d011
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store d016
+Monitor: WATCH: 
+Monitor: 5  C:$d016
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store 3fff
+Monitor: WATCH: 
+Monitor: 6  C:$3fff
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store 39ff
+Monitor: WATCH: 
+Monitor: 7  C:$39ff
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+Closed monitor command playback file: /tmp/tmp4_etfvkj/mon.txt
+VSync: Sync reset
+Unit 8: RESET.
+Monitor: #5 (Stop on store d016)    0/$000,  46/$2e
+.C:fcef  8E 16 D0    STX $D016      - A:30 X:05 Y:00 SP:ff ..-..I.C         46
+#7 (Stop on store 39ff)  141/$08d,  29/$1d
+.C:fd73  91 C1       STA ($C1),Y    - A:55 X:00 Y:FF SP:fd ..-..I.C     696872
+
+Monitor: #7 (Stop on store 39ff)  141/$08d,  44/$2c
+.C:fd7a  91 C1       STA ($C1),Y    - A:AB X:00 Y:FF SP:fd N.-..I..     696887
+
+Monitor: #7 (Stop on store 39ff)  141/$08d,  59/$3b
+.C:fd81  91 C1       STA ($C1),Y    - A:00 X:00 Y:FF SP:fd ..-..IZC     696902
+
+VSync: Sync reset
+Monitor: #6 (Stop on store 3fff)  113/$071,  11/$0b
+.C:fd73  91 C1       STA ($C1),Y    - A:55 X:00 Y:FF SP:fd ..-..I.C     773714
+
+Monitor: #6 (Stop on store 3fff)  113/$071,  26/$1a
+.C:fd7a  91 C1       STA ($C1),Y    - A:AB X:00 Y:FF SP:fd N.-..I..     773729
+
+Monitor: #6 (Stop on store 3fff)  113/$071,  41/$29
+.C:fd81  91 C1       STA ($C1),Y    - A:00 X:00 Y:FF SP:fd ..-..IZC     773744
+
+VSync: Sync reset
+Monitor: #5 (Stop on store d016)  306/$132,  28/$1c
+.C:e5ad  9D FF CF    STA $CFFF,X    - A:08 X:17 Y:FF SP:f9 ..-..I..    2004562
+
+VSync: Sync reset
+Monitor: #4 (Stop on store d011)  307/$133,  35/$23
+.C:e5ad  9D FF CF    STA $CFFF,X    - A:9B X:12 Y:FF SP:f9 N.-..I..    2004632
+
+VSync: Sync reset
+AUTOSTART: Injecting program data at $0801 (size $00e4)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Monitor: #1 (Stop on  exec 0810)   37/$025,  58/$3a
+.C:0810  78          SEI            - A:00 X:00 Y:00 SP:f6 ..-.....    2970445
+
+VSync: Sync reset
+Monitor: #4 (Stop on store d011)  149/$095,   6/$06
+.C:0843  8D 11 D0    STA $D011      - A:1B X:00 Y:00 SP:f6 ..-..I..    2977449
+
+Monitor: #6 (Stop on store 3fff)  149/$095,  18/$12
+.C:084d  8D FF 3F    STA $3FFF      - A:00 X:00 Y:00 SP:f6 ..-..IZ.    2977461
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,  10/$0a
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    2983627
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  19/$13
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    2983636
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,   9/$09
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    2983941
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  18/$12
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    2983950
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,  11/$0b
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3003284
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  20/$14
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3003293
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,  10/$0a
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3003598
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  19/$13
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3003607
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,   9/$09
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3022938
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  18/$12
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3022947
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,  11/$0b
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3023255
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  20/$14
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3023264
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,  10/$0a
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3042595
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  19/$13
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3042604
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,   9/$09
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3042909
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  18/$12
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3042918
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,  11/$0b
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3062252
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  20/$14
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3062261
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,  10/$0a
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3062566
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  19/$13
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3062575
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,   9/$09
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3081906
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  18/$12
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3081915
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,  11/$0b
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3082223
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  20/$14
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3082232
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,  10/$0a
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3101563
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  19/$13
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3101572
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,   9/$09
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3101877
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  18/$12
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3101886
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,  11/$0b
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3121220
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  20/$14
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3121229
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,  10/$0a
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3121534
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  19/$13
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3121543
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,   9/$09
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3140874
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  18/$12
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3140883
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,  11/$0b
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3141191
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  20/$14
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3141200
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,  10/$0a
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3160531
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  19/$13
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3160540
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,   9/$09
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3160845
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  18/$12
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3160854
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,  11/$0b
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3180188
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  20/$14
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3180197
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,  10/$0a
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3180502
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  19/$13
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3180511
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,   9/$09
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3199842
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  18/$12
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3199851
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,  11/$0b
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3200159
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  20/$14
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3200168
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,  10/$0a
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3219499
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  19/$13
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3219508
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,   9/$09
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3219813
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  18/$12
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3219822
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,  11/$0b
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3239156
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  20/$14
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3239165
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,  10/$0a
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3239470
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  19/$13
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3239479
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,   9/$09
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3258810
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  18/$12
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3258819
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,  11/$0b
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3259127
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  20/$14
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3259136
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,  10/$0a
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3278467
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  19/$13
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3278476
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,   9/$09
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3278781
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  18/$12
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3278790
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,  11/$0b
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3298124
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  20/$14
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3298133
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,  10/$0a
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3298438
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  19/$13
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3298447
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,   9/$09
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3317778
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  18/$12
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3317787
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,  11/$0b
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3318095
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  20/$14
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3318104
+
+VSync: Sync reset
+Monitor: #2 (Stop on  exec 08a7)  247/$0f7,  10/$0a
+.C:08a7  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3337435
+
+Monitor: #4 (Stop on store d011)  247/$0f7,  19/$13
+.C:08ab  8D 11 D0    STA $D011      - A:13 X:FF Y:00 SP:f3 ..-..I..    3337444
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08bb)  252/$0fc,   9/$09
+.C:08bb  85 30       STA $30        - A:01 X:FF Y:00 SP:f3 ..-..I..    3337749
+
+Monitor: #4 (Stop on store d011)  252/$0fc,  18/$12
+.C:08bf  8D 11 D0    STA $D011      - A:1B X:FF Y:00 SP:f3 ..-..I..    3337758
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 025. Emulation of memory corruption is disabled.

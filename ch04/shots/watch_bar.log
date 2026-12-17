@@ -1,0 +1,1043 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /home/user/vic2/repo/ch04/watch_bar.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /opt/vice-3.10/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 2 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 4304664 -exitscreenshot /home/user/vic2/repo/ch04/shots/watch_bar.png -moncommands /home/user/vic2/repo/ch04/watch_bar.txt -autostart /home/user/vic2/repo/ch04/bar.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-ecqfwzds/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-ecqfwzds/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch04/bar.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch04/bar.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch04/bar.prg'
+Error - could not read CRT header.
+CART: '/home/user/vic2/repo/ch04/bar.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch04/bar.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch04/bar.prg' recognized as program/p00 file.
+Monitor playback command: break exec 0810
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$0810
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store d020
+Monitor: WATCH: 
+Monitor: 2  C:$d020
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store d021
+Monitor: WATCH: 
+Monitor: 3  C:$d021
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+VSync: Sync reset
+Unit 8: RESET.
+Closed monitor command playback file: /home/user/vic2/repo/ch04/watch_bar.txt
+Monitor: #3 (Stop on store d021)  304/$130,   0/$00
+.C:e5ad  9D FF CF    STA $CFFF,X    - A:06 X:22 Y:FF SP:f9 ..-..I..    2004408
+#2 (Stop on store d020)  304/$130,  14/$0e
+.C:e5ad  9D FF CF    STA $CFFF,X    - A:0E X:21 Y:FF SP:f9 ..-..I..    2004422
+
+VSync: Sync reset
+AUTOSTART: Injecting program data at $0801 (size $0033)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Monitor: #1 (Stop on  exec 0810)   37/$025,  58/$3a
+.C:0810  78          SEI            - A:00 X:00 Y:00 SP:f6 ..-.....    2970445
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    2977518
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    2977522
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    2978783
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    2978789
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    2997174
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    2997178
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    2998439
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    2998445
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3016830
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3016834
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3018095
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3018101
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3036486
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3036490
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3037751
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3037757
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3056142
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3056146
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3057407
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3057413
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3075798
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3075802
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3077063
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3077069
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3095454
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3095458
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3096719
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3096725
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3115110
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3115114
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3116375
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3116381
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3134766
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3134770
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3136031
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3136037
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3154422
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3154426
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3155687
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3155693
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3174078
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3174082
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3175343
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3175349
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3193734
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3193738
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3194999
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3195005
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3213390
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3213394
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3214655
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3214661
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3233046
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3233050
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3234311
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3234317
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3252702
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3252706
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3253967
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3253973
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3272358
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3272362
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3273623
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3273629
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3292014
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3292018
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3293279
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3293285
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3311670
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3311674
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3312935
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3312941
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3331326
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3331330
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3332591
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3332597
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3350982
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3350986
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3352247
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3352253
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3370638
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3370642
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3371903
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3371909
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3390294
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3390298
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3391559
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3391565
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3409950
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3409954
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3411215
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3411221
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3429606
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3429610
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3430871
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3430877
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3449262
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3449266
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3450527
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3450533
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3468918
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3468922
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3470183
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3470189
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3488574
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3488578
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3489839
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3489845
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3508230
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3508234
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3509495
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3509501
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3527886
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3527890
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3529151
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3529157
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3547542
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3547546
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3548807
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3548813
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3567198
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3567202
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3568463
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3568469
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3586854
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3586858
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3588119
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3588125
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3606510
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3606514
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3607775
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3607781
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3626166
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3626170
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3627431
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3627437
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3645822
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3645826
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3647087
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3647093
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3665478
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3665482
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3666743
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3666749
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3685134
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3685138
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3686399
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3686405
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3704790
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3704794
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3706055
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3706061
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3724446
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3724450
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3725711
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3725717
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3744102
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3744106
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3745367
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3745373
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3763758
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3763762
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3765023
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3765029
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3783414
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3783418
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3784679
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3784685
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3803070
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3803074
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3804335
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3804341
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3822726
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3822730
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3823991
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3823997
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3842382
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3842386
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3843647
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3843653
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3862038
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3862042
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3863303
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3863309
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3881694
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3881698
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3882959
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3882965
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3901350
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3901354
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3902615
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3902621
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3921006
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3921010
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3922271
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3922277
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3940662
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3940666
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3941927
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3941933
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3960318
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3960322
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3961583
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3961589
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3979974
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3979978
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    3981239
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    3981245
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3999630
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    3999634
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    4000895
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    4000901
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4019286
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4019290
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    4020551
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    4020557
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4038942
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4038946
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    4040207
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    4040213
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4058598
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4058602
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    4059863
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    4059869
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4078254
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4078258
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    4079519
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    4079525
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4097910
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4097914
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    4099175
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    4099181
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4117566
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4117570
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    4118831
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    4118837
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4137222
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4137226
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    4138487
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    4138493
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4156878
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4156882
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    4158143
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    4158149
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4176534
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4176538
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    4177799
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    4177805
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4196190
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4196194
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    4197455
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    4197461
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4215846
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4215850
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    4217111
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    4217117
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4235502
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4235506
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    4236767
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    4236773
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4255158
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4255162
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    4256423
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    4256429
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4274814
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4274818
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    4276079
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    4276085
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  150/$096,  12/$0c
+.C:081a  8D 20 D0    STA $D020      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4294470
+
+Monitor: #3 (Stop on store d021)  150/$096,  16/$10
+.C:081d  8D 21 D0    STA $D021      - A:01 X:00 Y:00 SP:f6 ..-..I.C    4294474
+
+VSync: Sync reset
+Monitor: #2 (Stop on store d020)  170/$0aa,  17/$11
+.C:0829  8D 20 D0    STA $D020      - A:0E X:00 Y:00 SP:f6 ..-..I.C    4295735
+
+Monitor: #3 (Stop on store d021)  170/$0aa,  23/$17
+.C:082e  8D 21 D0    STA $D021      - A:06 X:00 Y:00 SP:f6 ..-..I.C    4295741
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 01234567. Emulation of memory corruption is disabled.

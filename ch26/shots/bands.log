@@ -1,0 +1,626 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmpfpldjle9/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /opt/vice-3.10/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 3420144 -exitscreenshot /home/user/vic2/repo/ch26/shots/bands.png -moncommands /tmp/tmpfpldjle9/mon.txt -autostart /home/user/vic2/repo/ch26/bands.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-i1c_t2j0/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-i1c_t2j0/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch26/bands.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch26/bands.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch26/bands.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch26/bands.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch26/bands.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch26/bands.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 0948 if @ram:$02 < $15
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$0948
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 1 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $15
+Monitor: 
+
+Monitor playback command: command 1 "bank ram"
+Monitor: Setting checkpoint 1 command to: bank ram
+
+Monitor playback command: break exec 0949 if @ram:$02 < $15
+Monitor: BREAK: 
+Monitor: 2  C:$0949
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 2 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $15
+Monitor: 
+
+Monitor playback command: command 2 "save \"/home/user/vic2/repo/ch26/shots/bands_ram.bin\" 0 0000 07ff"
+Monitor: Setting checkpoint 2 command to: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+
+Monitor playback command: break exec 094a if @ram:$02 < $15
+Monitor: BREAK: 
+Monitor: 3  C:$094a
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 3 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $15
+Monitor: 
+
+Monitor playback command: command 3 "bank io"
+Monitor: Setting checkpoint 3 command to: bank io
+
+Monitor playback command: break exec 094b if @ram:$02 < $15
+Monitor: BREAK: 
+Monitor: 4  C:$094b
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 4 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $15
+Monitor: 
+
+Monitor playback command: command 4 "save \"/home/user/vic2/repo/ch26/shots/bands_io.bin\" 0 d000 dbff"
+Monitor: Setting checkpoint 4 command to: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+
+Monitor playback command: watch store 0400 07e7 if @ram:$02 >= $14
+Monitor: WATCH: 
+Monitor: 5  C:$0400
+Monitor: -$07e7
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 5 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $14
+Monitor: 
+
+Monitor playback command: watch store d800 dbe7 if @ram:$02 >= $14
+Monitor: WATCH: 
+Monitor: 6  C:$d800
+Monitor: -$dbe7
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 6 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $14
+Monitor: 
+
+Monitor playback command: watch store d011 if @ram:$02 >= $14
+Monitor: WATCH: 
+Monitor: 7  C:$d011
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 7 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $14
+Monitor: 
+
+Monitor playback command: watch store d016 if @ram:$02 >= $14
+Monitor: WATCH: 
+Monitor: 8  C:$d016
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 8 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $14
+Monitor: 
+
+Monitor playback command: watch store d020 if @ram:$02 >= $14
+Monitor: WATCH: 
+Monitor: 9  C:$d020
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 9 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $14
+Monitor: 
+
+Monitor playback command: watch store d021 if @ram:$02 >= $14
+Monitor: WATCH: 
+Monitor: 10  C:$d021
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 10 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $14
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+Closed monitor command playback file: /tmp/tmpfpldjle9/mon.txt
+VSync: Sync reset
+Unit 8: RESET.
+AUTOSTART: Injecting program data at $0801 (size $01bd)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Monitor: #8 (Stop on store d016)    0/$000,  46/$2e
+.C:fcef  8E 16 D0    STX $D016      - A:30 X:05 Y:00 SP:ff ..-..I.C         46
+#1 (Stop on  exec 0948)  219/$0db,   9/$09
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3021174
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  11/$0b
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3021176
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  56/$38
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3021221
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  58/$3a
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3021223
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,  11/$0b
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3040832
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  56/$38
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3040877
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  58/$3a
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3040879
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  60/$3c
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3040881
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,  10/$0a
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3060487
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  55/$37
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3060532
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  57/$39
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3060534
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  59/$3b
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3060536
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,   9/$09
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3080142
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  11/$0b
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3080144
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  56/$38
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3080189
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  58/$3a
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3080191
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,  11/$0b
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3099800
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  56/$38
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3099845
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  58/$3a
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3099847
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  60/$3c
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3099849
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,  10/$0a
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3119455
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  55/$37
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3119500
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  57/$39
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3119502
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  59/$3b
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3119504
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,   9/$09
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3139110
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  11/$0b
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3139112
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  56/$38
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3139157
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  58/$3a
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3139159
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,  11/$0b
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3158768
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  56/$38
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3158813
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  58/$3a
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3158815
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  60/$3c
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3158817
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,  10/$0a
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3178423
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  55/$37
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3178468
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  57/$39
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3178470
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  59/$3b
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3178472
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,   9/$09
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3198078
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  11/$0b
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3198080
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  56/$38
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3198125
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  58/$3a
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3198127
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,  11/$0b
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3217736
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  56/$38
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3217781
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  58/$3a
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3217783
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  60/$3c
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3217785
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,  10/$0a
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3237391
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  55/$37
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3237436
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  57/$39
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3237438
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  59/$3b
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3237440
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,   9/$09
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3257046
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  11/$0b
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3257048
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  56/$38
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3257093
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  58/$3a
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3257095
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,  11/$0b
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3276704
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  56/$38
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3276749
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  58/$3a
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3276751
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  60/$3c
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3276753
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,  10/$0a
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3296359
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  55/$37
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3296404
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  57/$39
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3296406
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  59/$3b
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3296408
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,   9/$09
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3316014
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  11/$0b
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3316016
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  56/$38
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3316061
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  58/$3a
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3316063
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,  11/$0b
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3335672
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  56/$38
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3335717
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  58/$3a
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3335719
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  60/$3c
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3335721
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,  10/$0a
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3355327
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  55/$37
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3355372
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  57/$39
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3355374
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  59/$3b
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3355376
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,   9/$09
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3374982
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  11/$0b
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3374984
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  56/$38
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3375029
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  58/$3a
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3375031
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0948)  219/$0db,  11/$0b
+.C:0948  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3394640
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 0949)  219/$0db,  56/$38
+.C:0949  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3394685
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_ram.bin" 0 0000 07ff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_ram.bin' from $0000 to $07ff
+
+Monitor: #3 (Stop on  exec 094a)  219/$0db,  58/$3a
+.C:094a  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3394687
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 094b)  219/$0db,  60/$3c
+.C:094b  EA          NOP            - A:C7 X:00 Y:00 SP:f1 ..-..I.C    3394689
+Executing: save "/home/user/vic2/repo/ch26/shots/bands_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch26/shots/bands_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #8 (Stop on store d016)   50/$032,  59/$3b
+.C:093c  8D 16 D0    STA $D016      - A:C0 X:00 Y:00 SP:f1 N.-..I..    3403697
+
+VSync: Sync reset
+Monitor: #8 (Stop on store d016)   74/$04a,  60/$3c
+.C:093c  8D 16 D0    STA $D016      - A:C1 X:01 Y:00 SP:f1 N.-..I..    3405210
+
+VSync: Sync reset
+Monitor: #8 (Stop on store d016)   98/$062,  61/$3d
+.C:093c  8D 16 D0    STA $D016      - A:C2 X:02 Y:00 SP:f1 N.-..I..    3406723
+
+VSync: Sync reset
+Monitor: #8 (Stop on store d016)  122/$07a,  59/$3b
+.C:093c  8D 16 D0    STA $D016      - A:C3 X:03 Y:00 SP:f1 N.-..I..    3408233
+
+VSync: Sync reset
+Monitor: #8 (Stop on store d016)  146/$092,  60/$3c
+.C:093c  8D 16 D0    STA $D016      - A:C4 X:04 Y:00 SP:f1 N.-..I..    3409746
+
+VSync: Sync reset
+Monitor: #8 (Stop on store d016)  170/$0aa,  61/$3d
+.C:093c  8D 16 D0    STA $D016      - A:C5 X:05 Y:00 SP:f1 N.-..I..    3411259
+
+VSync: Sync reset
+Monitor: #8 (Stop on store d016)  194/$0c2,  59/$3b
+.C:093c  8D 16 D0    STA $D016      - A:C6 X:06 Y:00 SP:f1 N.-..I..    3412769
+
+VSync: Sync reset
+Monitor: #8 (Stop on store d016)  218/$0da,  60/$3c
+.C:093c  8D 16 D0    STA $D016      - A:C7 X:07 Y:00 SP:f1 N.-..I..    3414282
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 012. Emulation of memory corruption is disabled.

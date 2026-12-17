@@ -1,0 +1,2640 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmpy8z7qzyx/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /usr/local/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 5503680 -exitscreenshot /home/user/vic2/repo/ch34/shots/koala.png -moncommands /tmp/tmpy8z7qzyx/mon.txt -autostart /home/user/vic2/repo/ch34/koala.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-2u21chwp/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-2u21chwp/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch34/koala.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch34/koala.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch34/koala.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch34/koala.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch34/koala.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch34/koala.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 108d if @ram:$02 < $81
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$108d
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 1 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 1 "bank ram"
+Monitor: Setting checkpoint 1 command to: bank ram
+
+Monitor playback command: break exec 108e if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 2  C:$108e
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 2 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 2 "save \"/home/user/vic2/repo/ch34/shots/koala_ram.bin\" 0 0000 7fff"
+Monitor: Setting checkpoint 2 command to: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+
+Monitor playback command: break exec 108f if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 3  C:$108f
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 3 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 3 "bank io"
+Monitor: Setting checkpoint 3 command to: bank io
+
+Monitor playback command: break exec 1090 if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 4  C:$1090
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 4 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 4 "save \"/home/user/vic2/repo/ch34/shots/koala_io.bin\" 0 d000 dbff"
+Monitor: Setting checkpoint 4 command to: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+
+Monitor playback command: watch store d000 d02e if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 5  C:$d000
+Monitor: -$d02e
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 5 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: watch store d800 dbe7 if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 6  C:$d800
+Monitor: -$dbe7
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 6 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 108a if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 7  C:$108a
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 7 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 10a6 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 8  C:$10a6
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 8 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+Closed monitor command playback file: /tmp/tmpy8z7qzyx/mon.txt
+VSync: Sync reset
+Unit 8: RESET.
+AUTOSTART: Injecting program data at $0801 (size $7740)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Monitor: #5 (Stop on store d016)    0/$000,  46/$2e
+.C:fcef  8E 16 D0    STX $D016      - A:30 X:05 Y:00 SP:ff ..-..I.C         46
+#1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    2983886
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    2983888
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    2983890
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    2983892
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3003543
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3003545
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3003547
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3003549
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3023200
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3023202
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3023204
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3023206
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3042854
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3042856
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3042858
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3042860
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3062511
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3062513
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3062515
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3062517
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3082168
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3082170
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3082172
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3082174
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3101822
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3101824
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3101826
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3101828
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3121479
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3121481
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3121483
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3121485
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3141136
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3141138
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3141140
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3141142
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3160790
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3160792
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3160794
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3160796
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3180447
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3180449
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3180451
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3180453
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3200104
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3200106
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3200108
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3200110
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3219758
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3219760
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3219762
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3219764
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3239415
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3239417
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3239419
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3239421
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3259072
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3259074
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3259076
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3259078
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3278726
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3278728
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3278730
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3278732
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3298383
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3298385
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3298387
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3298389
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3318040
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3318042
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3318044
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3318046
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3337694
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3337696
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3337698
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3337700
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3357351
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3357353
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3357355
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3357357
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3377008
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3377010
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3377012
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3377014
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3396662
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3396664
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3396666
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3396668
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3416319
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3416321
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3416323
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3416325
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3435976
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3435978
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3435980
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3435982
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3455630
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3455632
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3455634
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3455636
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3475287
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3475289
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3475291
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3475293
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3494944
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3494946
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3494948
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3494950
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3514598
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3514600
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3514602
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3514604
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3534255
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3534257
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3534259
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3534261
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3553912
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3553914
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3553916
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3553918
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3573566
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3573568
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3573570
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3573572
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3593223
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3593225
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3593227
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3593229
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3612880
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3612882
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3612884
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3612886
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3632534
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3632536
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3632538
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3632540
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3652191
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3652193
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3652195
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3652197
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3671848
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3671850
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3671852
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3671854
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3691502
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3691504
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3691506
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3691508
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3711159
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3711161
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3711163
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3711165
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3730816
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3730818
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3730820
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3730822
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3750470
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3750472
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3750474
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3750476
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3770127
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3770129
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3770131
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3770133
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3789784
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3789786
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3789788
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3789790
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3809438
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3809440
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3809442
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3809444
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3829095
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3829097
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3829099
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3829101
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3848752
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3848754
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3848756
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3848758
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3868406
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3868408
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3868410
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3868412
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3888063
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3888065
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3888067
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3888069
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3907720
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3907722
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3907724
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3907726
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3927374
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3927376
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3927378
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3927380
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3947031
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3947033
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3947035
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3947037
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3966688
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3966690
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3966692
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3966694
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3986342
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3986344
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3986346
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    3986348
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4005999
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4006001
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4006003
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4006005
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4025656
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4025658
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4025660
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4025662
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4045310
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4045312
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4045314
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4045316
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4064967
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4064969
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4064971
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4064973
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4084624
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4084626
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4084628
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4084630
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4104278
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4104280
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4104282
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4104284
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4123935
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4123937
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4123939
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4123941
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4143592
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4143594
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4143596
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4143598
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4163246
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4163248
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4163250
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4163252
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4182903
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4182905
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4182907
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4182909
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4202560
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4202562
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4202564
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4202566
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4222214
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4222216
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4222218
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4222220
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4241871
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4241873
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4241875
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4241877
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4261528
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4261530
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4261532
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4261534
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4281182
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4281184
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4281186
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4281188
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4300839
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4300841
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4300843
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4300845
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4320496
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4320498
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4320500
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4320502
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4340150
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4340152
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4340154
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4340156
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4359807
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4359809
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4359811
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4359813
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4379464
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4379466
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4379468
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4379470
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4399118
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4399120
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4399122
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4399124
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4418775
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4418777
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4418779
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4418781
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4438432
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4438434
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4438436
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4438438
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4458086
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4458088
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4458090
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4458092
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4477743
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4477745
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4477747
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4477749
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4497400
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4497402
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4497404
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4497406
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4517054
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4517056
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4517058
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4517060
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4536711
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4536713
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4536715
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4536717
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4556368
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4556370
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4556372
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4556374
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4576022
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4576024
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4576026
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4576028
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4595679
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4595681
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4595683
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4595685
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4615336
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4615338
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4615340
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4615342
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4634990
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4634992
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4634994
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4634996
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4654647
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4654649
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4654651
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4654653
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4674304
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4674306
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4674308
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4674310
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4693958
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4693960
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4693962
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4693964
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4713615
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4713617
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4713619
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4713621
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4733272
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4733274
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4733276
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4733278
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4752926
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4752928
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4752930
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4752932
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4772583
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4772585
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4772587
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4772589
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4792240
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4792242
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4792244
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4792246
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4811894
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4811896
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4811898
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4811900
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4831551
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4831553
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4831555
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4831557
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4851208
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4851210
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4851212
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4851214
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4870862
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4870864
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4870866
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4870868
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4890519
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4890521
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4890523
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4890525
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4910176
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4910178
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4910180
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4910182
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4929830
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4929832
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4929834
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4929836
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4949487
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4949489
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4949491
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4949493
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4969144
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4969146
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4969148
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4969150
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4988798
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4988800
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4988802
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    4988804
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5008455
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5008457
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5008459
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5008461
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5028112
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5028114
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5028116
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5028118
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5047766
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5047768
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5047770
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5047772
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5067423
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5067425
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5067427
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5067429
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5087080
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5087082
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5087084
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5087086
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5106734
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5106736
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5106738
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5106740
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5126391
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5126393
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5126395
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5126397
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5146048
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5146050
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5146052
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5146054
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5165702
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5165704
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5165706
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5165708
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5185359
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5185361
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5185363
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5185365
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5205016
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5205018
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5205020
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5205022
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5224670
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5224672
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5224674
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5224676
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5244327
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5244329
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5244331
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5244333
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5263984
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5263986
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5263988
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5263990
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5283638
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5283640
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5283642
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5283644
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5303295
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5303297
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5303299
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5303301
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5322952
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5322954
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5322956
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5322958
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5342606
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5342608
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5342610
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5342612
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5362263
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5362265
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5362267
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5362269
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5381920
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5381922
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5381924
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5381926
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5401574
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5401576
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5401578
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5401580
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5421231
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5421233
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5421235
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5421237
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  19/$13
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5440888
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  21/$15
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5440890
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  23/$17
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5440892
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  25/$19
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5440894
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  17/$11
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5460542
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  19/$13
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5460544
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  21/$15
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5460546
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  23/$17
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 ..-..I..    5460548
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 108d)  251/$0fb,  18/$12
+.C:108d  EA          NOP            - A:01 X:00 Y:00 SP:f2 N.-..I..    5480199
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 108e)  251/$0fb,  20/$14
+.C:108e  EA          NOP            - A:01 X:00 Y:00 SP:f2 N.-..I..    5480201
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_ram.bin" 0 0000 7fff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_ram.bin' from $0000 to $7fff
+
+Monitor: #3 (Stop on  exec 108f)  251/$0fb,  22/$16
+.C:108f  EA          NOP            - A:01 X:00 Y:00 SP:f2 N.-..I..    5480203
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 1090)  251/$0fb,  24/$18
+.C:1090  EA          NOP            - A:01 X:00 Y:00 SP:f2 N.-..I..    5480205
+Executing: save "/home/user/vic2/repo/ch34/shots/koala_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch34/shots/koala_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on store d012)  251/$0fb,  44/$2c
+.C:109d  8D 12 D0    STA $D012      - A:FB X:00 Y:00 SP:f2 N.-..I..    5480225
+
+Monitor: #5 (Stop on store d019)  251/$0fb,  50/$32
+.C:10a2  8D 19 D0    STA $D019      - A:01 X:00 Y:00 SP:f2 ..-..I..    5480231
+
+Monitor: #8 (Stop on  exec 10a6)  251/$0fb,  54/$36
+.C:10a6  40          RTI            - A:01 X:00 Y:00 SP:f3 ..-..I..    5480235
+
+VSync: Sync reset
+Monitor: #7 (Stop on  exec 108a)  251/$0fb,  11/$0b
+.C:108a  48          PHA            - A:01 X:00 Y:00 SP:f3 ..-..I..    5499848
+
+Monitor: #5 (Stop on store d012)  251/$0fb,  45/$2d
+.C:109d  8D 12 D0    STA $D012      - A:FB X:00 Y:00 SP:f2 N.-..I..    5499882
+
+Monitor: #5 (Stop on store d019)  251/$0fb,  51/$33
+.C:10a2  8D 19 D0    STA $D019      - A:01 X:00 Y:00 SP:f2 ..-..I..    5499888
+
+Monitor: #8 (Stop on  exec 10a6)  251/$0fb,  55/$37
+.C:10a6  40          RTI            - A:01 X:00 Y:00 SP:f3 ..-..I..    5499892
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.

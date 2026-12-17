@@ -1,0 +1,1681 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmp2kplzz7t/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /opt/vice-3.10/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 2 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 5896800 -exitscreenshot /home/user/vic2/repo/ch09/shots/anim_debug.png -moncommands /tmp/tmp2kplzz7t/mon.txt -autostart /home/user/vic2/repo/ch09/anim.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-u_e20aw2/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-u_e20aw2/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch09/anim.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch09/anim.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch09/anim.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch09/anim.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch09/anim.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch09/anim.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 0810
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$0810
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: break exec 08c1
+Monitor: BREAK: 
+Monitor: 2  C:$08c1
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: break exec 08cd
+Monitor: BREAK: 
+Monitor: 3  C:$08cd
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: break exec 08d0
+Monitor: BREAK: 
+Monitor: 4  C:$08d0
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+VSync: Sync reset
+Unit 8: RESET.
+AUTOSTART: Injecting program data at $0801 (size $054c)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Closed monitor command playback file: /tmp/tmp2kplzz7t/mon.txt
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 0810)   37/$025,  58/$3a
+.C:0810  78          SEI            - A:00 X:00 Y:00 SP:f6 ..-.....    2970445
+#2 (Stop on  exec 08c1)  163/$0a3,   9/$09
+.C:08c1  A9 FB       LDA #$FB       - A:00 X:18 Y:20 SP:f6 ..-B.IZ.    3076614
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:18 Y:20 SP:f6 ..-B.IZC    3082162
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    3082312
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    3082321
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    3101820
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:08 Y:08 SP:f6 ..-B.IZC    3102267
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:08 Y:08 SP:f6 ..-B.I.C    3102276
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:08 Y:08 SP:f6 ..-B.IZC    3121474
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    3121624
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    3121633
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    3141132
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  23/$17
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    3141581
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  32/$20
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    3141590
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    3160788
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    3160938
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    3160947
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    3180439
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  16/$10
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:10 Y:08 SP:f6 ..-B.IZC    3180886
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  25/$19
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:10 Y:08 SP:f6 ..-B.I.C    3180895
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:10 Y:08 SP:f6 ..-B.IZC    3200100
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    3200250
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    3200259
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    3219751
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    3220200
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    3220209
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:B7 SP:f6 ..-B.IZC    3239407
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    3239557
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    3239566
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    3259065
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:18 Y:08 SP:f6 ..-B.IZC    3259512
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:18 Y:08 SP:f6 ..-B.I.C    3259521
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:18 Y:08 SP:f6 ..-B.IZC    3278719
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    3278869
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    3278878
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    3298377
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    3298827
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    3298836
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    3318034
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    3318184
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    3318193
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    3337692
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:20 Y:08 SP:f6 ..-B.IZC    3338139
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:20 Y:08 SP:f6 ..-B.I.C    3338148
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:20 Y:08 SP:f6 ..-B.IZC    3357346
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    3357496
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    3357505
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    3377004
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  25/$19
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    3377455
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  34/$22
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    3377464
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:B7 SP:f6 ..-B.IZC    3396655
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    3396805
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    3396814
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    3416313
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:08 Y:08 SP:f6 ..-B.IZC    3416760
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:08 Y:08 SP:f6 ..-B.I.C    3416769
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:08 Y:08 SP:f6 ..-B.IZC    3435967
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    3436117
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    3436126
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    3455625
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  23/$17
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    3456077
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  32/$20
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    3456086
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    3475284
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    3475434
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    3475443
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    3494935
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  16/$10
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:10 Y:08 SP:f6 ..-B.IZC    3495382
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  25/$19
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:10 Y:08 SP:f6 ..-B.I.C    3495391
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:10 Y:08 SP:f6 ..-B.IZC    3514596
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    3514746
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    3514755
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    3534247
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    3534699
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    3534708
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:B7 SP:f6 ..-B.IZC    3553906
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    3554056
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    3554065
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    3573564
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:18 Y:08 SP:f6 ..-B.IZC    3574011
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:18 Y:08 SP:f6 ..-B.I.C    3574020
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:18 Y:08 SP:f6 ..-B.IZC    3593218
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    3593368
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    3593377
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    3612876
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  25/$19
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    3613327
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  34/$22
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    3613336
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    3632527
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    3632677
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    3632686
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    3652185
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:20 Y:08 SP:f6 ..-B.IZC    3652632
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:20 Y:08 SP:f6 ..-B.I.C    3652641
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:20 Y:08 SP:f6 ..-B.IZC    3671839
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    3671989
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    3671998
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    3691497
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    3691947
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    3691956
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:B7 SP:f6 ..-B.IZC    3711154
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    3711304
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    3711313
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    3730812
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:08 Y:08 SP:f6 ..-B.IZC    3731259
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:08 Y:08 SP:f6 ..-B.I.C    3731268
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:08 Y:08 SP:f6 ..-B.IZC    3750466
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    3750616
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    3750625
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    3770124
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  23/$17
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    3770573
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  32/$20
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    3770582
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    3789780
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    3789930
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    3789939
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    3809431
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  16/$10
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:10 Y:08 SP:f6 ..-B.IZC    3809878
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  25/$19
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:10 Y:08 SP:f6 ..-B.I.C    3809887
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:10 Y:08 SP:f6 ..-B.IZC    3829092
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    3829242
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    3829251
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    3848743
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    3849192
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    3849201
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:B7 SP:f6 ..-B.IZC    3868399
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    3868549
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    3868558
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    3888057
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:18 Y:08 SP:f6 ..-B.IZC    3888504
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:18 Y:08 SP:f6 ..-B.I.C    3888513
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:18 Y:08 SP:f6 ..-B.IZC    3907711
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    3907861
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    3907870
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    3927369
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    3927819
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    3927828
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    3947026
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    3947176
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    3947185
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    3966684
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:20 Y:08 SP:f6 ..-B.IZC    3967131
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:20 Y:08 SP:f6 ..-B.I.C    3967140
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:20 Y:08 SP:f6 ..-B.IZC    3986338
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    3986488
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    3986497
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    4005996
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  25/$19
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    4006447
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  34/$22
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    4006456
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:B7 SP:f6 ..-B.IZC    4025647
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    4025797
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    4025806
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    4045305
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:08 Y:08 SP:f6 ..-B.IZC    4045752
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:08 Y:08 SP:f6 ..-B.I.C    4045761
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:08 Y:08 SP:f6 ..-B.IZC    4064959
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    4065109
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    4065118
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    4084617
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  23/$17
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    4085069
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  32/$20
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    4085078
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    4104276
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    4104426
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    4104435
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    4123927
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  16/$10
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:10 Y:08 SP:f6 ..-B.IZC    4124374
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  25/$19
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:10 Y:08 SP:f6 ..-B.I.C    4124383
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:10 Y:08 SP:f6 ..-B.IZC    4143588
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    4143738
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    4143747
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    4163239
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    4163691
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    4163700
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:B7 SP:f6 ..-B.IZC    4182898
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    4183048
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    4183057
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    4202556
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:18 Y:08 SP:f6 ..-B.IZC    4203003
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:18 Y:08 SP:f6 ..-B.I.C    4203012
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:18 Y:08 SP:f6 ..-B.IZC    4222210
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    4222360
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    4222369
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    4241868
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  25/$19
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    4242319
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  34/$22
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    4242328
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    4261519
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    4261669
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    4261678
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    4281177
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:20 Y:08 SP:f6 ..-B.IZC    4281624
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:20 Y:08 SP:f6 ..-B.I.C    4281633
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:20 Y:08 SP:f6 ..-B.IZC    4300831
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    4300981
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    4300990
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    4320489
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    4320939
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    4320948
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:B7 SP:f6 ..-B.IZC    4340146
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    4340296
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    4340305
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    4359804
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:08 Y:08 SP:f6 ..-B.IZC    4360251
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:08 Y:08 SP:f6 ..-B.I.C    4360260
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:08 Y:08 SP:f6 ..-B.IZC    4379458
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    4379608
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    4379617
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    4399116
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  23/$17
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    4399565
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  32/$20
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    4399574
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    4418772
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    4418922
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    4418931
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    4438423
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  16/$10
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:10 Y:08 SP:f6 ..-B.IZC    4438870
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  25/$19
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:10 Y:08 SP:f6 ..-B.I.C    4438879
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:10 Y:08 SP:f6 ..-B.IZC    4458084
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    4458234
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    4458243
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    4477735
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    4478184
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    4478193
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:B7 SP:f6 ..-B.IZC    4497391
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    4497541
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    4497550
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    4517049
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:18 Y:08 SP:f6 ..-B.IZC    4517496
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:18 Y:08 SP:f6 ..-B.I.C    4517505
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:18 Y:08 SP:f6 ..-B.IZC    4536703
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    4536853
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    4536862
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    4556361
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    4556811
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    4556820
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    4576018
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    4576168
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    4576177
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    4595676
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:20 Y:08 SP:f6 ..-B.IZC    4596123
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:20 Y:08 SP:f6 ..-B.I.C    4596132
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:20 Y:08 SP:f6 ..-B.IZC    4615330
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    4615480
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    4615489
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    4634988
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  25/$19
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    4635439
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  34/$22
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    4635448
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:B7 SP:f6 ..-B.IZC    4654639
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    4654789
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    4654798
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    4674297
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:08 Y:08 SP:f6 ..-B.IZC    4674744
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:08 Y:08 SP:f6 ..-B.I.C    4674753
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:08 Y:08 SP:f6 ..-B.IZC    4693951
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    4694101
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    4694110
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    4713609
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  23/$17
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    4714061
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  32/$20
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    4714070
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    4733268
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    4733418
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    4733427
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    4752919
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  16/$10
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:10 Y:08 SP:f6 ..-B.IZC    4753366
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  25/$19
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:10 Y:08 SP:f6 ..-B.I.C    4753375
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:10 Y:08 SP:f6 ..-B.IZC    4772580
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    4772730
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    4772739
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    4792231
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    4792683
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    4792692
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:B7 SP:f6 ..-B.IZC    4811890
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    4812040
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    4812049
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    4831548
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:18 Y:08 SP:f6 ..-B.IZC    4831995
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:18 Y:08 SP:f6 ..-B.I.C    4832004
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:18 Y:08 SP:f6 ..-B.IZC    4851202
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    4851352
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    4851361
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    4870860
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  25/$19
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    4871311
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  34/$22
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    4871320
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    4890511
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    4890661
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    4890670
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    4910169
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:20 Y:08 SP:f6 ..-B.IZC    4910616
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:20 Y:08 SP:f6 ..-B.I.C    4910625
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:20 Y:08 SP:f6 ..-B.IZC    4929823
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    4929973
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    4929982
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    4949481
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    4949931
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    4949940
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:B7 SP:f6 ..-B.IZC    4969138
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    4969288
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    4969297
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    4988796
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:08 Y:08 SP:f6 ..-B.IZC    4989243
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:08 Y:08 SP:f6 ..-B.I.C    4989252
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:08 Y:08 SP:f6 ..-B.IZC    5008450
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    5008600
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    5008609
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    5028108
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  23/$17
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    5028557
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  32/$20
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    5028566
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    5047764
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    5047914
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    5047923
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    5067415
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  16/$10
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:10 Y:08 SP:f6 ..-B.IZC    5067862
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  25/$19
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:10 Y:08 SP:f6 ..-B.I.C    5067871
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:10 Y:08 SP:f6 ..-B.IZC    5087076
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    5087226
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    5087235
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    5106727
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    5107176
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    5107185
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:B7 SP:f6 ..-B.IZC    5126383
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    5126533
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    5126542
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    5146041
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:18 Y:08 SP:f6 ..-B.IZC    5146488
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:18 Y:08 SP:f6 ..-B.I.C    5146497
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:18 Y:08 SP:f6 ..-B.IZC    5165695
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    5165845
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    5165854
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    5185353
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    5185803
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    5185812
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    5205010
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    5205160
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    5205169
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    5224668
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:20 Y:08 SP:f6 ..-B.IZC    5225115
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:20 Y:08 SP:f6 ..-B.I.C    5225124
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:20 Y:08 SP:f6 ..-B.IZC    5244322
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    5244472
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    5244481
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    5263980
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  25/$19
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    5264431
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  34/$22
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    5264440
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:B7 SP:f6 ..-B.IZC    5283631
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    5283781
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    5283790
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    5303289
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:08 Y:08 SP:f6 ..-B.IZC    5303736
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:08 Y:08 SP:f6 ..-B.I.C    5303745
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:08 Y:08 SP:f6 ..-B.IZC    5322943
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    5323093
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    5323102
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    5342601
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  23/$17
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    5343053
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  32/$20
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    5343062
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    5362260
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    5362410
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    5362419
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    5381911
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  16/$10
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:10 Y:08 SP:f6 ..-B.IZC    5382358
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  25/$19
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:10 Y:08 SP:f6 ..-B.I.C    5382367
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:10 Y:08 SP:f6 ..-B.IZC    5401572
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    5401722
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    5401731
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    5421223
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    5421675
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    5421684
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:B7 SP:f6 ..-B.IZC    5440882
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    5441032
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    5441041
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    5460540
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:18 Y:08 SP:f6 ..-B.IZC    5460987
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:18 Y:08 SP:f6 ..-B.I.C    5460996
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:18 Y:08 SP:f6 ..-B.IZC    5480194
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    5480344
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    5480353
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    5499852
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  25/$19
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    5500303
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  34/$22
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    5500312
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    5519503
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    5519653
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    5519662
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    5539161
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:20 Y:08 SP:f6 ..-B.IZC    5539608
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:20 Y:08 SP:f6 ..-B.I.C    5539617
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:20 Y:08 SP:f6 ..-B.IZC    5558815
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    5558965
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    5558974
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    5578473
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    5578923
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    5578932
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:B7 SP:f6 ..-B.IZC    5598130
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    5598280
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    5598289
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    5617788
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:08 Y:08 SP:f6 ..-B.IZC    5618235
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:08 Y:08 SP:f6 ..-B.I.C    5618244
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:08 Y:08 SP:f6 ..-B.IZC    5637442
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    5637592
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    5637601
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    5657100
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  23/$17
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    5657549
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  32/$20
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    5657558
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    5676756
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    5676906
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    5676915
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    5696407
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  16/$10
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:10 Y:08 SP:f6 ..-B.IZC    5696854
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  25/$19
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:10 Y:08 SP:f6 ..-B.I.C    5696863
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:10 Y:08 SP:f6 ..-B.IZC    5716068
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  39/$27
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    5716218
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  48/$30
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    5716227
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    5735719
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    5736168
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    5736177
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:B7 SP:f6 ..-B.IZC    5755375
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:6D SP:f6 N.-B.I..    5755525
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:6D SP:f6 ..-B.I..    5755534
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:6D SP:f6 ..-B.IZC    5775033
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  18/$12
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:18 Y:08 SP:f6 ..-B.IZC    5775480
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  27/$1b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:18 Y:08 SP:f6 ..-B.I.C    5775489
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  10/$0a
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:18 Y:08 SP:f6 ..-B.IZC    5794687
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  34/$22
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DD SP:f6 ..-B.I.C    5794837
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  43/$2b
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DD SP:f6 ..-B.I.C    5794846
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  12/$0c
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DD SP:f6 ..-B.IZC    5814345
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:BB SP:f6 N.-B.I..    5814795
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:BB SP:f6 ..-B.I..    5814804
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:BB SP:f6 ..-B.IZC    5834002
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:01 X:FF Y:76 SP:f6 N.-B.I..    5834152
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:76 SP:f6 ..-B.I..    5834161
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:76 SP:f6 ..-B.IZC    5853660
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  21/$15
+.C:08d0  A9 0B       LDA #$0B       - A:FF X:20 Y:08 SP:f6 ..-B.IZC    5854107
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  30/$1e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:20 Y:08 SP:f6 ..-B.I.C    5854116
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  13/$0d
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:20 Y:08 SP:f6 ..-B.IZC    5873314
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  253/$0fd,  37/$25
+.C:08d0  A9 0B       LDA #$0B       - A:03 X:FF Y:DB SP:f6 ..-B.I.C    5873464
+
+Monitor: #2 (Stop on  exec 08c1)  253/$0fd,  46/$2e
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:DB SP:f6 ..-B.I.C    5873473
+
+VSync: Sync reset
+Monitor: #3 (Stop on  exec 08cd)  251/$0fb,  15/$0f
+.C:08cd  20 0C 09    JSR $090C      - A:00 X:FF Y:DB SP:f6 ..-B.IZC    5892972
+
+VSync: Sync reset
+Monitor: #4 (Stop on  exec 08d0)  258/$102,  25/$19
+.C:08d0  A9 0B       LDA #$0B       - A:00 X:FF Y:B7 SP:f6 N.-B.I..    5893423
+
+Monitor: #2 (Stop on  exec 08c1)  258/$102,  34/$22
+.C:08c1  A9 FB       LDA #$FB       - A:0B X:FF Y:B7 SP:f6 ..-B.I..    5893432
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 24567. Emulation of memory corruption is disabled.

@@ -1,0 +1,547 @@
+Main CPU: Initializing chip model "MOS6567R8" (65 cycles per line, 263 raster lines).
+Opening monitor command playback file: /tmp/tmp7c2pbyso/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /opt/vice-3.10/bin/x64sc -default -seed 1 -model c64ntsc +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 4102800 -exitscreenshot /home/user/vic2/repo/ch25/shots/kernalntsc.png -moncommands /tmp/tmp7c2pbyso/mon.txt
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-xt4hypre/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6567R8" (65 cycles per line, 263 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-xt4hypre/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+Monitor playback command: bank ram
+Monitor playback command: break exec ea31
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$ea31
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor playback command: watch store 02a6
+Monitor: WATCH: 
+Monitor: 2  C:$02a6
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor playback command: x
+VSync: Sync reset
+Unit 8: RESET.
+Closed monitor command playback file: /tmp/tmp7c2pbyso/mon.txt
+VSync: Sync reset
+Monitor: #2 (Stop on store 02a6)   54/$036,  15/$0f
+.C:fd56  99 00 02    STA $0200,Y    - A:00 X:FF Y:A6 SP:fd N.-..I.C       3525
+#2 (Stop on store 02a6)  256/$100,  18/$12
+.C:ff68  8D A6 02    STA $02A6      - A:00 X:01 Y:84 SP:fd ..-..IZC    2050963
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  257/$101,  58/$3a
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:F9 Y:84 SP:f9 ..-..IZC    2051068
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  256/$100,  53/$35
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:E8 Y:0A SP:e8 ..-..IZC    2068093
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  256/$100,   5/$05
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:E8 Y:18 SP:e8 ..-..IZC    2085140
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  255/$0ff,  21/$15
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:F1 Y:17 SP:f1 ..-..IZ.    2102186
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  254/$0fe,  37/$25
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:F3 Y:1C SP:f3 ..-..IZ.    2119232
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  253/$0fd,  54/$36
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2136279
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  253/$0fd,   4/$04
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2153324
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  252/$0fc,  21/$15
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2170371
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  251/$0fb,  36/$24
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2187416
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  250/$0fa,  51/$33
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2204461
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  250/$0fa,   4/$04
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2221509
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  249/$0f9,  19/$13
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2238554
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  248/$0f8,  35/$23
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2255600
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  247/$0f7,  52/$34
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2272647
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  247/$0f7,   2/$02
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2289692
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  246/$0f6,  18/$12
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2306738
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  245/$0f5,  35/$23
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2323785
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  244/$0f4,  50/$32
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2340830
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  244/$0f4,  27/$1b
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2357902
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  243/$0f3,  58/$3a
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2374963
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  242/$0f2,  33/$21
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2391968
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  241/$0f1,  48/$30
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2409013
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  240/$0f0,  63/$3f
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2426058
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  240/$0f0,  16/$10
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2443106
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  239/$0ef,  31/$1f
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2460151
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  238/$0ee,  46/$2e
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2477196
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  237/$0ed,  64/$40
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2494244
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  237/$0ed,  14/$0e
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2511289
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  236/$0ec,  31/$1f
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2528336
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  236/$0ec,  24/$18
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2545424
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  234/$0ea,  64/$40
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2562429
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  234/$0ea,  14/$0e
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2579474
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  233/$0e9,  29/$1d
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2596519
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  232/$0e8,  47/$2f
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2613567
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  231/$0e7,  62/$3e
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2630612
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  231/$0e7,  12/$0c
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2647657
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  230/$0e6,  30/$1e
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2664705
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  229/$0e5,  45/$2d
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2681750
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  228/$0e4,  61/$3d
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2698796
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  228/$0e4,  26/$1a
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2715856
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  228/$0e4,   5/$05
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2732930
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  226/$0e2,  44/$2c
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2749934
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  225/$0e1,  59/$3b
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2766979
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  225/$0e1,  10/$0a
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2784025
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  224/$0e0,  28/$1c
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2801073
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  223/$0df,  42/$2a
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2818117
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  222/$0de,  58/$3a
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2835163
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  222/$0de,  10/$0a
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2852210
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  221/$0dd,  25/$19
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2869255
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  220/$0dc,  40/$28
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2886300
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  220/$0dc,  29/$1d
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2903384
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  219/$0db,   7/$07
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2920392
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  218/$0da,  25/$19
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2937440
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  217/$0d9,  39/$27
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2954484
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  216/$0d8,  55/$37
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2971530
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  216/$0d8,   8/$08
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    2988578
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  215/$0d7,  23/$17
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3005623
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  214/$0d6,  38/$26
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3022668
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  213/$0d5,  56/$38
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3039716
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  213/$0d5,   6/$06
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3056761
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  212/$0d4,  28/$1c
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3073813
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  212/$0d4,  15/$0f
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3090895
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  210/$0d2,  53/$35
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3107898
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  210/$0d2,   5/$05
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3124945
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  209/$0d1,  22/$16
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3141992
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  208/$0d0,  39/$27
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3159039
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  207/$0cf,  54/$36
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3176084
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  207/$0cf,   3/$03
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3193128
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  206/$0ce,  19/$13
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3210174
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  205/$0cd,  37/$25
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3227222
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  204/$0cc,  51/$33
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3244266
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  204/$0cc,  28/$1c
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3261338
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  203/$0cb,  62/$3e
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3278402
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  202/$0ca,  35/$23
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3295405
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  201/$0c9,  52/$34
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3312452
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  201/$0c9,   2/$02
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3329497
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  200/$0c8,  18/$12
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3346543
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  199/$0c7,  35/$23
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3363590
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  198/$0c6,  50/$32
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3380635
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  198/$0c6,   1/$01
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3397681
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  197/$0c5,  18/$12
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3414728
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  196/$0c4,  33/$21
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3431773
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  196/$0c4,  29/$1d
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3448864
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  195/$0c3,   1/$01
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3465866
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  194/$0c2,  16/$10
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3482911
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  193/$0c1,  34/$22
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3499959
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  192/$0c0,  49/$31
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3517004
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  192/$0c0,   1/$01
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3534051
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  191/$0bf,  15/$0f
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3551095
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  190/$0be,  30/$1e
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3568140
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  189/$0bd,  49/$31
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3585189
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  188/$0bc,  64/$40
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3602234
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  188/$0bc,  26/$1a
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3619291
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  188/$0bc,   9/$09
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3636369
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  186/$0ba,  46/$2e
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3653371
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  185/$0b9,  64/$40
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3670419
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  185/$0b9,  14/$0e
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3687464
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  184/$0b8,  29/$1d
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3704509
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  183/$0b7,  44/$2c
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3721554
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  182/$0b6,  62/$3e
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3738602
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  182/$0b6,  12/$0c
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3755647
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  181/$0b5,  27/$1b
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3772692
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  180/$0b4,  45/$2d
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3789740
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  180/$0b4,  28/$1c
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3806818
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  179/$0b3,  10/$0a
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3823830
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  178/$0b2,  28/$1c
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3840878
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  177/$0b1,  42/$2a
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3857922
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  176/$0b0,  61/$3d
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3874971
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  176/$0b0,  10/$0a
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3892015
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  175/$0af,  25/$19
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3909060
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  174/$0ae,  44/$2c
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3926109
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  173/$0ad,  58/$3a
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3943153
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  173/$0ad,   8/$08
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3960198
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  172/$0ac,  27/$1b
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3977247
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  172/$0ac,  19/$13
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    3994334
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  170/$0aa,  59/$3b
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    4011339
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  170/$0aa,   9/$09
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    4028384
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  169/$0a9,  24/$18
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    4045429
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  168/$0a8,  42/$2a
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    4062477
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  167/$0a7,  57/$39
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    4079522
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec ea31)  167/$0a7,   7/$07
+.C:ea31  20 EA FF    JSR $FFEA      - A:00 X:ED Y:0A SP:ed ..-..IZ.    4096567
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 2347. Emulation of memory corruption is disabled.

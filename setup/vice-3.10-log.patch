@@ -1,0 +1,13 @@
+--- vice-3.10/src/log.c
++++ vice-3.10/src/log.c
+@@ -743,7 +743,9 @@
+         return -1;
+     }
+ 
+-    if ((log_to_file) || (!log_colorize)) {
++    /* c64sid: always build the plain strings; with colours on and stdout not
++       a terminal, the original passed NULL to strlen() and crashed */
++    {
+         nocolorpre = logskipcolors(pretxt);
+         nocolortxt = logskipcolors(logtxt);
+     }

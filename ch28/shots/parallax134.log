@@ -1,0 +1,3000 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmp8il_mj26/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /opt/vice-3.10/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 5641272 -exitscreenshot /home/user/vic2/repo/ch28/shots/parallax134.png -moncommands /tmp/tmp8il_mj26/mon.txt -autostart /home/user/vic2/repo/ch28/parallax.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-sdpeajdc/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-sdpeajdc/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch28/parallax.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch28/parallax.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch28/parallax.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch28/parallax.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch28/parallax.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch28/parallax.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 09a4 if @ram:$02 < $87
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$09a4
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 1 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $87
+Monitor: 
+
+Monitor playback command: command 1 "bank ram"
+Monitor: Setting checkpoint 1 command to: bank ram
+
+Monitor playback command: break exec 09a5 if @ram:$02 < $87
+Monitor: BREAK: 
+Monitor: 2  C:$09a5
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 2 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $87
+Monitor: 
+
+Monitor playback command: command 2 "save \"/home/user/vic2/repo/ch28/shots/parallax134_ram.bin\" 0 0000 3fff"
+Monitor: Setting checkpoint 2 command to: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+
+Monitor playback command: break exec 09a6 if @ram:$02 < $87
+Monitor: BREAK: 
+Monitor: 3  C:$09a6
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 3 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $87
+Monitor: 
+
+Monitor playback command: command 3 "bank io"
+Monitor: Setting checkpoint 3 command to: bank io
+
+Monitor playback command: break exec 09a7 if @ram:$02 < $87
+Monitor: BREAK: 
+Monitor: 4  C:$09a7
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 4 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $87
+Monitor: 
+
+Monitor playback command: command 4 "save \"/home/user/vic2/repo/ch28/shots/parallax134_io.bin\" 0 d000 dbff"
+Monitor: Setting checkpoint 4 command to: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+
+Monitor playback command: watch store 0400 07ff if @ram:$02 >= $86
+Monitor: WATCH: 
+Monitor: 5  C:$0400
+Monitor: -$07ff
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 5 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: watch store 3000 37ff if @ram:$02 >= $86
+Monitor: WATCH: 
+Monitor: 6  C:$3000
+Monitor: -$37ff
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 6 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: watch store 3800 3be7 if @ram:$02 >= $86
+Monitor: WATCH: 
+Monitor: 7  C:$3800
+Monitor: -$3be7
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 7 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: watch store d800 dbe7 if @ram:$02 >= $86
+Monitor: WATCH: 
+Monitor: 8  C:$d800
+Monitor: -$dbe7
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 8 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: watch store d000 d02e if @ram:$02 >= $86
+Monitor: WATCH: 
+Monitor: 9  C:$d000
+Monitor: -$d02e
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 9 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: break exec 0998 if @ram:$02 >= $86
+Monitor: BREAK: 
+Monitor: 10  C:$0998
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 10 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: break exec 09f2 if @ram:$02 >= $86
+Monitor: BREAK: 
+Monitor: 11  C:$09f2
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 11 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: break exec 09f8 if @ram:$02 >= $86
+Monitor: BREAK: 
+Monitor: 12  C:$09f8
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 12 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: break exec 0a13 if @ram:$02 >= $86
+Monitor: BREAK: 
+Monitor: 13  C:$0a13
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 13 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: break exec 0a2b if @ram:$02 >= $86
+Monitor: BREAK: 
+Monitor: 14  C:$0a2b
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 14 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: break exec 0a46 if @ram:$02 >= $86
+Monitor: BREAK: 
+Monitor: 15  C:$0a46
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 15 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: break exec 09dc if @ram:$02 >= $86
+Monitor: BREAK: 
+Monitor: 16  C:$09dc
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 16 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: break exec 0a5e if @ram:$02 >= $86
+Monitor: BREAK: 
+Monitor: 17  C:$0a5e
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 17 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: break exec 0acd if @ram:$02 >= $86
+Monitor: BREAK: 
+Monitor: 18  C:$0acd
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 18 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: break exec 0ace if @ram:$02 >= $86
+Monitor: BREAK: 
+Monitor: 19  C:$0ace
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 19 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: break exec 0b31 if @ram:$02 >= $86
+Monitor: BREAK: 
+Monitor: 20  C:$0b31
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 20 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: break exec 0b32 if @ram:$02 >= $86
+Monitor: BREAK: 
+Monitor: 21  C:$0b32
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 21 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: break exec 0bb9 if @ram:$02 >= $86
+Monitor: BREAK: 
+Monitor: 22  C:$0bb9
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 22 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $86
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+Closed monitor command playback file: /tmp/tmp8il_mj26/mon.txt
+VSync: Sync reset
+Unit 8: RESET.
+AUTOSTART: Injecting program data at $0801 (size $3e3f)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Monitor: #9 (Stop on store d016)    0/$000,  46/$2e
+.C:fcef  8E 16 D0    STX $D016      - A:30 X:05 Y:00 SP:ff ..-..I.C         46
+#1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3003559
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3003561
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3003563
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3003565
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3023215
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3023217
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3023219
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3023221
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3042871
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3042873
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3042875
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3042877
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3062527
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3062529
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3062531
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3062533
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3082183
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3082185
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3082187
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3082189
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3101839
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3101841
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3101843
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3101845
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3121495
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3121497
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3121499
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3121501
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3141151
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3141153
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3141155
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3141157
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3160807
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3160809
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3160811
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3160813
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3180463
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3180465
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3180467
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3180469
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3200119
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3200121
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3200123
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3200125
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3219775
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3219777
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3219779
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3219781
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3239431
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3239433
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3239435
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3239437
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3259087
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3259089
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3259091
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3259093
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3278743
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3278745
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3278747
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3278749
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3298399
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3298401
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3298403
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3298405
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3318055
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3318057
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3318059
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3318061
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3337711
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3337713
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3337715
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3337717
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3357367
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3357369
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3357371
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3357373
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3377023
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3377025
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3377027
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3377029
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3396679
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3396681
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3396683
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3396685
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3416335
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3416337
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3416339
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3416341
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3435991
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3435993
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3435995
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3435997
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3455647
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3455649
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3455651
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3455653
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3475303
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3475305
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3475307
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3475309
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3494959
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3494961
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3494963
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3494965
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3514615
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3514617
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3514619
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3514621
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3534271
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3534273
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3534275
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3534277
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3553927
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3553929
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3553931
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3553933
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3573583
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3573585
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3573587
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3573589
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3593239
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3593241
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3593243
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3593245
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3612895
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3612897
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3612899
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3612901
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3632551
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3632553
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3632555
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3632557
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3652207
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3652209
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3652211
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3652213
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3671863
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3671865
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3671867
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3671869
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3691519
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3691521
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3691523
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3691525
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3711175
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3711177
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3711179
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3711181
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3730831
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3730833
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3730835
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3730837
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3750487
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3750489
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3750491
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3750493
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3770143
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3770145
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3770147
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3770149
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3789799
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3789801
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3789803
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3789805
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3809455
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3809457
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3809459
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3809461
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3829111
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3829113
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3829115
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3829117
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3848767
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3848769
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3848771
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3848773
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3868423
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3868425
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3868427
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3868429
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3888079
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3888081
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3888083
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3888085
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3907735
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3907737
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3907739
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3907741
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3927391
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3927393
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3927395
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3927397
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3947047
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3947049
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3947051
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3947053
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3966703
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3966705
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3966707
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3966709
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3986359
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3986361
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3986363
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    3986365
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4006015
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4006017
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4006019
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4006021
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4025671
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4025673
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4025675
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4025677
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4045327
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4045329
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4045331
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4045333
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4064983
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4064985
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4064987
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4064989
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4084639
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4084641
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4084643
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4084645
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4104295
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4104297
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4104299
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4104301
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4123951
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4123953
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4123955
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4123957
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4143607
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4143609
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4143611
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4143613
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4163263
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4163265
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4163267
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4163269
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4182919
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4182921
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4182923
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4182925
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4202575
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4202577
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4202579
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4202581
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4222231
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4222233
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4222235
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4222237
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4241887
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4241889
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4241891
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4241893
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4261543
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4261545
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4261547
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4261549
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4281199
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4281201
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4281203
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4281205
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4300855
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4300857
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4300859
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4300861
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4320511
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4320513
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4320515
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4320517
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4340167
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4340169
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4340171
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4340173
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4359823
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4359825
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4359827
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4359829
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4379479
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4379481
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4379483
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4379485
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4399135
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4399137
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4399139
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4399141
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4418791
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4418793
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4418795
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4418797
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4438447
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4438449
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4438451
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4438453
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4458103
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4458105
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4458107
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4458109
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4477759
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4477761
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4477763
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4477765
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4497415
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4497417
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4497419
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4497421
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4517071
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4517073
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4517075
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4517077
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4536727
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4536729
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4536731
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4536733
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4556383
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4556385
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4556387
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4556389
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4576039
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4576041
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4576043
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4576045
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4595695
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4595697
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4595699
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4595701
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4615351
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4615353
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4615355
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4615357
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4635007
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4635009
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4635011
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4635013
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4654663
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4654665
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4654667
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4654669
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4674319
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4674321
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4674323
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4674325
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4693975
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4693977
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4693979
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4693981
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4713631
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4713633
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4713635
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4713637
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4733287
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4733289
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4733291
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4733293
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4752943
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4752945
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4752947
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4752949
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4772599
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4772601
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4772603
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4772605
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4792255
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4792257
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4792259
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4792261
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4811911
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4811913
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4811915
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4811917
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4831567
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4831569
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4831571
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4831573
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4851223
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4851225
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4851227
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4851229
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4870879
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4870881
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4870883
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4870885
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4890535
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4890537
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4890539
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4890541
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4910191
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4910193
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4910195
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4910197
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4929847
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4929849
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4929851
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4929853
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4949503
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4949505
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4949507
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4949509
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4969159
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4969161
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4969163
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4969165
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4988815
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4988817
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4988819
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    4988821
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5008471
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5008473
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5008475
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5008477
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5028127
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5028129
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5028131
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5028133
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5047783
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5047785
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5047787
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5047789
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5067439
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5067441
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5067443
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5067445
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5087095
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5087097
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5087099
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5087101
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5106751
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5106753
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5106755
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5106757
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5126407
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5126409
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5126411
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5126413
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5146063
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5146065
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5146067
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5146069
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5165719
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5165721
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5165723
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5165725
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5185375
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5185377
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5185379
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5185381
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5205031
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5205033
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5205035
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5205037
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5224687
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5224689
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5224691
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5224693
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5244343
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5244345
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5244347
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5244349
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5263999
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5264001
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5264003
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5264005
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5283655
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5283657
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5283659
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5283661
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5303311
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5303313
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5303315
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5303317
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5322967
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5322969
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5322971
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5322973
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5342623
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5342625
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5342627
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5342629
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5362279
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5362281
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5362283
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5362285
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5381935
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5381937
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5381939
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5381941
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5401591
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5401593
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5401595
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5401597
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5421247
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5421249
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5421251
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5421253
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5440903
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5440905
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5440907
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5440909
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5460559
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5460561
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5460563
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5460565
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5480215
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5480217
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5480219
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 ..-..I..    5480221
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5499871
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5499873
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5499875
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5499877
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5519527
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5519529
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5519531
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5519533
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5539183
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5539185
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5539187
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5539189
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5558839
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5558841
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5558843
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5558845
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5578495
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5578497
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5578499
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5578501
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5598151
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5598153
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5598155
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5598157
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 09a4)  251/$0fb,  34/$22
+.C:09a4  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5617807
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 09a5)  251/$0fb,  36/$24
+.C:09a5  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5617809
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 09a6)  251/$0fb,  38/$26
+.C:09a6  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5617811
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 09a7)  251/$0fb,  40/$28
+.C:09a7  EA          NOP            - A:01 X:FF Y:00 SP:f0 N.-..I..    5617813
+Executing: save "/home/user/vic2/repo/ch28/shots/parallax134_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/parallax134_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #16 (Stop on  exec 09dc)  252/$0fc,  12/$0c
+.C:09dc  A5 03       LDA $03        - A:00 X:FF Y:00 SP:f0 ..-..I..    5617848
+
+Monitor: #9 (Stop on store d016)  252/$0fc,  21/$15
+.C:09e0  8D 16 D0    STA $D016      - A:C7 X:FF Y:00 SP:f0 N.-..I..    5617857
+
+Monitor: #11 (Stop on  exec 09f2)  252/$0fc,  39/$27
+.C:09f2  68          PLA            - A:71 X:FF Y:00 SP:f0 ..-..I..    5617875
+
+Monitor: #9 (Stop on store d012)  252/$0fc,  39/$27
+.C:09ef  8D 12 D0    STA $D012      - A:71 X:FF Y:00 SP:f0 ..-..I..    5617875
+
+VSync: Sync reset
+Monitor: #12 (Stop on  exec 09f8)  113/$071,  10/$0a
+.C:09f8  48          PHA            - A:01 X:FF Y:00 SP:f3 ..-..I..    5628745
+
+Monitor: #9 (Stop on store d019)  113/$071,  29/$1d
+.C:09ff  8D 19 D0    STA $D019      - A:01 X:FF Y:00 SP:f0 ..-..I..    5628764
+
+VSync: Sync reset
+Monitor: #13 (Stop on  exec 0a13)  114/$072,  60/$3c
+.C:0a13  8E 16 D0    STX $D016      - A:72 X:C5 Y:00 SP:f0 ..-..IZC    5628858
+
+VSync: Sync reset
+Monitor: #9 (Stop on store d016)  115/$073,   1/$01
+.C:0a13  8E 16 D0    STX $D016      - A:72 X:C5 Y:00 SP:f0 ..-..IZC    5628862
+
+Monitor: #9 (Stop on store d012)  115/$073,  62/$3e
+.C:0a22  8D 12 D0    STA $D012      - A:A9 X:C5 Y:00 SP:f0 N.-..I.C    5628923
+
+VSync: Sync reset
+Monitor: #14 (Stop on  exec 0a2b)  169/$0a9,  10/$0a
+.C:0a2b  48          PHA            - A:01 X:FF Y:00 SP:f3 ..-..I..    5632273
+
+Monitor: #9 (Stop on store d019)  169/$0a9,  29/$1d
+.C:0a32  8D 19 D0    STA $D019      - A:01 X:FF Y:00 SP:f0 ..-..I..    5632292
+
+VSync: Sync reset
+Monitor: #15 (Stop on  exec 0a46)  170/$0aa,  60/$3c
+.C:0a46  8E 16 D0    STX $D016      - A:AA X:C2 Y:00 SP:f0 ..-..IZC    5632386
+
+VSync: Sync reset
+Monitor: #9 (Stop on store d016)  171/$0ab,   1/$01
+.C:0a46  8E 16 D0    STX $D016      - A:AA X:C2 Y:00 SP:f0 ..-..IZC    5632390
+
+Monitor: #9 (Stop on store d012)  171/$0ab,  62/$3e
+.C:0a55  8D 12 D0    STA $D012      - A:FB X:C2 Y:00 SP:f0 N.-..I.C    5632451
+
+VSync: Sync reset
+Monitor: #10 (Stop on  exec 0998)  251/$0fb,  10/$0a
+.C:0998  48          PHA            - A:01 X:FF Y:00 SP:f3 ..-..I..    5637439
+
+Monitor: #9 (Stop on store d019)  251/$0fb,  29/$1d
+.C:099f  8D 19 D0    STA $D019      - A:01 X:FF Y:00 SP:f0 ..-..I..    5637458
+
+VSync: Sync reset
+Monitor: #16 (Stop on  exec 09dc)  252/$0fc,   5/$05
+.C:09dc  A5 03       LDA $03        - A:01 X:FF Y:00 SP:f0 ..-..I..    5637497
+
+Monitor: #9 (Stop on store d016)  252/$0fc,  14/$0e
+.C:09e0  8D 16 D0    STA $D016      - A:C7 X:FF Y:00 SP:f0 N.-..I..    5637506
+
+Monitor: #11 (Stop on  exec 09f2)  252/$0fc,  32/$20
+.C:09f2  68          PLA            - A:71 X:FF Y:00 SP:f0 ..-..I..    5637524
+
+Monitor: #9 (Stop on store d012)  252/$0fc,  32/$20
+.C:09ef  8D 12 D0    STA $D012      - A:71 X:FF Y:00 SP:f0 ..-..I..    5637524
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 46. Emulation of memory corruption is disabled.

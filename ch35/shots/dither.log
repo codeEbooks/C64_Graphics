@@ -1,0 +1,2662 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmp88yztxrq/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /usr/local/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 5523336 -exitscreenshot /home/user/vic2/repo/ch35/shots/dither.png -moncommands /tmp/tmp88yztxrq/mon.txt -autostart /home/user/vic2/repo/ch35/dither.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-gxgqei9h/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-gxgqei9h/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch35/dither.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch35/dither.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch35/dither.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch35/dither.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch35/dither.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch35/dither.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 10a7 if @ram:$02 < $81
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$10a7
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 1 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 1 "bank ram"
+Monitor: Setting checkpoint 1 command to: bank ram
+
+Monitor playback command: break exec 10a8 if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 2  C:$10a8
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 2 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 2 "save \"/home/user/vic2/repo/ch35/shots/dither_ram.bin\" 0 0000 bfff"
+Monitor: Setting checkpoint 2 command to: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+
+Monitor playback command: break exec 10a9 if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 3  C:$10a9
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 3 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 3 "bank io"
+Monitor: Setting checkpoint 3 command to: bank io
+
+Monitor playback command: break exec 10aa if @ram:$02 < $81
+Monitor: BREAK: 
+Monitor: 4  C:$10aa
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 4 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $81
+Monitor: 
+
+Monitor playback command: command 4 "save \"/home/user/vic2/repo/ch35/shots/dither_io.bin\" 0 d000 dbff"
+Monitor: Setting checkpoint 4 command to: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+
+Monitor playback command: watch store d000 d02e if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 5  C:$d000
+Monitor: -$d02e
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 5 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: watch store d800 dbe7 if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 6  C:$d800
+Monitor: -$dbe7
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 6 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: watch store dd00 dd00 if @ram:$02 >= $80
+Monitor: WATCH: 
+Monitor: 7  C:$dd00
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 7 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 10a1 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 8  C:$10a1
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 8 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: break exec 10c3 if @ram:$02 >= $80
+Monitor: BREAK: 
+Monitor: 9  C:$10c3
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 9 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $80
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+Closed monitor command playback file: /tmp/tmp88yztxrq/mon.txt
+VSync: Sync reset
+Monitor: #5 (Stop on store d016)    0/$000,  46/$2e
+.C:fcef  8E 16 D0    STX $D016      - A:30 X:05 Y:00 SP:ff ..-..I.C         46
+#7 (Stop on store dd00)    1/$001,  47/$2f
+.C:fdcd  8D 00 DD    STA $DD00      - A:07 X:FF Y:00 SP:fd ..-..I.C        110
+
+Unit 8: RESET.
+VSync: Sync reset
+Monitor: #7 (Stop on store dd00)    2/$002,  53/$35
+.C:ee93  8D 00 DD    STA $DD00      - A:57 X:FF Y:00 SP:fd ..-..I.C        179
+
+VSync: Sync reset
+AUTOSTART: Injecting program data at $0801 (size $3f10)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3003546
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3003548
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3003550
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3003552
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3023202
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3023204
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3023206
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3023208
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3042858
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3042860
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3042862
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3042864
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3062514
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3062516
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3062518
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3062520
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3082170
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3082172
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3082174
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3082176
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3101826
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3101828
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3101830
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3101832
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3121482
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3121484
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3121486
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3121488
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3141138
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3141140
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3141142
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3141144
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3160794
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3160796
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3160798
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3160800
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3180450
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3180452
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3180454
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3180456
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3200106
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3200108
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3200110
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3200112
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3219762
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3219764
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3219766
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3219768
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3239418
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3239420
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3239422
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3239424
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3259074
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3259076
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3259078
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3259080
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3278730
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3278732
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3278734
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3278736
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3298386
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3298388
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3298390
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3298392
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3318042
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3318044
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3318046
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3318048
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3337698
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3337700
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3337702
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3337704
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3357354
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3357356
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3357358
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3357360
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3377010
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3377012
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3377014
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3377016
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3396666
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3396668
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3396670
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3396672
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3416322
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3416324
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3416326
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3416328
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3435978
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3435980
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3435982
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3435984
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3455634
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3455636
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3455638
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3455640
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3475290
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3475292
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3475294
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3475296
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3494946
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3494948
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3494950
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3494952
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3514602
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3514604
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3514606
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3514608
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3534258
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3534260
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3534262
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3534264
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3553914
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3553916
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3553918
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3553920
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3573570
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3573572
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3573574
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3573576
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3593226
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3593228
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3593230
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3593232
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3612882
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3612884
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3612886
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3612888
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3632538
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3632540
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3632542
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3632544
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3652194
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3652196
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3652198
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3652200
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3671850
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3671852
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3671854
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3671856
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3691506
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3691508
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3691510
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3691512
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3711162
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3711164
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3711166
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3711168
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3730818
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3730820
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3730822
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3730824
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3750474
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3750476
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3750478
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3750480
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3770130
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3770132
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3770134
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3770136
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3789786
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3789788
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3789790
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3789792
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3809442
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3809444
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3809446
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3809448
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3829098
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3829100
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3829102
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3829104
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3848754
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3848756
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3848758
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3848760
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3868410
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3868412
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3868414
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3868416
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3888066
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3888068
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3888070
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3888072
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3907722
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3907724
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3907726
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3907728
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3927378
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3927380
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3927382
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3927384
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3947034
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3947036
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3947038
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3947040
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3966690
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3966692
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3966694
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3966696
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3986346
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3986348
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3986350
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    3986352
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4006002
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4006004
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4006006
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4006008
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4025658
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4025660
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4025662
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4025664
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4045314
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4045316
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4045318
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4045320
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4064970
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4064972
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4064974
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4064976
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4084626
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4084628
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4084630
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4084632
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4104282
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4104284
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4104286
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4104288
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4123938
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4123940
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4123942
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4123944
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4143594
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4143596
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4143598
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4143600
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4163250
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4163252
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4163254
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4163256
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4182906
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4182908
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4182910
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4182912
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4202562
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4202564
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4202566
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4202568
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4222218
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4222220
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4222222
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4222224
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4241874
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4241876
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4241878
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4241880
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4261530
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4261532
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4261534
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4261536
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4281186
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4281188
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4281190
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4281192
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4300842
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4300844
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4300846
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4300848
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4320498
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4320500
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4320502
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4320504
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4340154
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4340156
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4340158
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4340160
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4359810
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4359812
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4359814
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4359816
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4379466
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4379468
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4379470
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4379472
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4399122
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4399124
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4399126
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4399128
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4418778
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4418780
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4418782
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4418784
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4438434
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4438436
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4438438
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4438440
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4458090
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4458092
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4458094
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4458096
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4477746
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4477748
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4477750
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4477752
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4497402
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4497404
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4497406
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4497408
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4517058
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4517060
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4517062
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4517064
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4536714
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4536716
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4536718
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4536720
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4556370
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4556372
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4556374
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4556376
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4576026
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4576028
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4576030
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4576032
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4595682
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4595684
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4595686
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4595688
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4615338
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4615340
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4615342
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4615344
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4634994
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4634996
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4634998
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4635000
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4654650
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4654652
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4654654
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4654656
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4674306
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4674308
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4674310
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4674312
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4693962
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4693964
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4693966
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4693968
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4713618
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4713620
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4713622
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4713624
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4733274
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4733276
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4733278
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4733280
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4752930
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4752932
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4752934
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4752936
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4772586
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4772588
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4772590
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4772592
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4792242
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4792244
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4792246
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4792248
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4811898
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4811900
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4811902
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4811904
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4831554
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4831556
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4831558
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4831560
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4851210
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4851212
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4851214
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4851216
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4870866
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4870868
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4870870
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4870872
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4890522
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4890524
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4890526
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4890528
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4910178
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4910180
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4910182
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4910184
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4929834
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4929836
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4929838
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4929840
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4949490
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4949492
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4949494
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4949496
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4969146
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4969148
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4969150
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4969152
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4988802
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4988804
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4988806
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    4988808
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5008458
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5008460
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5008462
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5008464
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5028114
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5028116
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5028118
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5028120
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5047770
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5047772
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5047774
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5047776
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5067426
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5067428
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5067430
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5067432
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5087082
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5087084
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5087086
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5087088
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5106738
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5106740
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5106742
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5106744
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5126394
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5126396
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5126398
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5126400
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5146050
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5146052
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5146054
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5146056
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5165706
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5165708
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5165710
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5165712
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5185362
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5185364
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5185366
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5185368
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5205018
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5205020
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5205022
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5205024
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5224674
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5224676
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5224678
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5224680
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5244330
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5244332
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5244334
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5244336
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5263986
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5263988
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5263990
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5263992
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5283642
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5283644
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5283646
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5283648
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5303298
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5303300
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5303302
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5303304
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5322954
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5322956
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5322958
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5322960
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5342610
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5342612
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5342614
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5342616
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5362266
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5362268
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5362270
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5362272
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5381922
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5381924
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5381926
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5381928
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5401578
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5401580
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5401582
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5401584
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5421234
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5421236
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5421238
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5421240
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5440890
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5440892
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5440894
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5440896
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5460546
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5460548
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5460550
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5460552
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5480202
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5480204
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5480206
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 ..-..I..    5480208
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 10a7)  251/$0fb,  21/$15
+.C:10a7  EA          NOP            - A:01 X:00 Y:00 SP:f3 N.-..I..    5499858
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 10a8)  251/$0fb,  23/$17
+.C:10a8  EA          NOP            - A:01 X:00 Y:00 SP:f3 N.-..I..    5499860
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_ram.bin" 0 0000 bfff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_ram.bin' from $0000 to $bfff
+
+Monitor: #3 (Stop on  exec 10a9)  251/$0fb,  25/$19
+.C:10a9  EA          NOP            - A:01 X:00 Y:00 SP:f3 N.-..I..    5499862
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 10aa)  251/$0fb,  27/$1b
+.C:10aa  EA          NOP            - A:01 X:00 Y:00 SP:f3 N.-..I..    5499864
+Executing: save "/home/user/vic2/repo/ch35/shots/dither_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch35/shots/dither_io.bin' from $d000 to $dbff
+
+Monitor: #5 (Stop on store d012)  251/$0fb,  47/$2f
+.C:10b7  8D 12 D0    STA $D012      - A:FB X:00 Y:00 SP:f3 N.-..I..    5499884
+
+Monitor: #5 (Stop on store d019)  251/$0fb,  53/$35
+.C:10bc  8D 19 D0    STA $D019      - A:01 X:00 Y:00 SP:f3 ..-..I..    5499890
+
+Monitor: #9 (Stop on  exec 10c3)  251/$0fb,  59/$3b
+.C:10c3  40          RTI            - A:01 X:00 Y:00 SP:f3 ..-..I..    5499896
+
+VSync: Sync reset
+Monitor: #8 (Stop on  exec 10a1)  251/$0fb,  10/$0a
+.C:10a1  85 04       STA $04        - A:01 X:00 Y:00 SP:f3 ..-..I..    5519503
+
+Monitor: #5 (Stop on store d012)  251/$0fb,  47/$2f
+.C:10b7  8D 12 D0    STA $D012      - A:FB X:00 Y:00 SP:f3 N.-..I..    5519540
+
+Monitor: #5 (Stop on store d019)  251/$0fb,  53/$35
+.C:10bc  8D 19 D0    STA $D019      - A:01 X:00 Y:00 SP:f3 ..-..I..    5519546
+
+Monitor: #9 (Stop on  exec 10c3)  251/$0fb,  59/$3b
+.C:10c3  40          RTI            - A:01 X:00 Y:00 SP:f3 ..-..I..    5519552
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 02345. Emulation of memory corruption is disabled.

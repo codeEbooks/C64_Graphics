@@ -1,0 +1,2413 @@
+Main CPU: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Opening monitor command playback file: /tmp/tmpc9u4s1h7/mon.txt
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x1
+Main: command line was: /opt/vice-3.10/bin/x64sc -default -seed 1 -model c64 +sound -warp -VICIIborders 0 -VICIIfilter 0 -VICIIextpal -VICIIpalette pepto-pal -VICIIsaturation 1000 -VICIIcontrast 1000 -VICIIbrightness 1000 -VICIIgamma 1000 -VICIItint 1000 +autostart-delay-random -autostartprgmode 1 -limitcycles 4992624 -exitscreenshot /home/user/vic2/repo/ch28/shots/vertical101.png -moncommands /tmp/tmpc9u4s1h7/mon.txt -autostart /home/user/vic2/repo/ch28/vertical.prg
+Main: VICE system file directory: '/opt/vice-3.10/share/vice'.
+Main: VICE system file search path: '/tmp/vicecap-14q2kol6/.local/share/vice:/opt/vice-3.10/bin:/opt/vice-3.10/share/vice'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/opt/vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/opt/vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS6569R3" (63 cycles per line, 312 raster lines).
+Palette: Loading palette `/opt/vice-3.10/share/vice/C64/pepto-pal.vpl'.
+Sound: Available sound devices: dummy dump fs wav voc iff aiff soundmovie
+Joystick: Warning - Failed to open `/tmp/vicecap-14q2kol6/vice/headless-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 2567. Emulation of memory corruption is disabled.
+AUTOSTART: Autodetecting image type of `/home/user/vic2/repo/ch28/vertical.prg'.
+Filesystem Image Probe: Error - Import GCR: Unknown GCR image version 48.
+Filesystem Image: Unknown disk image `/home/user/vic2/repo/ch28/vertical.prg'.
+Tape: Error - Cannot open file `/home/user/vic2/repo/ch28/vertical.prg'
+Error - no CRT header found.
+CART: '/home/user/vic2/repo/ch28/vertical.prg' is not a valid CRT file.
+AUTOSTART: Loading PRG file `/home/user/vic2/repo/ch28/vertical.prg' with direct RAM injection.
+AUTOSTART: Resetting the machine to autostart '*'
+VIC-II: VSP Bug: safe channels are: 012346. Emulation of memory corruption is disabled.
+AUTOSTART: `/home/user/vic2/repo/ch28/vertical.prg' recognized as program/p00 file.
+Monitor playback command: bank ram
+Monitor playback command: break exec 08c3 if @ram:$02 < $66
+Monitor: #1 (Stop on  exec fce2)    0/$000,   6/$06
+.C:fce2  A2 FF       LDX #$FF       - A:00 X:00 Y:00 SP:00 ..-..IZ.          6
+
+Monitor: BREAK: 
+Monitor: 1  C:$08c3
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 1 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $66
+Monitor: 
+
+Monitor playback command: command 1 "bank ram"
+Monitor: Setting checkpoint 1 command to: bank ram
+
+Monitor playback command: break exec 08c4 if @ram:$02 < $66
+Monitor: BREAK: 
+Monitor: 2  C:$08c4
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 2 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $66
+Monitor: 
+
+Monitor playback command: command 2 "save \"/home/user/vic2/repo/ch28/shots/vertical101_ram.bin\" 0 0000 3fff"
+Monitor: Setting checkpoint 2 command to: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+
+Monitor playback command: break exec 08c5 if @ram:$02 < $66
+Monitor: BREAK: 
+Monitor: 3  C:$08c5
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 3 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $66
+Monitor: 
+
+Monitor playback command: command 3 "bank io"
+Monitor: Setting checkpoint 3 command to: bank io
+
+Monitor playback command: break exec 08c6 if @ram:$02 < $66
+Monitor: BREAK: 
+Monitor: 4  C:$08c6
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 4 condition to: 
+Monitor: @ram:$0002
+Monitor:  < 
+Monitor: $66
+Monitor: 
+
+Monitor playback command: command 4 "save \"/home/user/vic2/repo/ch28/shots/vertical101_io.bin\" 0 d000 dbff"
+Monitor: Setting checkpoint 4 command to: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+
+Monitor playback command: watch store 0400 07ff if @ram:$02 >= $65
+Monitor: WATCH: 
+Monitor: 5  C:$0400
+Monitor: -$07ff
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 5 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: watch store 3000 37ff if @ram:$02 >= $65
+Monitor: WATCH: 
+Monitor: 6  C:$3000
+Monitor: -$37ff
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 6 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: watch store 3800 3be7 if @ram:$02 >= $65
+Monitor: WATCH: 
+Monitor: 7  C:$3800
+Monitor: -$3be7
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 7 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: watch store d800 dbe7 if @ram:$02 >= $65
+Monitor: WATCH: 
+Monitor: 8  C:$d800
+Monitor: -$dbe7
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 8 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: watch store d000 d02e if @ram:$02 >= $65
+Monitor: WATCH: 
+Monitor: 9  C:$d000
+Monitor: -$d02e
+Monitor:   (Stop on
+Monitor:  store
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 9 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: break exec 08b2 if @ram:$02 >= $65
+Monitor: BREAK: 
+Monitor: 10  C:$08b2
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 10 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: break exec 08ff if @ram:$02 >= $65
+Monitor: BREAK: 
+Monitor: 11  C:$08ff
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 11 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: break exec 0905 if @ram:$02 >= $65
+Monitor: BREAK: 
+Monitor: 12  C:$0905
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 12 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: break exec 0915 if @ram:$02 >= $65
+Monitor: BREAK: 
+Monitor: 13  C:$0915
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 13 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: break exec 092b if @ram:$02 >= $65
+Monitor: BREAK: 
+Monitor: 14  C:$092b
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 14 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: break exec 097a if @ram:$02 >= $65
+Monitor: BREAK: 
+Monitor: 15  C:$097a
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 15 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: break exec 0989 if @ram:$02 >= $65
+Monitor: BREAK: 
+Monitor: 16  C:$0989
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 16 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: break exec 0999 if @ram:$02 >= $65
+Monitor: BREAK: 
+Monitor: 17  C:$0999
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 17 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: break exec 0a27 if @ram:$02 >= $65
+Monitor: BREAK: 
+Monitor: 18  C:$0a27
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 18 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: break exec 0a2a if @ram:$02 >= $65
+Monitor: BREAK: 
+Monitor: 19  C:$0a2a
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 19 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: break exec 0a53 if @ram:$02 >= $65
+Monitor: BREAK: 
+Monitor: 20  C:$0a53
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 20 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: break exec 0a9c if @ram:$02 >= $65
+Monitor: BREAK: 
+Monitor: 21  C:$0a9c
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 21 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: break exec 0a60 if @ram:$02 >= $65
+Monitor: BREAK: 
+Monitor: 22  C:$0a60
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 22 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: break exec 0a3e if @ram:$02 >= $65
+Monitor: BREAK: 
+Monitor: 23  C:$0a3e
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 23 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: break exec 0979 if @ram:$02 >= $65
+Monitor: BREAK: 
+Monitor: 24  C:$0979
+Monitor:   (Stop on
+Monitor:  exec
+Monitor: )
+Monitor: 
+
+Monitor: Setting checkpoint 24 condition to: 
+Monitor: @ram:$0002
+Monitor:  >= 
+Monitor: $65
+Monitor: 
+
+Monitor playback command: x
+Main CPU: RESET.
+Closed monitor command playback file: /tmp/tmpc9u4s1h7/mon.txt
+VSync: Sync reset
+Unit 8: RESET.
+AUTOSTART: Injecting program data at $0801 (size $47ff)
+AUTOSTART: Ready
+AUTOSTART: Starting program.
+AUTOSTART: Restoring FileSystemDevice8 to 1.
+AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+AUTOSTART: Restoring FSDeviceLongNames to 0.
+AUTOSTART: Done.
+Monitor: #9 (Stop on store d016)    0/$000,  46/$2e
+.C:fcef  8E 16 D0    STX $D016      - A:30 X:05 Y:00 SP:ff ..-..I.C         46
+#1 (Stop on  exec 08c3)  251/$0fb,  39/$27
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3003564
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  41/$29
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3003566
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  43/$2b
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3003568
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  45/$2d
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3003570
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3023222
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3023224
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3023226
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3023228
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3042878
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3042880
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3042882
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3042884
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3062534
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3062536
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3062538
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3062540
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3082190
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3082192
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3082194
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3082196
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3101846
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3101848
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3101850
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3101852
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3121502
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3121504
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3121506
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3121508
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  40/$28
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3141157
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  42/$2a
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3141159
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  44/$2c
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3141161
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  46/$2e
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3141163
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3160814
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3160816
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3160818
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3160820
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3180470
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3180472
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3180474
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3180476
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3200126
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3200128
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3200130
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3200132
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3219782
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3219784
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3219786
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3219788
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3239438
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3239440
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3239442
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3239444
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3259094
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3259096
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3259098
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3259100
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3278750
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3278752
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3278754
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3278756
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  40/$28
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3298405
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  42/$2a
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3298407
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  44/$2c
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3298409
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  46/$2e
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3298411
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3318062
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3318064
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3318066
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3318068
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3337718
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3337720
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3337722
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3337724
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3357374
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3357376
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3357378
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3357380
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3377030
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3377032
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3377034
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3377036
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3396686
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3396688
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3396690
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3396692
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3416342
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3416344
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3416346
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3416348
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3435998
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3436000
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3436002
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3436004
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  40/$28
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3455653
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  42/$2a
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3455655
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  44/$2c
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3455657
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  46/$2e
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3455659
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3475310
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3475312
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3475314
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3475316
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3494966
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3494968
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3494970
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3494972
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3514622
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3514624
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3514626
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3514628
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3534278
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3534280
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3534282
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3534284
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3553934
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3553936
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3553938
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3553940
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3573590
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3573592
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3573594
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3573596
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3593246
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3593248
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3593250
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3593252
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  40/$28
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3612901
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  42/$2a
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3612903
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  44/$2c
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3612905
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  46/$2e
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3612907
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3632558
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3632560
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3632562
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3632564
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3652214
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3652216
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3652218
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3652220
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3671870
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3671872
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3671874
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3671876
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3691526
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3691528
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3691530
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3691532
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3711182
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3711184
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3711186
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3711188
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3730838
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3730840
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3730842
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3730844
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3750494
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3750496
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3750498
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3750500
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  40/$28
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3770149
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  42/$2a
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3770151
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  44/$2c
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3770153
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  46/$2e
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3770155
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3789806
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3789808
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3789810
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3789812
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3809462
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3809464
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3809466
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3809468
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3829118
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3829120
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3829122
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3829124
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3848774
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3848776
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3848778
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3848780
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3868430
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3868432
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3868434
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3868436
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3888086
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3888088
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3888090
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3888092
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3907742
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3907744
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3907746
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3907748
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  40/$28
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3927397
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  42/$2a
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3927399
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  44/$2c
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3927401
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  46/$2e
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3927403
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3947054
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3947056
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3947058
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3947060
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3966710
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3966712
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3966714
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3966716
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3986366
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3986368
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3986370
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    3986372
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4006022
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4006024
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4006026
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4006028
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4025678
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4025680
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4025682
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4025684
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4045334
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4045336
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4045338
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4045340
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4064990
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4064992
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4064994
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4064996
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  40/$28
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4084645
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  42/$2a
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4084647
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  44/$2c
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4084649
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  46/$2e
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4084651
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4104302
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4104304
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4104306
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4104308
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4123958
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4123960
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4123962
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4123964
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4143614
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4143616
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4143618
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4143620
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4163270
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4163272
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4163274
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4163276
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4182926
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4182928
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4182930
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4182932
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4202582
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4202584
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4202586
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4202588
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4222238
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4222240
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4222242
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4222244
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  40/$28
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4241893
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  42/$2a
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4241895
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  44/$2c
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4241897
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  46/$2e
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4241899
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4261550
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4261552
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4261554
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4261556
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4281206
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4281208
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4281210
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4281212
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4300862
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4300864
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4300866
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4300868
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4320518
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4320520
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4320522
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4320524
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4340174
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4340176
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4340178
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4340180
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4359830
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4359832
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4359834
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4359836
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4379486
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4379488
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4379490
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4379492
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  40/$28
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4399141
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  42/$2a
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4399143
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  44/$2c
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4399145
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  46/$2e
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4399147
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4418798
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4418800
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4418802
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4418804
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4438454
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4438456
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4438458
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4438460
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4458110
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4458112
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4458114
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4458116
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4477766
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4477768
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4477770
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4477772
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4497422
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4497424
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4497426
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4497428
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4517078
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4517080
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4517082
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4517084
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4536734
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4536736
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4536738
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4536740
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  40/$28
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4556389
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  42/$2a
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4556391
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  44/$2c
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4556393
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  46/$2e
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4556395
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4576046
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4576048
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4576050
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4576052
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4595702
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4595704
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4595706
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4595708
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4615358
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4615360
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4615362
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4615364
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4635014
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4635016
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4635018
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4635020
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4654670
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4654672
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4654674
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4654676
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4674326
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4674328
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4674330
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4674332
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4693982
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4693984
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4693986
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4693988
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  40/$28
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4713637
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  42/$2a
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4713639
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  44/$2c
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4713641
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  46/$2e
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4713643
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4733294
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4733296
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4733298
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4733300
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4752950
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4752952
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4752954
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4752956
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4772606
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4772608
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4772610
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4772612
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4792262
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4792264
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4792266
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4792268
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4811918
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4811920
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4811922
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4811924
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4831574
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4831576
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4831578
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4831580
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4851230
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4851232
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4851234
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4851236
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  40/$28
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4870885
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  42/$2a
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4870887
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  44/$2c
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4870889
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  46/$2e
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4870891
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4890542
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4890544
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4890546
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4890548
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4910198
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4910200
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4910202
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4910204
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4929854
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4929856
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4929858
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4929860
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4949510
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4949512
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4949514
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4949516
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #1 (Stop on  exec 08c3)  251/$0fb,  41/$29
+.C:08c3  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4969166
+Executing: bank ram
+
+Monitor: #2 (Stop on  exec 08c4)  251/$0fb,  43/$2b
+.C:08c4  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4969168
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_ram.bin" 0 0000 3fff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_ram.bin' from $0000 to $3fff
+
+Monitor: #3 (Stop on  exec 08c5)  251/$0fb,  45/$2d
+.C:08c5  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4969170
+Executing: bank io
+
+Monitor: #4 (Stop on  exec 08c6)  251/$0fb,  47/$2f
+.C:08c6  EA          NOP            - A:0F X:18 Y:FF SP:f0 ..-..I.C    4969172
+Executing: save "/home/user/vic2/repo/ch28/shots/vertical101_io.bin" 0 d000 dbff
+Saving file '/home/user/vic2/repo/ch28/shots/vertical101_io.bin' from $d000 to $dbff
+
+VSync: Sync reset
+Monitor: #14 (Stop on  exec 092b)  252/$0fc,  29/$1d
+.C:092b  A9 00       LDA #$00       - A:01 X:06 Y:FF SP:ee ..-..I..    4969217
+
+Monitor: #24 (Stop on  exec 0979)  252/$0fc,  58/$3a
+.C:0979  60          RTS            - A:01 X:06 Y:FF SP:ee ..-..I..    4969246
+
+VSync: Sync reset
+Monitor: #15 (Stop on  exec 097a)  253/$0fd,  16/$10
+.C:097a  A5 04       LDA $04        - A:00 X:06 Y:FF SP:ee ..-..IZ.    4969267
+
+Monitor: #9 (Stop on store d016)  253/$0fd,  25/$19
+.C:097e  8D 16 D0    STA $D016      - A:D7 X:06 Y:FF SP:ee N.-..I..    4969276
+
+Monitor: #9 (Stop on store d011)  253/$0fd,  34/$22
+.C:0985  8D 11 D0    STA $D011      - A:12 X:06 Y:FF SP:ee ..-..I..    4969285
+
+Monitor: #17 (Stop on  exec 0999)  253/$0fd,  46/$2e
+.C:0999  A5 08       LDA $08        - A:12 X:06 Y:FF SP:ee ..-..I..    4969297
+
+VSync: Sync reset
+Monitor: #11 (Stop on  exec 08ff)  255/$0ff,   0/$00
+.C:08ff  68          PLA            - A:C6 X:06 Y:FF SP:f0 N.-..I..    4969377
+
+Monitor: #9 (Stop on store d012)  255/$0ff,   0/$00
+.C:08fc  8D 12 D0    STA $D012      - A:C6 X:06 Y:FF SP:f0 N.-..I..    4969377
+
+VSync: Sync reset
+Monitor: #12 (Stop on  exec 0905)  198/$0c6,   9/$09
+.C:0905  48          PHA            - A:01 X:18 Y:FF SP:f3 ..-..I.C    4985451
+
+Monitor: #9 (Stop on store d019)  198/$0c6,  23/$17
+.C:090a  8D 19 D0    STA $D019      - A:01 X:18 Y:FF SP:f1 ..-..I.C    4985465
+
+Monitor: #13 (Stop on  exec 0915)  198/$0c6,  53/$35
+.C:0915  8D 20 D0    STA $D020      - A:01 X:00 Y:FF SP:f1 ..-..I.C    4985495
+
+Monitor: #9 (Stop on store d020)  198/$0c6,  57/$39
+.C:0915  8D 20 D0    STA $D020      - A:01 X:00 Y:FF SP:f1 ..-..I.C    4985499
+
+VSync: Sync reset
+Monitor: #9 (Stop on store d012)  199/$0c7,  12/$0c
+.C:0924  8D 12 D0    STA $D012      - A:FB X:00 Y:FF SP:f1 N.-..I.C    4985517
+
+VSync: Sync reset
+Monitor: #10 (Stop on  exec 08b2)  251/$0fb,  11/$0b
+.C:08b2  48          PHA            - A:01 X:18 Y:FF SP:f3 ..-..I.C    4988792
+
+Monitor: #9 (Stop on store d019)  251/$0fb,  30/$1e
+.C:08b9  8D 19 D0    STA $D019      - A:01 X:18 Y:FF SP:f0 ..-..I.C    4988811
+
+Monitor: #9 (Stop on store d020)  251/$0fb,  36/$24
+.C:08be  8D 20 D0    STA $D020      - A:0F X:18 Y:FF SP:f0 ..-..I.C    4988817
+
+VSync: Sync reset
+Monitor: #14 (Stop on  exec 092b)  252/$0fc,  29/$1d
+.C:092b  A9 00       LDA #$00       - A:01 X:06 Y:FF SP:ee ..-..I..    4988873
+
+Monitor: #24 (Stop on  exec 0979)  252/$0fc,  58/$3a
+.C:0979  60          RTS            - A:01 X:06 Y:FF SP:ee ..-..I..    4988902
+
+VSync: Sync reset
+Monitor: #15 (Stop on  exec 097a)  253/$0fd,  16/$10
+.C:097a  A5 04       LDA $04        - A:00 X:06 Y:FF SP:ee ..-..IZ.    4988923
+
+Monitor: #9 (Stop on store d016)  253/$0fd,  25/$19
+.C:097e  8D 16 D0    STA $D016      - A:D7 X:06 Y:FF SP:ee N.-..I..    4988932
+
+Monitor: #9 (Stop on store d011)  253/$0fd,  34/$22
+.C:0985  8D 11 D0    STA $D011      - A:11 X:06 Y:FF SP:ee ..-..I..    4988941
+
+Monitor: #17 (Stop on  exec 0999)  253/$0fd,  46/$2e
+.C:0999  A5 08       LDA $08        - A:11 X:06 Y:FF SP:ee ..-..I..    4988953
+
+VSync: Sync reset
+Monitor: #11 (Stop on  exec 08ff)  255/$0ff,   0/$00
+.C:08ff  68          PLA            - A:C6 X:06 Y:FF SP:f0 N.-..I..    4989033
+
+Monitor: #9 (Stop on store d012)  255/$0ff,   0/$00
+.C:08fc  8D 12 D0    STA $D012      - A:C6 X:06 Y:FF SP:f0 N.-..I..    4989033
+
+VSync: Sync reset
+Main CPU: Error - cycle limit reached.
+
+Exiting...
+VIC-II: VSP Bug: safe channels are: 126. Emulation of memory corruption is disabled.
